@@ -1,0 +1,139 @@
+[
+ {
+  "name": "print_sand",
+  "file": "tex/fx/print_sand.gtex",
+  "bytes": 435986,
+  "size": [
+   0.24,
+   0.44
+  ],
+  "blend": "multiply",
+  "surface": "ground",
+  "tile": "",
+  "open": "",
+  "rotate": "travel",
+  "wAlbedo": 1.0,
+  "wNormal": 1.0,
+  "wRough": 1.0,
+  "heightScale": 0.04256,
+  "heightZero": 0.7478,
+  "avgAlbedo": [
+   0.9248,
+   0.9141,
+   0.8848
+  ],
+  "coverage": 0.4054,
+  "kind": "print_sand",
+  "desc": "footprint pressed into dry sand, raised rim"
+ },
+ {
+  "name": "track",
+  "file": "tex/fx/track.gtex",
+  "bytes": 602953,
+  "size": [
+   0.3,
+   0.96
+  ],
+  "blend": "multiply",
+  "surface": "ground",
+  "tile": "v",
+  "open": "",
+  "rotate": "travel",
+  "wAlbedo": 1.0,
+  "wNormal": 1.0,
+  "wRough": 1.0,
+  "heightScale": 0.03671,
+  "heightZero": 0.6202,
+  "avgAlbedo": [
+   0.8426,
+   0.8311,
+   0.8025
+  ],
+  "coverage": 0.8256,
+  "kind": "track",
+  "desc": "tyre track in sand or soil, lug tread and berms, tiles along v"
+ },
+ {
+  "name": "paint_spray",
+  "file": "tex/fx/paint_spray.gtex",
+  "bytes": 158798,
+  "size": [
+   0.34,
+   0.34
+  ],
+  "blend": "alpha",
+  "surface": "ground",
+  "tile": "",
+  "open": "",
+  "rotate": "free",
+  "wAlbedo": 1.0,
+  "wNormal": 0.25,
+  "wRough": 1.0,
+  "heightScale": 0.00012,
+  "heightZero": -0.0,
+  "avgAlbedo": [
+   0.92,
+   0.92,
+   0.92
+  ],
+  "coverage": 0.1656,
+  "kind": "paint_spray",
+  "desc": "one burst of spray paint, white: tint it",
+  "tintable": true
+ },
+ {
+  "name": "paw_sand",
+  "file": "tex/fx/paw_sand.gtex",
+  "bytes": 524955,
+  "size": [
+   0.11,
+   0.11
+  ],
+  "blend": "multiply",
+  "surface": "ground",
+  "tile": "",
+  "open": "",
+  "rotate": "travel",
+  "wAlbedo": 1.0,
+  "wNormal": 1.0,
+  "wRough": 1.0,
+  "heightScale": 0.01687,
+  "heightZero": 0.6885,
+  "avgAlbedo": [
+   0.9638,
+   0.9541,
+   0.9247
+  ],
+  "coverage": 0.5704,
+  "kind": "paw_sand",
+  "desc": "dog's paw pressed into sand"
+ },
+ {
+  "name": "froth",
+  "file": "tex/fx/froth.gtex",
+  "bytes": 287753,
+  "size": [
+   0.6,
+   0.6
+  ],
+  "blend": "alpha",
+  "surface": "ground",
+  "tile": "",
+  "open": "",
+  "rotate": "free",
+  "wAlbedo": 1.0,
+  "wNormal": 0.8,
+  "wRough": 1.0,
+  "heightScale": 0.01254,
+  "heightZero": -0.0,
+  "avgAlbedo": [
+   0.7934,
+   0.8014,
+   0.8054
+  ],
+  "coverage": 0.1639,
+  "kind": "froth",
+  "desc": "patch of suds: soft heaps and thin rafts of bubbles",
+  "tintable": true
+ }
+]

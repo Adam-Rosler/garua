@@ -1,0 +1,51 @@
+[
+  {
+    "id": "paneton",
+    "title": {
+      "es": "Radio Bigotes",
+      "en": "Radio Whiskers"
+    },
+    "description": {
+      "es": "En el parque hay una grabadora, media empanada y una nota de la cabina. A la cinta le falta un sonido de Lima.",
+      "en": "Someone left a recorder, half an empanada and a studio note in the park. The tape needs one more sound of Lima."
+    },
+    "start": "kennedy",
+    "question": {
+      "es": "El gato Panetón ya grabó su parte. ¿Con qué abrimos el programa?",
+      "en": "Panetón the cat has recorded his part. How do we open the show?"
+    },
+    "options": [
+      {
+        "text": {
+          "es": "Con la cucharita de Wili",
+          "en": "Wili tapping his spoon"
+        },
+        "place": "wili_front",
+        "goal": {
+          "es": "Graba el tintineo junto a la carretilla de Wili",
+          "en": "Record the clink next to Wili’s cart"
+        },
+        "ending": {
+          "es": "¡Tin, tin! El dueño del gato llama a la radio. Cada vez que escucha el programa, Panetón pide desayuno.",
+          "en": "Clink, clink! The cat’s owner calls the station. Now Panetón wants breakfast every time he hears the show."
+        }
+      },
+      {
+        "text": {
+          "es": "Con un solo de ronquidos",
+          "en": "A snoring solo"
+        },
+        "place": "hostel",
+        "goal": {
+          "es": "Graba desde la puerta del hospedaje",
+          "en": "Record from the hostel entrance"
+        },
+        "ending": {
+          "es": "En la cabina le bajan el volumen al ronquido. Era el gato. Al huésped ni se le escucha.",
+          "en": "Back at the studio they turn the snoring down. It was the cat. The guest barely made a sound."
+        }
+      }
+    ]
+  }
+]
+

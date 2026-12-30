@@ -1,0 +1,6 @@
+#!/usr/bin/env node
+// Takes away the triangles of a baked GLB that lie completely behind a plane (metres).  usage: node tools/combat/trim.mjs in.glb out.glb z -0.13
+import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { prune, weld } from '@gltf-transform/functions';
+const [, , src, out, axis, lim] = process.argv, a = 'xyz'.indexOf(axis), L = +lim; const io = new NodeIO().registerExtensions(ALL_EXTENSIONS), doc = await io.read(src); let was = 0, now = 0;
+for (const n of doc.getRoot().listNodes()) { const M = n.getMesh(); if (!M) continue; const m = n.getWorldMatrix(); for (const p of M.listPrimitives()) { const P = p.getAttribute('POSITION'), I = p.getIndices(), v = [0, 0, 0], at = i => { P.getElement(i, v); return m[a] * v[0] + m[4 + a] * v[1] + m[8 + a] * v[2] + m[12 + a]; }; const c = I ? I.getCount() : P.getCount(), keep = []; for (let i = 0; i < c; i += 3) { const t = [0, 1, 2].map(k => I ? I.getScalar(i + k) : i + k); if (Math.min(...t.map(at)) >= L) keep.push(...t); } was += c / 3; now += keep.length / 3; p.setIndices(doc.createAccessor().setType('SCALAR').setArray(new Uint32Array(keep)).setBuffer(doc.getRoot().listBuffers()[0])); } }
+await doc.transform(weld(), prune()); await io.write(out, doc); console.log(JSON.stringify({ out, triangles: [was, now] }));

@@ -1,0 +1,48 @@
+/* poster cards */
+.cards { overflow: hidden; } .card { position: absolute; inset: 0; } .rays { position: absolute; } .misted { line-height: .84; padding: .06em .04em .02em 0; width: max-content; max-width: 100%; }
+.card .wedge { position: absolute; left: -4rem; right: 34vw; top: 50%; height: 34rem; margin-top: -19rem; background: var(--aji); overflow: hidden; clip-path: polygon(0 0, 100% 0, calc(100% - 12.400rem) 100%, 0 100%); }
+.card .wedge .rays {
+  inset: 0;
+  --rc: #ffc640;
+  background: repeating-conic-gradient(from -90deg at 74% 100%, transparent 0 calc(.25 * var(--ray)), var(--rc) calc(.25 * var(--ray)) calc(.75 * var(--ray)), transparent calc(.75 * var(--ray)) var(--ray));
+  mask-image: linear-gradient(90deg, transparent 8%, #000 72%);
+}
+.card .tx { position: absolute; left: 9rem; top: 50%; transform: none; margin-top: -19rem; height: 34rem; width: 58vw; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; color: rgb(var(--ink)); } .card .sup { font-size: calc(2.700rem * var(--ts)); font-weight: 750; font-stretch: 74%; line-height: 1.1; margin: .4rem 0; } .card p { font-size: calc(2.100rem * var(--ts)); font-weight: 600; margin-top: .6rem; max-width: 60rem; }
+.card.failed .wedge { background: rgb(var(--ink)); } .card.failed .wedge .rays { --rc: rgb(var(--ink3)); } .card.failed .tx { color: var(--sand); } .card.failed .misted { color: var(--coral); } .card.activity .wedge { background: var(--sand); } .card.activity .wedge .rays { --rc: #f6edd8; }
+.card.chapter .wedge { right: -4rem; height: 100%; top: 0; margin: 0; clip-path: none; background: rgb(var(--ink)); } .card.chapter .wedge .rays { --rc: rgb(var(--ink2)); } .card.chapter .tx { color: var(--sand); width: auto; right: 9rem; }
+.card .rows { display: flex; gap: 4.400rem; margin-top: 1.600rem; } .card .rows div > span { display: block; font-size: 1.700rem; font-weight: 650; opacity: .8; } .card .rows b { font-size: 3.200rem; font-weight: 850; font-stretch: 68%; line-height: 1.05; }
+.card.place .tx { left: 0; right: 0; width: auto; top: 17vh; margin: 0; height: auto; align-items: center; color: var(--sand); text-shadow: 0 0 1.200rem rgb(4 14 15 / .6), 0 0 .3rem rgb(4 14 15 / .7); } .card.place b { font-size: 6.400rem; font-weight: 800; font-stretch: 62%; line-height: 1; } .card.place .tx > span { font-size: calc(2.200rem * var(--ts)); font-weight: 600; margin-top: .6rem; } .card.place::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 46vh; background: linear-gradient(rgb(var(--ink) / .5), rgb(var(--ink) / .44) 34%, rgb(var(--ink) / .29) 60%, rgb(var(--ink) / .1) 84%, transparent); }
+.card .wash { position: absolute; inset: 0; } .card.wasted .wash { background: linear-gradient(0deg, rgb(5 14 18 / .96) 0, rgb(6 18 24 / .88) 46%, rgb(10 30 38 / .66)); } .card.busted .wash { background: rgb(var(--ink) / .7); } .card.busted .wash i { position: absolute; inset: 0; animation: bar 1.5s infinite steps(1); } .card.busted .wash .a { background: rgb(28 44 104 / .93); clip-path: polygon(0 0, calc(50% + 18.200vh) 0, calc(50% - 18.200vh) 100%, 0 100%); } .card.busted .wash .b { background: rgb(112 22 16 / .92); clip-path: polygon(calc(50% + 18.200vh) 0, 100% 0, 100% 100%, calc(50% - 18.200vh) 100%); animation-delay: -.75s; } @keyframes bar { 0%, 100% { filter: none; } 50% { filter: brightness(.52); } }
+.card.wasted .sun { position: absolute; left: 50%; top: 50%; width: 64vh; height: 64vh; margin: -38vh 0 0 -32vh; animation: dusk 4.200s cubic-bezier(.3, .1, .4, 1) both; } @keyframes dusk { from { transform: translateY(-16vh); } to { transform: translateY(18vh); filter: brightness(.62) saturate(.9); } } .card.wasted .tx, .card.busted .tx { left: 0; right: 0; width: auto; align-items: center; text-align: center; color: var(--sand); } .card.busted .tx { color: #fff; }
+/* the picture of the job stands in the sunburst and breaks the frame */
+.card .fig { position: absolute; bottom: calc(50% - 15rem); left: calc((66vw + 4rem) * .74 - 4rem); height: 41rem; translate: -50% 0; transform-origin: 50% 100%; overflow: visible; } .card.pic:not(.result) .tx { width: calc((66vw + 4rem) * .74 - 32rem); } .card.pic .misted { text-wrap: balance; }
+/* Score cards can have five columns. Keep the drawing clear of the
+   title and the last stat even when the subject is a wide illustration. */
+.result.pic .wedge { right: 18vw; }
+.result.pic .tx { width: calc(53vw - 9rem); }
+.result.pic .misted { max-width: 100%; }
+.result.pic .fig {
+  left: 67vw;
+  bottom: 50%;
+  translate: -50% 50%;
+  width: min(25vw, 44rem);
+  height: min(25vw, 44rem);
+}
+
+.result.pic .rows { max-width: 100%; gap: 1.2rem min(2.2vw, 4.4rem); }
+.result.pic .rows div { min-width: 0; }
+.result.pic.failed .fig { rotate: 13deg; width: min(20vw, 38rem); height: min(20vw, 38rem); opacity: .9; }
+@media (max-aspect-ratio: 4/3) {
+  .result.pic .wedge { right: -4rem; }
+  .result.pic .tx { width: calc(72vw - 9rem); }
+  .result.pic .fig { left: 85vw; width: 19vw; height: 19vw; }
+}
+@media (max-aspect-ratio: 1/1) {
+  .result.pic .fig { display: none; }
+  .result.pic .tx { left: 5vw; width: 86vw; }
+  .result.pic .rows { flex-wrap: wrap; }
+}
+/* film bars: about 2.35 : 1, never thicker than an eighth of the picture, and always room for two lines of speech */
+:root { --bar: clamp(6.8vh, calc((100vh - 100vw / 2.35) / 2), 12.6vh); }
+.bars { position: absolute; inset: 0; } .bars i { position: absolute; left: 0; right: 0; height: var(--bar); background: rgb(3 8 9); transform: scaleY(0); transition: transform .55s var(--ease); } .bars i:first-child { top: 0; transform-origin: 0 0; } .bars i:last-child { bottom: 0; transform-origin: 0 100%; } .bars.on i { transform: none; }
+.skip { position: absolute; right: 4rem; bottom: 0; height: var(--bar); display: flex; gap: 1.400rem; align-items: center; font-size: calc(1.800rem * var(--ts)); font-weight: 650; opacity: 0; transition: opacity .25s; } .skip.on { opacity: 1; } .skip .k { position: relative; display: grid; place-items: center; } .skip .hold { position: absolute; inset: -.7rem; transform: rotate(-90deg); fill: none; stroke: var(--aji); stroke-width: 3; overflow: visible; }

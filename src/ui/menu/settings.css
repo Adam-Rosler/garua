@@ -1,0 +1,2 @@
+/* Auto and the five graphics modes in one line; menu.css breaks it into rows of three when the panel is narrow. */
+@container (width >= 45rem) { .set .modeList { grid-template-columns: .7fr 1.05fr 1.6fr 1.55fr 1fr .75fr; } }

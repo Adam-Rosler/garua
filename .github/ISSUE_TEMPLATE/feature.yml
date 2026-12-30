@@ -1,0 +1,22 @@
+name: "Una idea para Lima / Feature request"
+description: "¿Qué le falta a tu cuadra? Tell me what the game is missing."
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "¿Qué te gustaría hacer? / What do you want to do in the game?"
+      placeholder: "Me gustaría poder subir a la combi en el paradero y elegir dónde bajar."
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: "Referencia pública / Public landmark"
+      description: "Una plaza, un cruce o una fuente pública. Please keep private addresses out."
+  - type: textarea
+    id: example
+    attributes:
+      label: "Más detalles / More details"
+      description: "Puedes incluir un enlace a tu fork. Leave out private messages and contact details."
+

@@ -1,0 +1,402 @@
+{
+ "_doc": "Causa FM 91.5. All lines are original. type: id = station ident over the jingle, dj = spoken over the intro of the next song (next = songs it fits), the rest = short breaks with their own bed. when.hours / when.weather as in public/audio/radio.json. tts = spelling for the engine only.",
+ "items": [
+  {
+   "id": "id_yapa",
+   "type": "id",
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "Causa FM, noventa y uno punto cinco. Con ají, con yapa y sin roche.",
+     "en": "Causa FM, ninety-one point five. With chili, with a little extra, and no shame."
+    }
+   ]
+  },
+  {
+   "id": "id_fondo",
+   "type": "id",
+   "parts": [
+    {
+     "voice": "c_yesenia",
+     "es": "Estás en Causa FM. De Comas a Chorrillos: pasen al fondo, que hay sitio.",
+     "en": "You're on Causa FM. From Comas to Chorrillos: move to the back, there's room.",
+     "style": "warm radio host, smiling",
+     "speed": 1.12
+    }
+   ]
+  },
+  {
+   "id": "id_lima",
+   "type": "id",
+   "parts": [
+    {
+     "voice": "c_abelardo",
+     "es": "Lima no se explica, familia. Lima se escucha. Causa FM.",
+     "en": "You don't explain Lima, family. You listen to it. Causa FM."
+    }
+   ]
+  },
+  {
+   "id": "id_gris",
+   "type": "id",
+   "parts": [
+    {
+     "voice": "c_micaela",
+     "es": "Causa FM. Cielo gris, gente a todo color.",
+     "en": "Causa FM. Grey sky, people in full colour."
+    }
+   ]
+  },
+  {
+   "id": "id_maleta",
+   "type": "id",
+   "parts": [
+    {
+     "voice": "c_percy",
+     "es": "Causa FM. La radio que llegó con su maleta, y se quedó.",
+     "en": "Causa FM. The radio that came to town with a suitcase, and stayed."
+    }
+   ]
+  },
+  {
+   "id": "st_sitio",
+   "type": "street",
+   "when": {
+    "hours": [
+     5,
+     11
+    ]
+   },
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "Habla, causa. Cielo panza de burro, la combi llena, y el cobrador jura que al fondo hay sitio. Al fondo hay un señor con una refrigeradora, pero sube nomás, pe.",
+     "en": "What's up, mate. Sky the colour of a donkey's belly, the combi's full, and the conductor swears there's room at the back. At the back there's a man with a fridge, but hop on anyway."
+    }
+   ]
+  },
+  {
+   "id": "st_ahorita",
+   "type": "street",
+   "parts": [
+    {
+     "voice": "c_micaela",
+     "es": "Diccionario limeño. «Ya estoy llegando»: recién busca sus zapatillas. «Cinco minutitos»: media hora. ¿Y «ahorita»? Ahorita no es una hora. Es una creencia.",
+     "en": "Lima dictionary. “I'm nearly there”: still looking for their trainers. “Five little minutes”: half an hour. And “ahorita”? Ahorita is not a time. It's a belief."
+    }
+   ]
+  },
+  {
+   "id": "st_garua",
+   "type": "street",
+   "when": {
+    "weather": "garua"
+   },
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "Está garuando, causa. Eso no es lluvia: es el cielo haciéndonos un cariñito. Igual se resbala medio mundo, y mañana todos con gripe.",
+     "en": "It's drizzling, mate. That's not rain: it's the sky giving us a little pat. Half the town still slips over, and tomorrow everyone has the flu."
+    }
+   ]
+  },
+  {
+   "id": "st_claxon",
+   "type": "street",
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "Mica, ¿qué es más limeño: el ají o el claxon?",
+     "en": "Mica, what's more Lima: chili or the car horn?"
+    },
+    {
+     "voice": "c_micaela",
+     "es": "El claxon. Acá lo tocan hasta estacionados.",
+     "en": "The horn. Here they honk even when they're parked."
+    },
+    {
+     "voice": "c_lalo",
+     "es": "Eso no es bulla, pues. ¡Eso es saludar a todo el distrito!",
+     "en": "That's not noise. That's saying hello to the whole district!"
+    }
+   ]
+  },
+  {
+   "id": "st_directo",
+   "type": "street",
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "Consejo de la casa: sencillo en la mano y mochila adelante. Y si el chofer dice que va directo, causa, va directo a pasear por toda Lima.",
+     "en": "House advice: coins in your hand, backpack in front. And if the driver says he's going straight there, mate, he's going straight on a tour of all Lima."
+    }
+   ]
+  },
+  {
+   "id": "st_malecon",
+   "type": "street",
+   "when": {
+    "hours": [
+     8,
+     19
+    ]
+   },
+   "parts": [
+    {
+     "voice": "c_micaela",
+     "es": "Reporte del malecón: tres perritos con chompa, dos parapentes, y un pata tocando quena con parlante. Si eso no es paz mental, al menos es gratis.",
+     "en": "Clifftop report: three little dogs in jumpers, two paragliders, and a guy playing the quena through a loudspeaker. If that's not peace of mind, at least it's free."
+    }
+   ]
+  },
+  {
+   "id": "sp_techo",
+   "type": "sport",
+   "parts": [
+    {
+     "voice": "c_memo",
+     "es": "¡Se escapa el Flaco por la derecha! ¡Amaga, vuelve a amagar, se amaga él solo! ¡Y la manda al techo de la señora Norma! Se suspende la pichanga, señores, hasta que la señora Norma abra la puerta.",
+     "en": "Skinny breaks away down the right! He feints, feints again, he fools himself! And he sends it onto Mrs Norma's roof! The kickabout is suspended, gentlemen, until Mrs Norma opens the door.",
+     "style": "telling a funny football story on the radio, lively, quick",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "id": "sp_casados",
+   "type": "sport",
+   "parts": [
+    {
+     "voice": "c_memo",
+     "es": "Resultado final en la canchita: solteros cinco, casados cuatro. Los casados reclaman, porque solo tenían permiso hasta las nueve.",
+     "en": "Final score at the neighbourhood pitch: single men five, married men four. The married men protest, because they only had permission until nine.",
+     "style": "telling a funny football story on the radio, lively, quick",
+     "speed": 1.13
+    }
+   ]
+  },
+  {
+   "id": "sp_pelota",
+   "type": "sport",
+   "parts": [
+    {
+     "voice": "c_memo",
+     "es": "¡Cuarenta minutos discutiendo si fue gol, porque el arco son dos mochilas!",
+     "en": "Forty minutes arguing over whether it was a goal, because the goalposts are two backpacks!",
+     "style": "telling a funny football story on the radio, lively, quick"
+    },
+    {
+     "voice": "c_lalo",
+     "es": "¿Y quién tiene la razón, Memo?",
+     "en": "And who's right, Memo?"
+    },
+    {
+     "voice": "c_memo",
+     "es": "¡El dueño de la pelota, pues, hermano! ¡Siempre el dueño de la pelota!",
+     "en": "Whoever owns the ball, brother! Always whoever owns the ball!",
+     "style": "telling a funny football story on the radio, lively, quick"
+    }
+   ]
+  },
+  {
+   "id": "mk_papa",
+   "type": "market",
+   "parts": [
+    {
+     "voice": "c_nelly",
+     "es": "Caserito, en el Perú hay más de tres mil papas, ¿y usted me pide papa normal? ¡Papa normal! Mejor siéntese, que hoy le presento a la familia.",
+     "en": "Dear customer, Peru has more than three thousand kinds of potato, and you ask me for a normal potato? Normal! Sit down, today I'll introduce you to the family."
+    }
+   ]
+  },
+  {
+   "id": "mk_yapa",
+   "type": "market",
+   "parts": [
+    {
+     "voice": "c_nelly",
+     "es": "El limón amaneció creído, subió otra vez. La palta está para hoy: no me la apriete, que no es claxon. Y la yapa no se pide, caserita. La yapa se gana.",
+     "en": "The limes woke up full of themselves, the price is up again. The avocados are ready today: don't squeeze them, they're not a car horn. And you don't ask for the little extra, dear. You earn it."
+    }
+   ]
+  },
+  {
+   "id": "mk_menu",
+   "type": "market",
+   "when": {
+    "hours": [
+     10,
+     15
+    ]
+   },
+   "parts": [
+    {
+     "voice": "c_nelly",
+     "es": "Menú de hoy: sopa de casa, ají de gallina y chicha morada. El segundo se acaba a la una. A la una y cinco, nadie lo vio.",
+     "en": "Today's set lunch: house soup, ají de gallina and purple corn chicha. The main runs out at one. At five past one, nobody ever saw it."
+    }
+   ]
+  },
+  {
+   "id": "dj_cargan",
+   "type": "dj",
+   "next": [
+    "combi_"
+   ],
+   "parts": [
+    {
+     "voice": "c_yesenia",
+     "es": "Esta va para los que cargan, los que cosen, los que manejan y los que recién llegan. Cumbia con guitarra eléctrica, familia. ¡Esa es la nuestra!",
+     "en": "This one's for those who carry, those who sew, those who drive and those who've just arrived. Cumbia with an electric guitar, family. That one's ours!",
+     "style": "warm radio host, smiling, quick",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "id": "dj_chicha",
+   "type": "dj",
+   "next": [
+    "combi_huayco",
+    "combi_semaforo",
+    "combi_ultima"
+   ],
+   "parts": [
+    {
+     "voice": "c_yesenia",
+     "es": "Chicha no es desorden. Chicha es mi viejo, con dos trabajos, y todavía bailando. Un saludo a Los Olivos y a Villa El Salvador.",
+     "en": "Chicha doesn't mean a mess. Chicha is my old man, working two jobs, and still dancing. Hello to Los Olivos and Villa El Salvador.",
+     "style": "warm radio host, smiling, quick",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "id": "dj_pisan",
+   "type": "dj",
+   "next": [
+    "combi_"
+   ],
+   "when": {
+    "hours": [
+     18,
+     4
+    ]
+   },
+   "parts": [
+    {
+     "voice": "c_yesenia",
+     "es": "Ya se guardó el mandil, ya se planchó la camisa. Y si te pisan bailando, sonríe: ya te están conociendo.",
+     "en": "The apron's put away, the shirt's been ironed. And if they step on your foot dancing, smile: they're getting to know you.",
+     "style": "warm radio host, smiling, quick",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "id": "dj_emolientero",
+   "type": "dj",
+   "next": [
+    "causa_huayno"
+   ],
+   "when": {
+    "hours": [
+     4,
+     10
+    ]
+   },
+   "parts": [
+    {
+     "voice": "c_percy",
+     "es": "Buenos días, paisanos. El emolientero ya está despierto. Este huaynito es para el que llegó con una maleta, y hoy tiene casa, negocio y tres sobrinos durmiendo en la sala.",
+     "en": "Good morning, countrymen. The emoliente seller is already awake. This little huayno is for whoever came with one suitcase, and today has a house, a business and three nephews asleep in the living room."
+    }
+   ]
+  },
+  {
+   "id": "dj_cerro",
+   "type": "dj",
+   "next": [
+    "causa_huayno"
+   ],
+   "parts": [
+    {
+     "voice": "c_percy",
+     "es": "Desde el cerro también se ve el mar, paisana. Suena la quena, suena el charango, y por un ratito Lima vuelve a ser montaña.",
+     "en": "You can see the sea from the hill too, my friend. The quena plays, the charango plays, and for a little while Lima is a mountain again."
+    }
+   ]
+  },
+  {
+   "id": "dj_silla",
+   "type": "dj",
+   "next": [
+    "vals_balcon",
+    "vals_baranda",
+    "vals_polca"
+   ],
+   "parts": [
+    {
+     "voice": "c_abelardo",
+     "es": "Un vals no se escucha apurado. Se saca la silla a la vereda, y se deja que la guitarra diga lo que uno no se atreve.",
+     "en": "You don't listen to a waltz in a hurry. You take a chair out to the pavement, and let the guitar say what you don't dare to."
+    }
+   ]
+  },
+  {
+   "id": "dj_quimba",
+   "type": "dj",
+   "next": [
+    "vals_festejo",
+    "vals_lando",
+    "vals_marinera"
+   ],
+   "parts": [
+    {
+     "voice": "c_abelardo",
+     "es": "Con quimba, familia: el cajón manda y la cintura obedece. ¡Así se jaranea en el callejón!",
+     "en": "With swing, family: the cajón gives the orders and the hips obey. That's how we party in the callejón!"
+    }
+   ]
+  },
+  {
+   "id": "ca_gallina",
+   "type": "call",
+   "parts": [
+    {
+     "voice": "c_lalo",
+     "es": "¡Causa FM, habla!",
+     "en": "Causa FM, talk to me!"
+    },
+    {
+     "voice": "c_nelly",
+     "fx": "phone",
+     "es": "Joven, bájele a la música, que mi gallina no pone.",
+     "en": "Young man, turn the music down, my hen isn't laying."
+    },
+    {
+     "voice": "c_lalo",
+     "es": "¿Y con qué pone, seño?",
+     "en": "And what does she lay to, ma'am?"
+    },
+    {
+     "voice": "c_nelly",
+     "fx": "phone",
+     "es": "Con vals, pues. Con cumbia se me va a la calle.",
+     "en": "To waltzes, of course. With cumbia she goes out on the town."
+    }
+   ]
+  },
+  {
+   "id": "ad_emoliente",
+   "type": "spot",
+   "parts": [
+    {
+     "voice": "c_micaela",
+     "es": "¿Frío limeño? ¿De ese que no sale en el termómetro, pero sí en los huesos? Emoliente de carrito: cebada, linaza, limón y conversación. En toda esquina que se respete.",
+     "en": "Lima cold? The kind that doesn't show on the thermometer, but does in your bones? Emoliente from the cart: barley, flaxseed, lime and conversation. On every self-respecting corner."
+    }
+   ]
+  }
+ ]
+}

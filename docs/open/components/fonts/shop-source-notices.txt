@@ -1,0 +1,66 @@
+Source font copyright records for GARÚA shop signs
+
+The following are the name ID 0 records from the upstream TTF files.
+See the corresponding family files in this directory for the complete
+Open Font License and reserved names. The subsets use sg- family names.
+
+block.woff2  /  Bungee-Regular.ttf
+Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)
+
+brush.woff2  /  KaushanScript-Regular.ttf
+Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari [at] gmail.com),
+Copyright (c) 2011, Igino Marini. (www.ikern.com|mail [at] iginomarini.com),
+with Reserved Font Name Kaushan Script.
+
+cond.woff2  /  Oswald[wght].ttf
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+deco.woff2  /  Limelight-Regular.ttf
+Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Limelight.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+didone.woff2  /  AbrilFatface-Regular.ttf
+Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com), with Reserved Font Names "Abril" and "Abril Fatface"
+
+fat.woff2  /  Chango-Regular.ttf
+Copyright (c) 2011 Fontstage (info [at] fontstage.com), with Reserved Font Name "Chango"
+
+hand.woff2  /  CaveatBrush-Regular.ttf
+Copyright 2015 Google Inc. All Rights Reserved.
+
+heavy.woff2  /  ArchivoBlack-Regular.ttf
+Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+
+italic.woff2  /  LobsterTwo-BoldItalic.ttf
+Copyright (c) 2011 by Pablo Impallari. www.impallari.com. All rights reserved.
+
+light.woff2  /  JosefinSans[wght].ttf
+Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".
+
+poster.woff2  /  Anton-Regular.ttf
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+retro.woff2  /  Righteous-Regular.ttf
+Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma [at] astigmatic.com), with Reserved
+Font Name "Righteous"
+
+roman.woff2  /  Cinzel[wght].ttf
+Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+
+round.woff2  /  Fredoka[wdth,wght].ttf
+Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+
+sans.woff2  /  Montserrat[wght].ttf
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+script.woff2  /  Pacifico-Regular.ttf
+Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+
+slab.woff2  /  AlfaSlabOne-Regular.ttf
+Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info [at] jmsole.cl), with Reserved Font Name "Alfa Slab".
+
+tube.woff2  /  TiltNeon[XROT,YROT].ttf
+Copyright 2019 The Tilt Project Authors (https://github.com/googlefonts/Tilt-Fonts)

@@ -1,0 +1,722 @@
+// Races, sport, trades, errands: everything one can do between missions.
+
+// ---------------------------------------------------------------- street races
+## rc
+[ovalo]
+ines (cheerful): Dos vueltas al parque. Los gatos no se mueven: los esquivas tú. | Two laps round the park. The cats don't move: you do.
+ines (dry): Larco, Schell, Pardo, Diagonal. Si ves la misma farmacia tres veces, te pasaste. | Larco, Schell, Pardo, Diagonal. If you see the same pharmacy three times, you've gone too far.
+[balta]
+ines (teasing): Del parque al mar. Cuesta abajo todos creen que saben manejar. | From the park to the sea. Downhill, everybody thinks they can drive.
+[malecon]
+ines (firm): Todo el malecón. A la izquierda, edificios. A la derecha, el Pacífico. Escoge bien. | The whole seafront. Buildings on the left. The Pacific on the right. Choose well.
+[costa]
+ines (hard): Abajo, ida y vuelta. Dos veces. Si cae una piedra, esa también corre. | Down below, there and back. Twice. If a rock falls, it's racing too.
+[expresa]
+ines (low): El Contador no habla antes de correr. Después tampoco. | The Accountant doesn't talk before a race. Or after.
+[rules]
+ines (firm): Cuando la bolsa toque el suelo. No antes. Te estoy viendo, Vilma. | When the bag touches the ground. Not before. I'm watching you, Vilma.
+ines (dry): Se corre limpio. Al que tumba a alguien, lo lleva él mismo a la clínica. | We race clean. Knock somebody down and you drive them to the clinic yourself.
+ines (teasing): El que choca, paga. El que llora, también. | Whoever crashes, pays. Whoever cries, too.
+[nope]
+ines (calm): Bueno. La bolsa y yo aquí estamos. | All right. The bag and I will be here.
+[win]
+ines (excited): ¡Primero! Ven por lo tuyo antes de que Vilma lo cuente de nuevo. | First! Come and get your money before Vilma counts it again.
+ines (amazed): ¿De dónde saliste tú? No, no me digas. Mejor. | Where did you come from? No, don't tell me. Better that way.
+[mid]
+ines (warm): Nada mal. El segundo también come. Menos. | Not bad. Second place eats as well. Less.
+ines (soft): Llegaste entero. A mí eso ya me gusta. | You got here in one piece. That already makes me happy.
+[last]
+ines (dry): Llegaste cuando ya estábamos guardando la bolsa. | You arrived when we were already folding the bag.
+[medal0]
+ines (calm): Llegaste. Es un comienzo. | You got here. It's a start.
+[medal1]
+ines (warm): Bronce. Con eso ya te saludan en el grifo. | Bronze. They'll say hello to you at the petrol station now.
+[medal2]
+ines (excited): Plata. Una curva menos cobarde y era oro. | Silver. One less cowardly corner and it was gold.
+[medal3]
+ines (amazed): Oro. Voy a tener que comprar otro reloj. | Gold. I'm going to have to buy another watch.
+[vilma_grid]
+vilma (warm): Sobrinos, yo manejo desde que los semáforos eran de carne y hueso. | Folks, I've been driving since the traffic lights were flesh and blood.
+vilma (hurried): Apuren, que dejé el arroz en la hornilla. | Hurry up, I left the rice on the stove.
+vilma (proud): ¿Cinturón? Yo tengo faja. | Seat belt? I'm wearing a girdle.
+[vilma_pass]
+vilma (shouting): ¡Permiso, corazón, que se me quema! | Excuse me, sweetheart, it's burning!
+vilma (cheerful): ¡Come algo, que estás en los huesos! | Eat something, you're skin and bone!
+[vilma_passed]
+vilma (outraged): ¡Así no se trata a una tía! | That is no way to treat an auntie!
+vilma (shouting): ¡Falta de respeto y de luces! | No respect and no lights!
+[vilma_win]
+vilma (cheerful): Ahora ayúdenme a cuadrarlo. Eso sí nunca pude. | Now help me park it. That's the one thing I never learned.
+[vilma_lose]
+vilma (dignified): Me ganaste porque paré a saludar. | You only beat me because I stopped to say hello.
+[mellizos_grid]
+kike (proud): Un solo brevete. | One licence.
+koko (cheerful): Para los dos. | Between the two of us.
+kike (calm): Por turnos. | We take turns.
+[mellizos_grid2]
+koko (nervous): Kike, ¿quién frena? | Kike, who does the braking?
+kike (confused): Tú frenas. Yo acelero. | You brake. I accelerate.
+koko (alarmed): Yo pensé que era al revés. | I thought it was the other way round.
+[mellizos_pass]
+koko (shouting): ¡Saluda, Kike! | Say hello, Kike!
+[mellizos_passed]
+kike (outraged): ¡Koko, sóplale al motor! | Koko, blow on the engine!
+[mellizos_win]
+kike (triumphant): ¡Ganamos! | We won!
+koko (triumphant): ¡Gané! | I won!
+kike (hurt): ¿Cómo que gané? | What do you mean, I?
+[mellizos_lose]
+koko (dry): Pesamos el doble. Es injusto. | We weigh double. It's unfair.
+kike (dry): Tú pesas el doble. | You weigh double.
+[andres_grid]
+andres (bored): Es el carro de mi papá. Él cree que está en el taller. | It's my dad's car. He thinks it's at the garage.
+andres (nervous): Si gano, no publiques mi cara. Si pierdo, tampoco. | If I win, don't post my face. If I lose, don't either.
+[andres_pass]
+andres (excited): ¡Perdón! Bueno, no. | Sorry! Well, no.
+[andres_passed]
+andres (outraged): ¡Eso no vale! ¡Te metiste por donde yo iba a ir! | That doesn't count! You went where I was going to go!
+[andres_win]
+andres (smiling): Te invitaría algo, pero mi papá revisa el kilometraje. | I'd buy you a drink, but my dad checks the mileage.
+[andres_lose]
+andres (resigned): Voy a decir que fue el tráfico. | I'm going to say it was the traffic.
+[yoni_grid]
+cobrador (shouting): ¡Sube, sube, directo al mar, sube! | Get in, get in, straight to the sea, get in!
+yoni (gruff): Traigo seis pasajeros. Pagaron hasta abajo. | I've got six passengers. They've paid to the bottom.
+[yoni_pass]
+cobrador (shouting): ¡Pie derecho, pie derecho, baja la meta! | Right foot first, right foot, finish line getting off!
+[yoni_passed]
+yoni (shouting): ¡Oe, respeta el paradero! | Hey, respect the bus stop!
+[yoni_win]
+cobrador (triumphant): ¡Meta, meta, meta! ¡Sencillo en mano! | Finish, finish, finish! Have your change ready!
+[yoni_lose]
+yoni (dry): Paramos tres veces. Subió una señora con una gallina. | We stopped three times. A lady got on with a hen.
+[contador_grid]
+contador (calm): No me hable en la curva. | Don't talk to me in the corner.
+contador (precise): Usted frena tarde. Lo anoté. | You brake late. I wrote it down.
+[contador_pass]
+contador (calm): Con permiso. | Excuse me.
+[contador_passed]
+contador (surprised): Eso no estaba en la hoja. | That wasn't on the sheet.
+[contador_win]
+contador (dry): Los números no ganan. Solo avisan. | Numbers don't win. They just warn you.
+[contador_lose]
+contador (moved): Voy a revisar mis cuentas. Las de toda la vida. | I'm going to go over my accounts. The lifelong ones.
+
+// ---------------------------------------------------------------- surf
+## sf
+[first_maca]
+samanta (cheerful): ¿Tú eres la de los taxis? Me contaron que manejas como si el mar te persiguiera. | You're the taxi girl? They tell me you drive like the sea's after you.
+maca (dry): Al mar lo prefiero de lejos. | I like the sea better from a distance.
+samanta (teasing): Todos. Hasta que se paran una vez. Después llaman a la chamba y se enferman. | Everyone does. Until they stand up once. Then they phone work and fall ill.
+samanta (warm): Soy Samanta. Alquilo tablas, enseño y miento sobre la temperatura del agua. | I'm Samanta. I rent boards, I teach and I lie about the water temperature.
+[first_teo]
+samanta (cheerful): ¡Zárate! Al fin bajaste. Desde arriba te crees muy bravo. | Zárate! You finally came down. You think you're so tough from up there.
+teo (charming): Arriba nadie me ve tragar agua. | Up there nobody sees me swallow water.
+samanta (teasing): Aquí sí. Tres entrenadores. Y ponen nota. | Down here they do. Three coaches. And they give marks.
+samanta (warm): Agarra una tabla. La corta no, que esa muerde. | Take a board. Not the short one, that one bites.
+[again]
+samanta (cheerful): El agua está a quince grados. Riquísima. Mentira. | The water's fifteen degrees. Gorgeous. That's a lie.
+samanta (teasing): Ahí están los jueces, comiendo marciano. ¿Les damos algo que mirar? | There are the judges, eating ice lollies. Shall we give them something to look at?
+samanta (thoughtful): Hoy viene bonito. Viene por series: tres chicas, y después, la buena. | It's coming in nicely today. It comes in sets: three small ones, and then the good one.
+samanta (dry): Volviste. El mar se acuerda de ti. Se está riendo. | You came back. The sea remembers you. It's laughing.
+[no]
+samanta (warm): Tranquilo todo. El mar no se va. Lo intentaron mover y no pudieron. | No worries. The sea isn't leaving. People tried to move it and couldn't.
+[show1]
+samanta (instructive): Mira. Primero, nada. Te sientas y la esperas. Casi todo el surf es esto: esperar con cara de que entiendes. | Look. First, nothing. You sit and wait for it. Most of surfing is this: waiting with a face like you understand.
+samanta (focused): Cuando asoma la que te gusta, remas hacia la playa. Fuerte. Que crea que te vas. | When the one you like shows up, you paddle for the beach. Hard. Make it think you're leaving.
+[show2]
+samanta (shouting): ¡Y cuando te levanta, arriba! De un salto. ¡Sin pensar en el alquiler! | And when it lifts you, up! In one jump. Without thinking about the rent!
+samanta (glad): Ahora de costado, por la pared. Donde está por romper. Ahí vive la gracia. | Now sideways, along the wall. Right where it's about to break. That's where the magic lives.
+samanta (instructive): Te inclinas y dobla. Te inclinas de más y te bañas. | You lean and it turns. You lean too much and you have a bath.
+[show3]
+samanta (cheerful): Y ya. Eso, pero tú. Con menos elegancia. | And that's it. That, but you. With less elegance.
+[go]
+samanta (shouting): ¡Cuatro minutos! ¡Cuentan las dos mejores! ¡La caída no cuenta, pero la aplauden! | Four minutes! The best two count! Falls don't count, but they get applause!
+mateo (shouting): ¡Que se caiga! | Fall off!
+[big]
+samanta (shouting): ¡Esa! ¡Esa! ¡Viene grande! | That one! That one! It's a big one!
+samanta (shouting): ¡Rema, que esa trae apellido! | Paddle, that one's got a surname!
+samanta (excited): ¡La última de la serie! ¡Es la tuya! | Last of the set! It's yours!
+[small]
+samanta (shouting): ¡Déjala pasar! ¡Esa no corre! | Let it go! That one's going nowhere!
+samanta (calm): Esa no. Esa es solo agua con ganas. | Not that one. That's just water with ambitions.
+[ok]
+samanta (shouting): ¡Esa sirve! ¡Si te gusta, anda! | That one'll do! If you like it, go!
+samanta (thoughtful): Viene derechita. Tú decides. | It's coming in nice and straight. Up to you.
+[tube]
+samanta (amazed): ¡Está adentro! ¡Está adentro! | They're inside! They're inside!
+luana (excited): ¡Se lo comió! ¡No, no, salió! | It ate them! No, no, they're out!
+[great]
+samanta (excited): ¡Oeee! ¡Eso no te lo enseñé yo! | Wooo! I didn't teach you that!
+luana (delighted): ¡Otra, otra, otra! | Again, again, again!
+samanta (proud): ¡Así! ¡Así se conversa con el mar! | Like that! That's how you talk to the sea!
+[fine]
+samanta (warm): ¡Bien! ¡Más pegado a la espuma la próxima! | Good! Closer to the foam next time!
+mateo (bored): Mi primo lo hace mejor. Y tiene yeso. | My cousin does it better. And he's in plaster.
+samanta (cheerful): ¡Ya te estás riendo! ¡Se te ve desde acá! | You're laughing already! I can see it from here!
+[poor]
+samanta (teasing): ¡Linda zambullida! | Lovely dive!
+piero (excited): ¡Diez! ¡Diez a la caída! | Ten! Ten for the fall!
+samanta (warm): ¡Tranqui! ¡El mar perdona! ¡La sal en la nariz, no! | Easy! The sea forgives! Salt up the nose doesn't!
+[gold]
+mateo (serious): Los jueces han decidido. | The judges have decided.
+luana (proud): Que sí. | It's a yes.
+piero (excited): ¡Yo siempre pongo diez! | I always give a ten!
+samanta (amazed): Llevo años viniendo y nunca se pusieron de acuerdo. | I've been coming for years and they've never agreed.
+[silver]
+luana (serious): Estuvo muy bien. Pero se despeinó. | It was very good. But there was hair trouble.
+mateo (deadpan): Yo quito un punto por la cara. | I'm taking off a point for the face.
+piero (excited): ¡Diez! | Ten!
+[bronze]
+mateo (thoughtful): Le falta. | Needs work.
+luana (kind): Pero no lloró. | But there was no crying.
+piero (excited): ¡Diez! | Ten!
+samanta (warm): De ese juez nunca vas a recibir una crítica. Tampoco un consejo. | You'll never get criticism from that judge. Or advice.
+[none]
+mateo (bored): ¿Ya empezó? | Has it started yet?
+luana (dry): Ya terminó. | It's over.
+piero (excited): ¡Diez! | Ten!
+samanta (warm): Vuelve mañana. El mar hace turno corrido. | Come back tomorrow. The sea works double shifts.
+[gift]
+samanta (warm): La ropa quédatela. Total, ya se rio contigo. | Keep the clothes. They've already had a laugh with you.
+
+// ---------------------------------------------------------------- the pier
+## fs
+[first_maca]
+toribio (gruff): No pises fuerte. Los pescados oyen. | Don't stamp your feet. Fish can hear.
+maca (dry): ¿Y qué oyen? | And what do they hear?
+toribio (dry): A mí, sobre todo. Por eso no pica nada. | Me, mostly. That's why nothing bites.
+toribio (warm): Toribio, a tus órdenes. Vengo desde que este muelle era más corto y yo más largo. | Toribio, at your service. I've been coming since this pier was shorter and I was longer.
+[first_teo]
+toribio (gruff): Tú eres el que pasa volando. Me asustas a las lisas. | You're the one who flies past. You scare my mullets.
+teo (charming): Desde arriba se ven clarito. Hay un montón. | From up there you can see them clearly. There are loads.
+toribio (suspicious): ¿Dónde? | Where?
+teo (teasing): Siempre un poquito más allá de su anzuelo. | Always a little beyond your hook.
+[again]
+toribio (gruff): Ya llegó la compañía. Shhh. | Company's here. Shhh.
+toribio (calm): Hoy el agua está como sopa. Buena para cabinza. | The water's like soup today. Good for cabinza.
+toribio (dry): Mi señora cree que vengo a pescar. No la desmientas. | My wife thinks I come here to fish. Don't tell her otherwise.
+toribio (thoughtful): Con garúa pican más. No ven la línea. O les da pena uno. | They bite more in the mist. They can't see the line. Or they feel sorry for you.
+[no]
+toribio (calm): Mirar también es pescar. Más barato. | Watching is fishing too. Cheaper.
+[how]
+toribio (instructive): Lejos hay corvina. Pegado a los pilotes, los que viven aquí. | Corvina far out. Close to the piles, the locals.
+toribio (firm): El corcho te va a hacer bromas. Una, dos. Cuando se hunda en serio, jala. | The float will play jokes on you. One, two. When it goes down for real, pull.
+toribio (wry): Y si jala él, aflojas. Es como un matrimonio. | And if he pulls, you give. It's like a marriage.
+[strong]
+toribio (excited): ¡Ese no es del vecindario! ¡Suave, suave! | That one's not from the neighbourhood! Easy, easy!
+toribio (alarmed): ¡No lo pelees! ¡Cánsalo! | Don't fight him! Tire him out!
+[wait]
+toribio (nostalgic): Aquí mismo le pedí la mano a mi señora. Me dijo que esperara a que picara algo. | I proposed to my wife right here. She told me to wait until something bit.
+toribio (calm): La gente cree que esto es esperar. Esto es no estar en otra parte. | People think this is waiting. This is not being somewhere else.
+toribio (dry): Una vez un pelícano me robó el almuerzo, la gorra y la confianza. | A pelican once stole my lunch, my cap and my trust.
+toribio (thoughtful): Antes se veían las luces de los bolicheros. Ahora se ven las luces de los que miran. | You used to see the lights of the fishing boats. Now you see the lights of the people looking.
+[snap]
+toribio (resigned): Se lo llevó de recuerdo. Ponle otra línea. | He took it as a souvenir. Put another line on.
+toribio (gruff): Apretaste. Todos aprietan. | You squeezed. Everybody squeezes.
+[late]
+toribio (teasing): Se comió la entrada y se fue sin pagar. | He ate the starter and left without paying.
+[small]
+toribio (firm): Ese va de regreso. Que termine el colegio. | That one goes back. Let him finish school.
+[free]
+toribio (surprised): Mira tú. Bueno. Ya te conoce. | Well, look at that. All right. Now he knows you.
+[boot]
+toribio (serious): No la botes. | Don't throw it away.
+toribio (calm): Llevo once años buscando la izquierda. | I've been looking for the left one for eleven years.
+[boot2]
+toribio (thoughtful): Otra izquierda. Alguien allá abajo camina en círculos. | Another left. Somebody down there is walking in circles.
+[bottle]
+toribio (surprised): Tiene un papel adentro. Lee tú, que yo dejé los lentes en la otra vida. | There's a paper in it. You read it, I left my glasses in another life.
+[empty]
+toribio (kind): Cero. Yo también hice cero mucho tiempo. Después aprendí a no contar. | Zero. I did zero for a long time too. Then I learned not to count.
+toribio (dry): Bueno. El mar cobra por hora y hoy no fiaba. | Well. The sea charges by the hour and today it gave no credit.
+[end]
+toribio (glad): A ver ese balde. | Let's see that bucket.
+[sold]
+toribio (glad): Cuenta bien. Que después dicen que los viejos y las balanzas. | Count it properly. Or people start talking about old men and scales.
+[ceviche]
+toribio (warm): Limón, ají, sal, cebolla. Y no hablar mientras corta. | Lime, chilli, salt, onion. And no talking while you cut.
+toribio (soft): Mi señora le ponía apio. Yo decía que no. Ahora le pongo. | My wife used to add celery. I said no. Now I add it.
+[gift]
+toribio (touched): Se va a poner contenta. Le voy a decir que los pesqué yo. ¿No te molesta? | She'll be happy. I'm going to tell her I caught them. You don't mind?
+[k_pejerrey]
+toribio (instructive): Pejerrey. Se come de pie, con limón, sin conversar. | Silverside. You eat it standing up, with lime, no conversation.
+[k_cabinza]
+toribio (calm): Cabinza. El pescado del que tiene hambre y no tiene apuro. | Cabinza. The fish for those who are hungry but not in a hurry.
+[k_lorna]
+toribio (warm): Lorna. Frita, el domingo, cuando no hay plata pero hay familia. | Lorna. Fried, on a Sunday, when there's no money but there is family.
+[k_lisa]
+toribio (gruff): Lisa. Come barro y salta como rica. | Mullet. It eats mud and jumps like it's rich.
+[k_jurel]
+toribio (glad): Jurel. Donde hay uno, hay asamblea. | Jack mackerel. Where there's one, there's a union meeting.
+[k_borracho]
+toribio (teasing): Borracho. Se llama así, no lo ofendas. Vive debajo del muelle y nunca paga. | They call this one the drunk. That's its name, don't be rude. It lives under the pier and never pays.
+[k_tramboyo]
+toribio (sly): Tramboyo. Feo como cobrador, rico como herencia. | Tramboyo. Ugly as a debt collector, tasty as an inheritance.
+[k_pintadilla]
+toribio (delighted): Pintadilla. Esa se viste para salir. | Pintadilla. That one dresses to go out.
+[k_chita]
+toribio (excited): ¡Chita! Eso ya es palabra mayor. A lo macho no. A la sal. | Chita! Now we're talking. Don't drown it in sauce. Bake it in salt.
+[k_cojinova]
+toribio (surprised): Cojinova. Venía de paso. Como los buenos. | Cojinova. It was just passing through. Like all the good ones.
+[k_lenguado]
+toribio (amazed): Lenguado. Tiene los dos ojos del mismo lado, como los bancos. | Flounder. Both eyes on the same side, like the banks.
+[k_corvina]
+toribio (moved): Corvina. Quítate la gorra. | Corvina. Take off your cap.
+toribio (moved): Mi viejo sacó una así, aquí, el día que yo nací. O eso contaba. | My old man caught one like that, here, the day I was born. Or so he used to say.
+
+// ---------------------------------------------------------------- the little pitch
+## fb
+[first_maca]
+jhon (proud): Bienvenida a la canchita. El Gato, a tus órdenes. | Welcome to the pitch. The Cat, at your service.
+maca (dry): ¿Por los reflejos? | Because of the reflexes?
+jhon (thoughtful): Porque siempre caigo parado. Después del gol, pero parado. | Because I always land on my feet. After the goal, but on my feet.
+[first_teo]
+jhon (proud): Bienvenido a la canchita. El Gato, a tus órdenes. | Welcome to the pitch. The Cat, at your service.
+teo (teasing): ¿Gato techero? | Alley cat?
+jhon (firm): Gato de arco. Es otra raza. Sufre más. | Goal cat. It's a different breed. It suffers more.
+[first_known]
+jhon (excited): ¡El taxi! ¡Viniste! Este es mi arco. Los grandes miden siete metros y pico. El mío, tres. Hasta ahí llego. | The taxi! You came! This is my goal. The big ones are seven metres and a bit. Mine's three. That much I can cover.
+jhon (conspiratorial): Lo del pie de apoyo no se lo contaste a nadie, ¿no? | You didn't tell anyone about the standing foot, did you?
+[again]
+jhon (excited): Hoy entrené. Atajé una bolsa de cemento. | I trained today. I saved a bag of cement.
+jhon (uneasy): ¿Penales? Dame un segundo. Ya. No. Ya. | Penalties? Give me a second. Now. No. Now.
+jhon (dry): Mi mamá pregunta si gané. Siempre pregunta si gané. | My mum asks if I won. She always asks if I won.
+[again1]
+jhon (thoughtful): Estuve pensando. Ya no te miro solo el pie. Te miro la vida. | I've been thinking. I don't just watch your foot any more. I watch your whole life.
+jhon (excited): Vinieron tres a verme. Uno pagó. Le devolví. | Three people came to watch me. One paid. I gave it back.
+[again2]
+jhon (calm): Mi viejo decía que el arquero respira antes que la pelota. Ya me sale. A veces. | My old man said a keeper breathes before the ball does. I can do it now. Sometimes.
+jhon (proud): Hoy hay público. No mires. Bueno, mira un poquito. | There's a crowd today. Don't look. All right, look a little.
+[again_pro]
+jhon (warm): Contigo aprendí a perder bien. Ahora estoy aprendiendo a ganar mal. | You taught me how to lose well. Now I'm learning how to win badly.
+jhon (glad): El sábado atajé dos. Mi mamá ya no pregunta. Ya sabe. | I saved two on Saturday. My mum doesn't ask any more. She knows.
+[no]
+jhon (relieved): Uf. Digo, qué lástima. | Phew. I mean, what a shame.
+[in]
+jhon (pained): Iba bien. Iba al otro lado, pero iba bien. | I was going well. The other way, but going well.
+jhon (sad): ¿Entró? No me digas. | Did it go in? Don't tell me.
+jhon (dry): Le dije que no y no me hizo caso. | I told it no and it wouldn't listen.
+jhon (surprised): Esa ni la vi. La escuché. | Didn't even see that one. I heard it.
+[saved]
+jhon (excited): ¡La tengo! ¡La tengo! ¿La tengo? | I've got it! I've got it! Have I got it?
+jhon (triumphant): ¡Eso, Gato! | That's it, Cat!
+jhon (amazed): ¡Con la mano! ¡Con la mano, no con la cara! | With my hand! With my hand, not my face!
+[post]
+jhon (relieved): Ese palo es mi hermano. | That post is my brother.
+jhon (grave): El palo también entrena. | The post trains too.
+[out]
+jhon (kind): A todos les pasa. A mí me pasa atajando. | It happens to everyone. It happens to me when I'm saving.
+jhon (teasing): La estás buscando mañana en Barranco. | You'll be looking for that one in Barranco tomorrow.
+[his_miss]
+jhon (sad): Yo soy arquero. Patear es otra carrera. | I'm a keeper. Kicking is a different degree.
+jhon (surprised): ¿Me miraste el pie? ¡Me miraste el pie! | Did you watch my foot? You watched my foot!
+jhon (dry): Bien ahí. Me duele, pero bien ahí. | Nice one. It hurts, but nice one.
+[his_goal]
+jhon (amazed): ¡Gol! ¿Fue gol? ¡Fue gol mío! | Goal! Was it a goal? It was MY goal!
+jhon (kind): Perdón. Es la costumbre de sufrirlos. | Sorry. I'm used to being on the other end.
+jhon (excited): ¡Mamá! ¡Hice uno! | Mum! I scored one!
+[win1]
+jhon (sad): Perdí. Pero no siete a cero. Eso ya es una carrera. | I lost. But not seven nil. That's already a career.
+jhon (conspiratorial): Te cuento el secreto, porque me caes bien: el arquero no mira la pelota. Mira tu pie de apoyo. Adonde apunta, ahí vamos. | I'll tell you the secret, because I like you: the keeper doesn't watch the ball. He watches your standing foot. Wherever it points, that's where we go.
+jhon (uneasy): Y si pateas mirándome feo, también me voy para ese lado. Por educación. | And if you give me a dirty look when you kick, I go that way too. Out of politeness.
+[win2]
+jhon (thoughtful): ¿Sabes qué? Hoy no tuve miedo. Tuve rabia. Es mejor. | You know what? I wasn't scared today. I was angry. It's better.
+jhon (nostalgic): Mi viejo atajó veinte años en segunda. Nunca salió en el periódico. Guardaba los periódicos igual, por si acaso. | My old man kept goal for twenty years in the second division. He never made the paper. He kept the papers anyway, just in case.
+[win3]
+jhon (calm): Bueno. Me ganaste tres veces. | Well. You've beaten me three times.
+jhon (moved): Nadie viene tres veces a perder el tiempo conmigo. | Nobody comes three times to waste their time with me.
+jhon (proud): El sábado hay final. Con hinchas y todo: mi mamá y un señor que se equivoca de parque. Voy a mirarles el pie, y la vida, y no me voy a ir antes. | There's a final on Saturday. With fans and everything: my mum and a gentleman who keeps getting the wrong park. I'm going to watch their foot, and their whole life, and I'm not going to jump early.
+[lose_pro]
+jhon (dry): Me ganas porque te dejo. Mentira. Me ganas porque me ganas. | You beat me because I let you. That's a lie. You beat me because you beat me.
+jhon (glad): Otra vez. Pero primero agua. El Gato también se deshidrata. | Again. But water first. Cats get thirsty too.
+[draw]
+jhon (firm): Empate. Un empate es una victoria tímida. | A draw. A draw is a shy victory.
+[hewins]
+jhon (amazed): Gané. Espera. ¿Gané? | I won. Wait. Did I win?
+jhon (moved): Le voy a contar a mi viejo. Está en Huachipa, enterrado, pero escucha. | I'm going to tell my old man. He's in Huachipa, buried, but he listens.
+jhon (triumphant): ¡El Gato uno, el mundo cero! | The Cat one, the world nil!
+[secret]
+jhon (kind): Ya, para que no te vayas triste: el arquero no mira la pelota. Mira tu pie de apoyo. Adonde apunta, ahí vamos. | Here, so you don't leave sad: the keeper doesn't watch the ball. He watches your standing foot. Wherever it points, that's where we go.
+jhon (uneasy): No sé por qué te lo dije. | I don't know why I told you that.
+[jug]
+luana (serious): Somos los jueces. | We are the judges.
+mateo (doubtful): ¿De los de la playa? | The ones from the beach?
+piero (firm): De todo. Somos jueces de todo. | Of everything. We judge everything.
+[n10]
+mateo (excited): ¡Diez! | Ten!
+[n20]
+luana (excited): ¡Veinte! | Twenty!
+[n30]
+piero (amazed): ¡Treinta! ¡Ya es de verdad! | Thirty! This is for real now!
+[n40]
+mateo (panicked): ¡Cuarenta! ¡No respires! | Forty! Don't breathe!
+[n50]
+luana (shouting): ¡Cincuenta! ¡Cincuenta! | Fifty! Fifty!
+[jug_none]
+piero (kind): La pelota se cansó. No fuiste tú. | The ball got tired. It wasn't you.
+[jug_bronze]
+luana (serious): Nada mal para un debut. | Not bad for a debut.
+[jug_silver]
+mateo (glad): Mi primo hace treinta. Pero mi primo miente. | My cousin does thirty. But my cousin lies.
+[jug_gold]
+luana (amazed): No tenemos un número para eso. | We don't have a number for that.
+piero (serious): Hay que hacer otro cartel. | We'll have to make another sign.
+
+// ---------------------------------------------------------------- the chess tables
+## ch
+[tono_first]
+tono (cheerful): Siéntese, siéntese. Treinta y ocho años de cartero. Conozco todas las puertas de este distrito y ninguna apertura. | Sit down, sit down. Thirty-eight years a postman. I know every door in this district and not a single opening.
+[tono_again]
+tono (glad): ¿Otra? La anterior ya la olvidé. Esa es mi ventaja. | Another? I've already forgotten the last one. That's my advantage.
+tono (warm): Buenas. ¿Viene a jugar o trae carta? | Afternoon. Here to play, or do you have a letter?
+[tono_again2]
+tono (teasing): Volvió. ¿Me va a ganar rápido o vamos a conversar? | You're back. Will you beat me quickly, or shall we talk?
+tono (dry): Mi señora me dejó venir porque le dije que usted juega peor. | My wife let me come because I told her you play worse.
+[tono_no]
+tono (kind): Mire nomás. Mirar no paga franqueo. | Watch all you like. There's no postage on watching.
+[tono_slow]
+tono (teasing): He esperado cartas de Italia que llegaron antes. | I've waited for letters from Italy that got here sooner.
+[tono_checked]
+tono (surprised): ¿Jaque? ¿A mí? ¿Con acuse de recibo? | Check? Me? With proof of delivery?
+[tono_check]
+tono (proud): Jaque certificado. | Registered check.
+tono (happy): ¡Jaque! Toca el timbre y sale corriendo. | Check! Rings the bell and runs.
+[tono_queen]
+tono (sad): La dama. Se mudó sin dejar dirección. | The queen. Moved away and left no address.
+[tono_lost]
+tono (calm): Esa pieza ya estaba vieja. | That piece was getting old anyway.
+tono (dry): Devuélvase al remitente. | Return to sender.
+[tono_take]
+tono (glad): Esto me lo llevo yo. Firme aquí. | I'll take this one. Sign here.
+[tono_bad]
+tono (kind): ¿Ahí? ¿Ahí mismo? Bueno. Usted manda. | There? Right there? All right. You're the boss.
+[tono_good]
+tono (amazed): Ah, caramba. Eso no estaba en la ruta. | Good heavens. That wasn't on the route.
+[tono_back]
+tono (kind): Devuelva, devuelva. En el correo también se arrepentían. | Take it back, take it back. People changed their minds at the post office too.
+[tono_chat]
+tono (nostalgic): Una vez entregué una carta de amor con veinte años de retraso. Se casaron igual. | I once delivered a love letter twenty years late. They got married anyway.
+tono (thoughtful): Los perros me querían. Era el uniforme. Creían que yo era un árbol. | Dogs loved me. It was the uniform. They thought I was a tree.
+tono (warm): En la calle Berlín vivía una señora que se mandaba cartas a sí misma. Yo se las leía. | On Calle Berlín there was a lady who sent letters to herself. I used to read them to her.
+[tono_win1]
+tono (cheerful): Me ganó. Eso lo escribo y me lo mando. | You beat me. I'll write that down and post it to myself.
+[tono_win]
+tono (warm): Otra derrota. Las guardo por orden de llegada. | Another defeat. I file them in order of arrival.
+[tono_draw]
+tono (calm): Tablas. Carta sin destinatario. | A draw. A letter with no addressee.
+[tono_lose]
+tono (amazed): ¿Mate? ¿Yo a usted? No se lo cuente a nadie, que me ponen a trabajar otra vez. | Checkmate? Me, against you? Don't tell anyone, they'll put me back to work.
+tono (glad): Gané. Hoy hay flan en mi casa. | I won. There's flan at my house tonight.
+
+[betty_first]
+betty (sweet): Siéntate, hijita, hijito, lo que corresponda. Voy tejiendo. No te confíes: cuento los puntos y también las jugadas. | Sit down, sweetheart. I'll be knitting. Don't get too comfortable: I count the stitches, and the moves too.
+[betty_again]
+betty (warm): Llegaste a la manga izquierda. En la derecha perdí. | You're here for the left sleeve. I lost during the right one.
+betty (dry): Hoy traje lana gris. Es para perder con elegancia. | I brought grey wool today. It's for losing elegantly.
+[betty_again2]
+betty (sweet): Tú otra vez. Ya te estoy tejiendo algo. No preguntes qué. | You again. I'm knitting something for you. Don't ask what.
+betty (teasing): Le conté a mis amigas que te gano. No me hagas quedar mal. | I told my friends I beat you. Don't embarrass me.
+[betty_no]
+betty (kind): Mira, mira. Yo aprendí a jugar mirando a mi marido perder. | Do watch. I learned to play by watching my husband lose.
+[betty_slow]
+betty (sweet): Con calma. Ya voy por el cuello. | Take your time. I'm up to the collar.
+[betty_checked]
+betty (calm): Jaque, sí. Lo oí venir. Hacías ruido con la torre. | Check, yes. I heard it coming. Your rook was making noise.
+[betty_check]
+betty (sweet): Punto, cadena, jaque. | Knit, purl, check.
+betty (dry): Jaque, corazón. | Check, my dear.
+[betty_queen]
+betty (firm): Esa era mi dama. Tenía planes. | That was my queen. She had plans.
+[betty_lost]
+betty (calm): Se me fue un punto. | I dropped a stitch.
+betty (dry): Llévatelo. Combinaba mal. | Take it. It didn't match.
+[betty_take]
+betty (sweet): Con permiso. | Excuse me.
+betty (wry): Esto estaba suelto. | This one was loose.
+[betty_bad]
+betty (kind): Ay, corazón. Bueno. Uno también desteje. | Oh dear. Well. One can always unravel.
+[betty_good]
+betty (surprised): Mira qué bien. Se me cayó la aguja. | Well, look at that. I dropped my needle.
+[betty_back]
+betty (firm): Una vez te dejo. Dos, te cobro la lana. | I'll let you once. Twice, and I charge for the wool.
+[betty_chat]
+betty (nostalgic): Mi marido jugaba mejor. Pero avisaba. Se rascaba la oreja antes de sacrificar algo. | My husband played better. But he gave it away. He scratched his ear before he sacrificed something.
+betty (thoughtful): Esta chompa es para mi nieto de Canadá. No sé cuánto mide ahora. Le tejo lo que me acuerdo. | This jumper is for my grandson in Canada. I don't know how tall he is now. I knit what I remember.
+betty (dry): El profesor de allá no me saluda desde el dos mil once. Le gané con un alfil y una pulmonía. | The professor over there hasn't greeted me since two thousand and eleven. I beat him with a bishop and pneumonia.
+[betty_win1]
+betty (warm): Muy bien jugado. Toma, un gorro. Lo estaba tejiendo para el que me ganara. Llevaba cuatro años. | Very well played. Here, a hat. I was knitting it for whoever beat me. It took four years.
+[betty_win]
+betty (sweet): Ganaste. Ahora aguántame la madeja un ratito. | You won. Now hold my yarn for a moment.
+[betty_draw]
+betty (calm): Empate. Como mi matrimonio. | A draw. Like my marriage.
+[betty_lose]
+betty (sweet): Mate. No te pongas triste, que se corre la lana. | Checkmate. Don't be sad, you'll make the wool run.
+betty (teasing): Gané y terminé la manga. Buen día. | I won and I finished the sleeve. A good day.
+
+[ariana_first]
+ariana (serious): Hola. Soy Ariana. Mi entrenador dice que no diga que soy buena porque la gente se asusta. | Hi. I'm Ariana. My coach says I shouldn't say I'm good because people get scared.
+ariana (dry): Soy buena. | I'm good.
+[ariana_again]
+ariana (serious): ¿Practicaste? | Did you practise?
+ariana (dry): Hoy tengo solo una hora. Después me toca dar clase. | I've only got an hour today. Then I have a class to teach.
+[ariana_again2]
+ariana (determined): Estudié tu partida. La tengo en un cuaderno con tu cara. | I studied your game. I have it in a notebook, with your face.
+ariana (excited): ¡Viniste! Mis amigas no quieren jugar. Dicen que miro raro. | You came! My friends don't want to play. They say I look at them funny.
+[ariana_no]
+ariana (serious): Bueno. Si te da miedo, empieza con don Toño. | OK. If you're scared, start with Don Toño.
+[ariana_slow]
+ariana (dry): ¿Ya? ¿Ya? ¿Ya? | Now? Now? Now?
+[ariana_checked]
+ariana (serious): Lo vi hace tres jugadas. | I saw it three moves ago.
+[ariana_check]
+ariana (excited): ¡Jaque! Perdón. Jaque. | Check! Sorry. Check.
+ariana (dry): Jaque. No es nada personal. | Check. It's nothing personal.
+[ariana_queen]
+ariana (scared): Mi dama. Espera. No. Sí. Mi dama. | My queen. Wait. No. Yes. My queen.
+[ariana_lost]
+ariana (serious): Ese era de mentira. | That one was a decoy.
+[ariana_take]
+ariana (dry): Este ya no juega. | This one isn't playing any more.
+[ariana_bad]
+ariana (kind): ¿Quieres cambiar? A mis alumnos los dejo. | Want to take that back? I let my students do it.
+[ariana_good]
+ariana (surprised): Oh. Eso no estaba en mi cuaderno. | Oh. That wasn't in my notebook.
+[ariana_back]
+ariana (serious): Una. Mi entrenadora dice que en la vida no se puede. Pero esto es un parque. | One. My coach says you can't do that in life. But this is a park.
+[ariana_chat]
+ariana (thoughtful): El caballo es mi preferido porque nadie sabe adónde va. Ni él. | The knight is my favourite because nobody knows where it's going. Not even the knight.
+ariana (dry): El profesor dice que yo le recuerdo a él. Pero él es calvo. | The professor says I remind him of himself. But he's bald.
+ariana (dreamy): Este año quiero ganar el nacional. O perder menos. | This year I want to win the nationals. Or lose less.
+[ariana_win1]
+ariana (sad): Perdí. | I lost.
+ariana (serious): Voy a pedir un café. Bien cargado. | I'm getting a coffee. A strong one.
+[ariana_win]
+ariana (firm): Mañana a la misma hora. Trae tu cuaderno. | Tomorrow, same time. Bring your notebook.
+[ariana_draw]
+ariana (doubtful): ¿Tablas? Al menos esta vez no perdí el reloj. | A draw? At least I didn't lose on time.
+[ariana_lose]
+ariana (kind): Jugaste bien hasta la jugada seis. | You played well until move six.
+ariana (happy): Gané. ¿Quieres revancha? La primera va por cuenta de la casa. | I won. Want a rematch? The first one's on the house.
+
+[cabanillas_first]
+cabanillas (dignified): Dos mil cuatrocientas partidas en esta mesa. Doscientas doce derrotas. Las recuerdo todas. Las otras no. | Two thousand four hundred games at this table. Two hundred and twelve defeats. I remember every one of them. Not the others.
+cabanillas (calm): Siéntese. El té es de coca, el rival es de Barrios Altos. | Sit down. The tea is coca, the opponent is from Barrios Altos.
+[cabanillas_again]
+cabanillas (dry): Vuelve usted. La esperanza es una mala apertura, pero se juega mucho. | You're back. Hope is a poor opening, but it is often played.
+cabanillas (calm): Hoy me duele la rodilla. Aproveche. | My knee hurts today. Take advantage.
+[cabanillas_again2]
+cabanillas (warm): Derrota doscientos trece. Se sienta donde quiera. | Defeat number two hundred and thirteen. You may sit wherever you like.
+cabanillas (dry): Vino a confirmar que no fue suerte. Yo también. | You came to confirm it wasn't luck. So did I.
+[cabanillas_no]
+cabanillas (calm): Prudente. Es la primera cualidad de un jugador y la última de un taxista. | Prudent. The first quality of a player and the last of a taxi driver.
+[cabanillas_slow]
+cabanillas (calm): Piense. Yo tengo termo. | Think. I have a thermos.
+[cabanillas_checked]
+cabanillas (dry): Jaque. Qué amable en avisar. | Check. How kind of you to mention it.
+[cabanillas_check]
+cabanillas (calm): Jaque al rey. | Check.
+cabanillas (soft): Jaque. Respire. | Check. Breathe.
+[cabanillas_queen]
+cabanillas (thoughtful): La dama. En mil novecientos ochenta y seis la entregué por amor. Esta vez, por distraído. | The queen. In nineteen eighty-six I gave her up for love. This time, for not paying attention.
+[cabanillas_lost]
+cabanillas (calm): Era un préstamo. | That was a loan.
+[cabanillas_take]
+cabanillas (soft): Permítame. | Allow me.
+cabanillas (dry): Esto ya no lo necesita. | You won't be needing this.
+[cabanillas_bad]
+cabanillas (exasperated): No. Bueno. Ya la soltó. | No. Well. You've let go of it.
+[cabanillas_good]
+cabanillas (surprised): Interesante. Déjeme servirme té. | Interesting. Let me pour myself some tea.
+[cabanillas_chat]
+cabanillas (nostalgic): Aquí jugué con un ministro, un ladrón y un obispo. El único que devolvió las piezas fue el ladrón. | I've played a minister, a thief and a bishop here. The only one who gave the pieces back was the thief.
+cabanillas (instructive): La gente ataca al rey. Error. Hay que atacar al tiempo. | People attack the king. A mistake. One must attack time.
+cabanillas (sly): La señora Betty dice que me ganó. Tenía pulmonía. Yo. Yo tenía pulmonía. | Señora Betty says she beat me. There was pneumonia. Mine. I had pneumonia.
+[cabanillas_win1]
+cabanillas (moved): Doscientas trece. | Two hundred and thirteen.
+cabanillas (warm): Llevaba seis años en doscientas doce. Uno se acostumbra a un número. Tome este libro. Le escribí en los márgenes. Discúlpeme la letra y las certezas. | I'd been at two hundred and twelve for six years. One gets used to a number. Take this book. I've written in the margins. Forgive the handwriting, and the certainties.
+[cabanillas_win]
+cabanillas (glad): Otra más. Voy a necesitar una memoria más grande. | Another one. I'm going to need a bigger memory.
+[cabanillas_draw]
+cabanillas (calm): Tablas. El resultado más educado. | A draw. The most polite of results.
+[cabanillas_lose]
+cabanillas (kind): Mate. No se levante todavía. Mire la posición. Es bonita, aunque sea suya la culpa. | Checkmate. Don't get up yet. Look at the position. It's beautiful, even if it's your fault.
+cabanillas (dry): Mate. Dos mil doscientas y tantas. Esas no las cuento. | Checkmate. Two thousand two hundred and something. Those I don't count.
+
+## gy
+[first_maca]
+maritza (firm): Bienvenida a Fierro Vivo. Aquí el espejo no es para la foto. Es para la espalda. | Welcome to Fierro Vivo. The mirror in here isn't for selfies. It's for your back.
+maca (dry): Manejo diez horas al día. ¿Eso cuenta como ejercicio? | I drive ten hours a day. Does that count as exercise?
+maritza (deadpan): Cuenta como excusa. La primera clase es gratis. | It counts as an excuse. First class is free.
+[first_teo]
+maritza (firm): Tú eres el que vuela colgado de un trapo. | You're the one who flies around hanging from a rag.
+teo (warm): Novecientas veces. | Nine hundred times.
+maritza (dry): Novecientas veces sentado. Aquí también hay una banca, pero no es para eso. | Nine hundred times sitting down. We have a bench here too, but not for that.
+[again]
+maritza (cheerful): Volviste. El fierro no extraña a nadie, pero yo sí. | You're back. Iron doesn't miss anybody, but I do.
+maritza (dry): Calienta. El que no calienta después me cuenta su vida con una bolsa de hielo. | Warm up. Whoever doesn't ends up telling me their life story from behind an ice pack.
+maritza (firm): Sacúdete la calle. Aquí lo único que pesa es el fierro. | Shake the street off. In here the only thing that weighs is the iron.
+[tired]
+maritza (calm): Eso ya lo trabajaste hoy. Puedes repetir, pero el músculo ya se fue a dormir. | You've already worked that today. You can go again, but the muscle has gone to bed.
+[poor]
+maritza (kind): Me pagas cuando tengas. Lo apunto en la memoria, que ahí no se borra. | Pay me when you have it. I'll write it down in my memory. Nothing gets erased there.
+[bench_in]
+maritza (instructive): Espalda pegada, pies al piso. La barra baja sin miedo y sube sin drama. | Back flat, feet on the floor. The bar goes down without fear and up without drama.
+[n1]
+maritza (firm): ¡Una! | One!
+[n2]
+maritza (firm): ¡Dos! | Two!
+[n3]
+maritza (firm): ¡Tres! | Three!
+[n4]
+maritza (firm): ¡Cuatro! | Four!
+[n5]
+maritza (excited): ¡Cinco! | Five!
+[n6]
+maritza (excited): ¡Seis! | Six!
+[n7]
+maritza (straining): ¡Siete! ¡Una más! | Seven! One more!
+[n8]
+maritza (triumphant): ¡Ocho! ¡A la casa! | Eight! Bring it home!
+[bench_tilt]
+maritza (alert): ¡Se te ladea! ¡Nivela! | It's tipping! Level it!
+maritza (teasing): Derechita, como santo en procesión. | Nice and level, like a saint in a procession.
+[bench_slow]
+maritza (excited): ¡Vamos, sale, sale, sale! | Come on, it's going, it's going, it's going!
+maritza (firm): ¡No negocies con ella, empuja! | Don't negotiate with it, push!
+[bench_saved]
+maritza (calm): La tengo, la tengo. Nadie se muere en mi turno. | I've got it, I've got it. Nobody dies on my shift.
+maritza (dry): Te la quito yo. Pero la última repetición cuenta como mía. | I'm taking this off you. But that last rep counts as mine.
+[bench_bounce]
+maritza (outraged): ¡No la rebotes! ¡Es tu pecho, no una cama elástica! | Don't bounce it! That's your chest, not a trampoline!
+[bench_done]
+maritza (warm): Así. Mañana no vas a poder peinarte. Es buena señal. | Like that. Tomorrow you won't be able to comb your hair. That's a good sign.
+maritza (proud): Bonito. Esta serie la voy a contar en la cena. | Lovely. I'm going to talk about that set over dinner.
+[bench_up]
+maritza (glad): Eso ya te queda chico. La próxima le pongo más discos. | That's too small for you now. Next time I'm putting more plates on.
+[bag_in]
+maritza (instructive): Uno es la izquierda. Dos, la derecha. Tres, el gancho. Yo canto, tú pegas. El saco no perdona, pero tampoco demanda. | One is the left. Two, the right. Three, the hook. I call, you hit. The bag doesn't forgive, but it doesn't sue either.
+[c_1]
+maritza (firm): ¡Uno! | One!
+[c_12]
+maritza (firm): ¡Uno, dos! | One, two!
+[c_112]
+maritza (firm): ¡Uno, uno, dos! | One, one, two!
+[c_123]
+maritza (firm): ¡Uno, dos, tres! | One, two, three!
+[c_121]
+maritza (firm): ¡Uno, dos, uno! | One, two, one!
+[c_1k]
+maritza (firm): ¡Uno, patada! | One, kick!
+[c_12k]
+maritza (firm): ¡Uno, dos, patada! | One, two, kick!
+[c_1232]
+maritza (firm): ¡Uno, dos, tres, dos! | One, two, three, two!
+[c_2k3]
+maritza (firm): ¡Dos, patada, tres! | Two, kick, three!
+[c_d12]
+maritza (firm): ¡Esquiva! ¡Uno, dos! | Duck! One, two!
+[c_d3]
+maritza (firm): ¡Esquiva y tres! | Duck and three!
+[c_1123k]
+maritza (firm): ¡Uno, uno, dos, tres, patada! | One, one, two, three, kick!
+[bag_good]
+maritza (excited): ¡Eso sí sonó! | Now that made a noise!
+maritza (glad): ¡Con la cadera! ¡Así! | From the hip! Like that!
+[bag_bad]
+maritza (dry): Eso fue un dos. Yo canté un uno. | That was a two. I called a one.
+maritza (teasing): Le pegaste a otra cosa. Al orden, por ejemplo. | You hit something else there. The order, for example.
+[bag_slow]
+maritza (impatient): El saco se está enfriando. | The bag is getting cold.
+[bag_round2]
+maritza (firm): Segundo asalto. Más rápido, y ya sin ayuda. | Round two. Faster, and no more help.
+[bag_round3]
+maritza (hard): Último. Aquí es donde se van los que vinieron por la foto. | Last one. This is where the ones who came for the photo go home.
+[bag_done3]
+maritza (proud): Si el saco hablara, pediría disculpas. | If that bag could talk, it would apologise.
+[bag_done1]
+maritza (warm): Nada mal. El saco ya sabe tu nombre. | Not bad. The bag knows your name now.
+[bag_done0]
+maritza (kind): Hoy ganó el saco. Por puntos. | Today the bag won. On points.
+[run_in]
+maritza (teasing): Izquierda, derecha. Lo aprendiste al año de edad. Vamos a ver si te acuerdas. | Left, right. You learned it when you were one. Let's see if you remember.
+[run_chat]
+maritza (conspiratorial): Ese de la bicicleta lleva cuatro meses en el kilómetro tres. | The one on the bike has been at kilometre three for four months.
+maritza (dreamy): Yo fui tercera en los Bolivarianos. Nadie se acuerda de la cuarta. | I came third in the Bolivarian Games. Nobody remembers who came fourth.
+maritza (wry): El dueño quiere poner televisores. Le dije que para eso está la ventana. | The owner wants to put in televisions. I told him that's what the window is for.
+maritza (amused): En enero entran ochenta. En febrero quedan seis. A los seis los quiero como hijos. | Eighty walk in in January. Six are left in February. Those six are like family to me.
+[run_fast]
+maritza (firm): Subo la velocidad. No hables. Suda. | I'm turning it up. Don't talk. Sweat.
+maritza (sly): Un puntito más. Un puntito nada más. | One little notch more. Just one little notch.
+[run_back]
+maritza (alarmed): ¡Te come la faja! ¡Más pasos! | The belt's eating you! More steps!
+[run_front]
+maritza (dry): No te subas al tablero, que es caro. | Don't climb the console, it's expensive.
+[run_fall]
+maritza (calm): Todos vuelan una vez. | Everybody flies once.
+maritza (laughing): Quedó grabado. Digo... ¿estás bien? | We've got that on camera. I mean... are you all right?
+[run_done]
+maritza (glad): Baja despacio, que el piso se va a mover solo. | Step down slowly. The floor is going to move by itself.
+maritza (warm): Dos cuadras sin salir del local. Así es la vida moderna. | Two blocks without leaving the building. That's modern life for you.
+[level]
+maritza (proud): Se te nota. En la escalera, sobre todo. | It shows. On the stairs, most of all.
+maritza (warm): Hace una semana eso te mataba. Hoy solo te despeina. | A week ago that would have killed you. Today it just messes up your hair.
+[max]
+maritza (moved): No tengo más que enseñarte. Tengo más discos, pero no más que enseñarte. | I've nothing left to teach you. I've got more plates, but nothing left to teach you.
+[bye]
+maritza (cheerful): Come algo. Y no, una empanada no es proteína. | Eat something. And no, a pasty is not protein.
+maritza (warm): Estira antes de dormir. Y mañana también existe, así que vuelve. | Stretch before bed. And tomorrow exists as well, so come back.
+[no]
+maritza (dry): Mirar también cansa. Cierra la puerta. | Watching is tiring too. Close the door.
+[street]
+maritza (wry): Están pintando adentro. Hoy el fierro toma aire. | They're painting inside. Today the iron gets some fresh air.
+[inv_first_maca]
+nelly (cheerful): ¡Llegas tarde, corazón! Las Invencibles no esperamos ni a la jubilación. | You're late, sweetheart! The Invincibles wait for no one. We didn't even wait for retirement.
+maca (amused): ¿Y qué hay que hacer? | And what do I have to do?
+nelly (proud): Lo que yo haga, cuando yo lo haga. Tengo setenta y nueve años y una rodilla prestada. | Whatever I do, when I do it. I'm seventy-nine and I have a borrowed knee.
+[inv_first_teo]
+nelly (cheerful): ¡Uno joven! Chicas, no lo asusten. | A young one! Girls, don't scare him off.
+teo (amused): ¿Y qué hay que hacer? | And what do I have to do?
+nelly (proud): Lo que yo haga, cuando yo lo haga. Tengo setenta y nueve años y una rodilla prestada. | Whatever I do, when I do it. I'm seventy-nine and I have a borrowed knee.
+[inv_again]
+nelly (cheerful): Miren quién despertó. Háganle sitio. | Look who's up. Make some room.
+nelly (conspiratorial): Hoy toca festejo. Que nadie se rompa, que no hay seguro. | It's festejo today. Nobody break anything, there's no insurance.
+[inv_no]
+nelly (sly): La baranda también tiene público. Pero el público nunca adelgazó. | The railing has an audience too. But no audience ever lost weight.
+[inv_count]
+nelly (excited): ¡Cinco, seis, siete y...! | Five, six, seven, and...!
+[inv_call_up]
+nelly (excited): ¡Arriba! | Up!
+[inv_call_down]
+nelly (excited): ¡Abajo! | Down!
+[inv_call_left]
+nelly (excited): ¡Izquierda! | Left!
+[inv_call_right]
+nelly (excited): ¡Derecha! | Right!
+[inv_call_clap]
+nelly (excited): ¡Palma! | Clap!
+[inv_good]
+nelly (excited): ¡Eso! ¡Con sabor, que no es la cola del banco! | That's it! With flavour, this isn't the queue at the bank!
+nelly (laughing): ¡Mira esa cadera! ¡Tiene futuro! | Look at that hip! It has a future!
+[inv_bad]
+nelly (teasing): Tu otra izquierda, mi vida. | Your other left, my love.
+nelly (kind): No pasa nada. Betty lleva ocho años así. | It doesn't matter. Betty's been like that for eight years.
+[inv_betty]
+betty (dry): Yo vine por el desayuno. | I came for the breakfast.
+[inv_vilma]
+vilma (breathless): ¡Apuren, que dejé el arroz! | Hurry up, I left the rice on!
+[inv_zoila]
+zoila (cheerful): Yo sonrío despacio, por si acaso. | I smile slowly, just in case.
+[inv_nena]
+nena (dreamy): A esta hora los gatos también se estiran. | The cats are stretching at this hour too.
+[inv_end3]
+nelly (awed): Perfecto. Con permiso, voy a llamar a mi nieto para decirle que lo reemplacé. | Perfect. Excuse me, I'm going to call my grandson and tell him he's been replaced.
+[inv_end2]
+nelly (warm): Muy bien. Mañana a la misma hora, y trae galletas. | Very good. Same time tomorrow, and bring biscuits.
+[inv_end1]
+nelly (amused): Te falta ritmo, pero te sobra cara. Se acepta. | You're short on rhythm but long on nerve. Accepted.
+[inv_end0]
+nelly (kind): Estuviste presente. A mi edad eso es un montón. | You were present. At my age that's a great deal.
+[inv_gossip]
+nelly (conspiratorial): Te cuento algo que vi desde mi ventana. Mira tu mapa. | Let me tell you something I saw from my window. Look at your map.
+nelly (whispering): A Vilma no le digas que te dije. Mira tu mapa. | Don't tell Vilma I told you. Look at your map.

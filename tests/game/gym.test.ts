@@ -1,0 +1,41 @@
+// node tests/game/run.mjs gym.test.ts
+import assert from 'node:assert/strict';
+import { mock } from './mock';
+
+const M = await mock({ quiet: true }), { ctx, g } = M;
+ctx.ui = { fade: async () => {}, hud() {} };
+g.begin();
+for (const d of g.story.defs) g.story.state[d.id] = 'passed';
+g.testing = true;
+g.economy.cash = 2000;
+const gym = g.acts.def('gym')!, at = g.acts.places(gym)[0];
+ctx.env.setTime(11);
+await g.teleport(at.pos, at.yaw);
+let healed = 0, calls = 0;
+ctx.player.heal = (n: number) => { healed += n; };
+const pass = g.passTime.bind(g);
+const exercise = async (cancel: boolean) => {
+  let rounds = 0, done: boolean | null = null;
+  g.bot.start({ speed:60, answer:(q, n) => q === 'gym' && rounds++ ? n - 1 : 0 });
+  g.passTime = async (...args) => { calls++; return cancel ? false : pass(...args); };
+  void g.acts.start('gym', at).then(ok => { done = ok; });
+  for (let n = 0; done === null && n < 3000; n++) await M.tick(1, .05);
+  assert.equal(done, !cancel);
+  assert(!g.hud.black && !g.acts.active);
+  assert.deepEqual([...g.errors,...M.errors],[]);
+};
+await exercise(true);
+assert.equal(calls,1);
+assert.equal(healed,0);
+assert.equal(g.flags.fit.maca.arms,0);
+assert.equal(g.acts.data.gym.w,0);
+assert.equal(g.acts.data.medals?.gym_arms,undefined);
+assert.equal(g.acts.best.gym_kg,undefined);
+assert.equal(g.acts.times.gym,undefined);
+await exercise(false);
+assert.equal(calls,2);
+assert.equal(healed,6);
+assert.equal(g.flags.fit.maca.arms,1);
+assert(g.acts.best.gym_kg > 0);
+assert.equal(g.acts.times.gym,1);
+console.log('Interrupted and completed workout transitions passed');

@@ -1,0 +1,915 @@
+{
+  "_doc": "Voices of the live stories (src/game/live/*/lines.ts). who = speaker in lines.ts -> voice. A voice of tools/audio/speech/voices.json keeps its approved reference; the ones below are DESIGNED from these descriptions by VoxCPM2 (Apache-2.0): nobody was recorded, imitated or cloned. f0 = wanted median pitch in Hz, designs = descriptions tried, ref = sentence of the reference take, take = approved reference [design, seed] (chosen with voices.py), manner = added to every direction. manner = added to every direction of a voice. say = spelling for the engine only. A file assets_src/audio/barrio/<voice>.wav replaces the common reference of the same name (Maca: the reference of the new campaign recordings).",
+  "modules": [
+    "teo",
+    "deuda",
+    "blindado",
+    "origen",
+    "jose",
+    "bocina",
+    "sabor",
+    "theft",
+    "esquina",
+    "pena",
+    "rock",
+    "perdido"
+  ],
+  "who": {
+    "maca": "maca",
+    "teo": "teo",
+    "tello": "p_capitana",
+    "hernando": "r_ancla",
+    "cusi": "p_ronda",
+    "teo_ada": "v_ada",
+    "teo_fina": "v_fina",
+    "teo_milo": "v_milo",
+    "teo_lia": "v_lia",
+    "teo_bolo": "v_bolo",
+    "pocha": "v_pocha",
+    "quincena": "v_quincena",
+    "fideo": "v_fideo",
+    "ladrillo": "v_ladrillo",
+    "notario": "v_notario",
+    "nieves": "v_nieves",
+    "madre": "v_madre",
+    "cobra": "v_cobra",
+    "cobra2": "v_cobra2",
+    "casera2": "v_casera",
+    "Don Wilmer": "v_wilmer",
+    "El Jefe": "v_jefe",
+    "jose": "v_jose",
+    "dario": "v_dario",
+    "maca_pepa": "v_pepa",
+    "maca_vincho": "v_vincho",
+    "maca_ceci": "v_ceci",
+    "jose_sergio": "v_sergio",
+    "ramiro": "p_duro",
+    "braulio": "p_chofer",
+    "witness": "p_calida",
+    "payaso": "p_bufon",
+    "payasa": "p_calida",
+    "florista": "p_seria",
+    "florista_m": "p_joven",
+    "sencillo_m": "p_sereno",
+    "sencillo_f": "p_firme",
+    "arequipa_a": "p_ronca",
+    "arequipa_b": "p_calida",
+    "violeta": "p_calida",
+    "sol": "p_ronca",
+    "jimena": "p_vivaz",
+    "beto_teclas": "p_claro",
+    "tia_pocha": "v_pocha",
+    "nico": "p_sereno",
+    "flor": "p_casera",
+    "cliente_a": "p_formal",
+    "cliente_b": "p_agudo",
+    "clienta_a": "p_seria",
+    "clienta_b": "p_vivaz",
+    "yerson": "p_picaro",
+    "marisol": "p_ronca",
+    "wilmer": "p_grave",
+    "repartidor": "p_agudo",
+    "yesenia": "p_vivaz",
+    "milagros": "p_calida",
+    "charo": "p_firme",
+    "fabian": "p_claro",
+    "ambulante": "p_formal",
+    "senora": "p_firme",
+    "choro_mano": "p_picaro",
+    "choro_piloto": "p_duro",
+    "choro_luna": "p_joven",
+    "campana": "p_joven",
+    "llantero": "p_chofer",
+    "yordy": "v_yordy",
+    "sereno": "v_escolta",
+    "julia": "p_firme",
+    "beto": "p_claro",
+    "veneno": "p_ronca",
+    "fermin": "v_fermin",
+    "portero": "v_portero",
+    "tecnico": "v_tecnico",
+    "administrador": "v_admin",
+    "permisos": "v_permisos",
+    "patrullas": "v_patrullas",
+    "garza_seg": "p_duro"
+  },
+  "manner": {
+    "maca": "Peruvian Spanish",
+    "v_jose": "unhurried",
+    "v_yordy": "fast, warm"
+  },
+  "say": {
+    "Huamán": "Uamán"
+  },
+  "voices": {
+    "v_ada": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        165,
+        250
+      ],
+      "designs": [
+        "Peruvian woman, 41 years old, paragliding coach, clear warm outdoors voice, confident and teasing, Andean Pacific Spanish from Lima, clear s sounds",
+        "Mujer peruana de cuarenta y dos años, instructora de vuelo, voz clara, firme y cariñosa, español andino peruano, pronuncia todas las eses",
+        "Peruvian woman from Lima, 40 years old, slightly husky steady voice, ironic smile, Andean Peruvian Spanish, crisp consonants"
+      ],
+      "ref": "Primero miras el mar, después miras las aves, y recién después miras la vela. Los que se apuran, mis alumnos, terminan colgados de los postes."
+    },
+    "v_fina": {
+      "sex": "f",
+      "age": "senior",
+      "f0": [
+        150,
+        235
+      ],
+      "designs": [
+        "Peruvian woman, 57 years old, bus terminal porter from the north, deep husky dry voice, sharp humour, Andean Peruvian Spanish, clear s sounds",
+        "Señora peruana de cincuenta y ocho años, trabajadora de un terminal de buses, voz grave, ronca y seca, español andino peruano, pronuncia todas las eses",
+        "Older Peruvian woman, 60 years old, low raspy affectionate voice, blunt and funny, Andean Pacific Spanish, crisp consonants",
+        "Peruvian woman from the north, 58 years old, low husky dry voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Treinta años bajando maletas de los buses, hijo. Las más pesadas nunca son las grandes. Son las que traen los sueños de toda la casa."
+    },
+    "v_milo": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        115,
+        195
+      ],
+      "designs": [
+        "Young Peruvian man, 23 years old, light restless voice, honest and nervous, Andean Peruvian Spanish, clear s sounds",
+        "Joven peruano de veintitrés años, del norte del Perú, voz ligera, apurada y sincera, español andino peruano, pronuncia todas las eses",
+        "A young man from Peru, 24 years old, bright tenor voice, a bit out of breath, Andean Pacific Spanish, crisp consonants",
+        "Young Peruvian man from the north, 23 years old, light sincere hurried voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Yo solo quería mandarles plata a mis viejos, causa. Me dijeron que eran unos viajes nomás, y después ya no supe cómo salirme."
+    },
+    "v_lia": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        175,
+        265
+      ],
+      "designs": [
+        "Peruvian woman from Lima, 33 years old, dry precise voice, sceptical, quick mind, Andean Pacific Spanish, clear s sounds",
+        "Mujer limeña de treinta y cuatro años, voz clara, seca y lista, español peruano, pronuncia todas las eses, no se deja engañar",
+        "A sharp Peruvian woman, 32 years old, medium pitched cool voice, sarcastic, Andean Peruvian Spanish, crisp consonants"
+      ],
+      "ref": "Tengo los mensajes, tengo los recibos y tengo todas las tardes libres. Así que cuéntame despacito, desde el principio, y sin adornos."
+    },
+    "v_bolo": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        85,
+        145
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds",
+        "Hombre peruano de treinta años, grandote y noble, voz grave y suave, español andino peruano, pronuncia todas las eses",
+        "A big kind Peruvian man, 31 years old, low round voice, slow and sincere, Andean Pacific Spanish from Lima, crisp consonants",
+        "Big gentle Peruvian man with highland parents, 30 years old, low soft sincere voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "v_pocha": {
+      "sex": "f",
+      "age": "senior",
+      "f0": [
+        155,
+        260
+      ],
+      "designs": [
+        "Peruvian street cook, 62 years old, husky warm motherly voice, sharp tongue, Andean Peruvian Spanish, clear s sounds",
+        "Señora peruana de sesenta y dos años, anticuchera de Lima, voz ronca, cariñosa y pícara, español andino peruano, pronuncia todas las eses",
+        "Older Peruvian woman from Lima, 63 years old, hoarse lively voice, affectionate and bossy, Andean Pacific Spanish, crisp consonants"
+      ],
+      "ref": "Venga, hijita, siéntese, que los anticuchos ya están. Cuarenta años en esta esquina, con las mismas manos y las mismas brasas."
+    },
+    "v_quincena": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        95,
+        165
+      ],
+      "designs": [
+        "Peruvian man, 38 years old, smug small-time extortionist, silky nasal voice, false courtesy, Andean Pacific Spanish from Lima, clear s sounds",
+        "Hombre limeño de treinta y ocho años, voz melosa, burlona y amenazante, español andino peruano, pronuncia todas las eses, habla bajito",
+        "A Peruvian loan shark, 39 years old, smooth sly mid-low voice, smiling while threatening, Andean Peruvian Spanish, crisp consonants",
+        "Peruvian man from Lima, 40 years old, husky oily voice, vain and mocking, Andean Pacific Spanish, sharp s sounds",
+        "Peruvian man from Lima with highland parents, 38 years old, sly silky mocking voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Buenas noches, señores. Yo no vengo a molestar a nadie. Yo vengo a cobrar, que es distinto, y los negocios son los negocios, pues."
+    },
+    "v_fideo": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        125,
+        215
+      ],
+      "designs": [
+        "Skinny Peruvian man, 24 years old, thin high uneasy voice, clumsy and good hearted, Andean Peruvian Spanish, clear s sounds",
+        "Joven limeño de veinticuatro años, flaco y asustadizo, voz delgada y aguda, español andino peruano, pronuncia todas las eses",
+        "A timid young Peruvian man, 25 years old, light reedy voice, comic and apologetic, Andean Pacific Spanish from Lima, crisp consonants"
+      ],
+      "ref": "Jefe, yo decía nomás. Las señoras nos miran feo, los perros nos ladran, y a mí ya me duelen los brazos de cargar estas bolsas."
+    },
+    "v_ladrillo": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        70,
+        120
+      ],
+      "designs": [
+        "Huge Peruvian man, 36 years old, very deep gravelly slow voice, few words, Andean Peruvian Spanish, clear s sounds",
+        "Hombre peruano enorme de treinta y seis años, voz gravísima, áspera y lenta, español andino peruano, pronuncia todas las eses",
+        "A massive Peruvian bouncer, 37 years old, deep bass rumbling voice, tired and blunt, Andean Pacific Spanish, crisp consonants"
+      ],
+      "ref": "Yo no hablo mucho. Me pagan por estar parado atrás. Los lunes, los jueves y los domingos descanso, y veo novelas con mis hijas."
+    },
+    "v_notario": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        80,
+        140
+      ],
+      "designs": [
+        "Elderly Peruvian notary, 66 years old, thin dry extremely polite voice, slow perfect diction, cold, old-fashioned Lima Spanish, clear s sounds",
+        "Señor limeño de sesenta y seis años, notario, voz seca, pausada y educadísima, dicción antigua, español peruano, pronuncia todas las eses",
+        "An old Peruvian gentleman, 67 years old, papery quiet voice, precise and icy courtesy, Andean Pacific Spanish, crisp consonants",
+        "Peruvian clerk of 65 years, low calm voice, formal and unhurried, Andean Peruvian Spanish, sharp s sounds",
+        "Old Peruvian notary with highland parents, 66 years old, dry quiet courteous voice, soft Andean Spanish, sharp s sounds, slow precise rhythm"
+      ],
+      "ref": "Tome asiento, por favor. Los papeles están en orden, los sellos están en orden, y las personas, como usted sabe, son lo único que se desordena."
+    },
+    "v_nieves": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        160,
+        235
+      ],
+      "designs": [
+        "Peruvian secretary, 46 years old, flat quiet deadpan voice, extremely precise, Andean Peruvian Spanish, clear s sounds",
+        "Mujer peruana de cuarenta y seis años, secretaria, voz baja, plana y exacta, sin emoción, español andino peruano, pronuncia todas las eses",
+        "A calm Peruvian woman, 45 years old, soft even low voice, emotionless and polite, Andean Pacific Spanish, crisp consonants"
+      ],
+      "ref": "Buenas noches. Las citas son a las once, los pagos son por adelantado y las quejas son los martes. Los martes no atendemos."
+    },
+    "v_madre": {
+      "sex": "f",
+      "age": "elder",
+      "f0": [
+        165,
+        270
+      ],
+      "designs": [
+        "Peruvian mother, 72 years old, thin trembling loving voice, Andean Peruvian Spanish, clear s sounds",
+        "Señora peruana de setenta y dos años, voz delgada, temblorosa y cariñosa, español andino peruano, pronuncia todas las eses"
+      ],
+      "ref": "Hijito, ¿ya comiste? Los domingos te espero siempre con la mesa puesta, los dos platos y las papitas que te gustan."
+    },
+    "v_cobra": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        90,
+        155
+      ],
+      "designs": [
+        "Peruvian man, 34 years old, street collector, cool insolent voice, half smile, Andean Pacific Spanish from Lima, clear s sounds",
+        "Hombre limeño de treinta y cuatro años, voz fría y conchuda, español andino peruano, pronuncia todas las eses",
+        "A Peruvian street tough, 35 years old, medium low rough voice, mocking, Andean Peruvian Spanish, crisp consonants",
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "v_cobra2": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        80,
+        140
+      ],
+      "designs": [
+        "Heavy Peruvian man, 42 years old, thick hoarse voice, grumbling, Andean Peruvian Spanish, clear s sounds",
+        "Hombre peruano gordo de cuarenta y dos años, voz gruesa, ronca y quejosa, español andino peruano, pronuncia todas las eses",
+        "Heavy Peruvian man with highland parents, 42 years old, hoarse grumbling low voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "A mí me duelen los pies, oe. Todos los días las mismas calles, los mismos puestos y las mismas caras largas. Ya me cansé, pues."
+    },
+    "v_casera": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        170,
+        270
+      ],
+      "designs": [
+        "Peruvian market seller, 44 years old, strong lively voice, indignant and warm, Andean Peruvian Spanish, clear s sounds",
+        "Casera peruana de cuarenta y cuatro años, vendedora de frutas, voz fuerte y viva, español andino peruano, pronuncia todas las eses",
+        "Peruvian woman, 45 years old, fruit seller in Lima, bright tired voice, honest, Andean Pacific Spanish, crisp consonants",
+        "Peruvian fruit seller with highland parents, 45 years old, strong lively voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Las paltas están buenas, señorita, están para hoy y para mañana. Desde las cinco estoy parada acá, y recién hago las primeras ventas."
+    },
+    "v_wilmer": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        95,
+        170
+      ],
+      "designs": [
+        "Peruvian driver, 58 years old, worried kind talkative voice, a little hoarse, comic, Andean Peruvian Spanish, clear s sounds",
+        "Señor peruano de cincuenta y ocho años, chofer, voz ronca, bonachona y asustada, español andino peruano, pronuncia todas las eses",
+        "An older Peruvian man, 59 years old, warm husky anxious voice, humble and funny, Andean Pacific Spanish, crisp consonants",
+        "Peruvian man from Lima with highland parents, 58 years old, armoured truck driver, kind worried low voice, strong Andean Spanish, sharp s sounds, gentle rhythm",
+        "Señor peruano de cincuenta y nueve años, chofer, hijo de ayacuchanos, voz grave, humilde y graciosa, español andino peruano, eses marcadas"
+      ],
+      "ref": "Treinta años manejando, señorita, y nunca me pasó nada. Hoy salgo con mis cajas, con mis papeles y con mi almuerzo, y mire usted cómo estamos."
+    },
+    "v_jefe": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        90,
+        165
+      ],
+      "designs": [
+        "Peruvian gang leader, 41 years old, loud rough commanding voice, Andean Peruvian Spanish, clear s sounds",
+        "Hombre peruano de cuarenta y un años, jefe de una banda, voz fuerte, ronca y mandona, español andino peruano, pronuncia todas las eses",
+        "A Peruvian robber boss, 43 years old, hoarse impatient voice, barking orders, Andean Pacific Spanish, crisp consonants"
+      ],
+      "ref": "¡Rápido, rápido, que no tenemos toda la noche! ¡Las cajas, muchachos, solo las cajas! ¡Después descansamos, después comemos!"
+    },
+    "v_jose": {
+      "speed": 0.92,
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        80,
+        125
+      ],
+      "designs": [
+        "Peruvian businessman, 43 years old, warm resonant baritone, silky and poised, charming, slow lazy delivery, upper class Lima Spanish, clear s sounds",
+        "Empresario limeño de cuarenta y tres años, barítono cálido y resonante, voz sedosa, encantadora y pausada, español peruano culto, pronuncia todas las eses",
+        "A cultured Peruvian man, 43 years old, deep velvety theatre voice, amused, never in a hurry, Andean Pacific Spanish from Lima, crisp consonants",
+        "Elegant Peruvian man in his early forties, rich warm low voice, seductive and calm, savouring every word, Andean Peruvian Spanish, sharp s sounds",
+        "Peruvian gentleman, 44 years old, resonant baritone, relaxed charm with quiet danger, refined Lima diction, clear s sounds",
+        "Peruvian businessman, 43 years old, deep warm baritone, elegant and amused, soft Andean Pacific Spanish, sharp clear s sounds, slow gentle rhythm"
+      ],
+      "ref": "Las mejores funciones, querido, son las que nadie se atreve a interrumpir. Las luces bajan, las voces se apagan, y todos esperan a que yo me siente."
+    },
+    "v_dario": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        115,
+        175
+      ],
+      "designs": [
+        "Peruvian man, 39 years old, gentle amused tenor, affectionate, thoughtful, Andean Pacific Spanish from Lima, clear s sounds",
+        "Hombre limeño de treinta y nueve años, tenor suave, risueño y cariñoso, español peruano, pronuncia todas las eses",
+        "A kind Peruvian man, 39 years old, light warm voice, tender humour, clear conviction, Andean Peruvian Spanish, crisp consonants",
+        "Peruvian man from Lima, 38 years old, soft bright voice, intimate and sincere, educated, sharp s sounds",
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "v_pepa": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        170,
+        255
+      ],
+      "designs": [
+        "Peruvian woman, 32 years old, rally driver, wry bright voice with regret underneath, Andean Pacific Spanish from Lima, clear s sounds",
+        "Mujer limeña de treinta y dos años, piloto de rally, voz clara, pícara y sincera, español andino peruano, pronuncia todas las eses",
+        "A Peruvian woman, 33 years old, lively slightly husky voice, joking to hide her guilt, Andean Peruvian Spanish, crisp consonants"
+      ],
+      "ref": "Las curvas no perdonan, amiga, pero avisan. Yo todas las noches vuelvo a las mismas curvas, y todas las noches quiero frenar antes."
+    },
+    "v_vincho": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        85,
+        145
+      ],
+      "designs": [
+        "Peruvian taxi dispatcher, 48 years old, earthy warm rough voice, streetwise, Andean Peruvian Spanish, clear s sounds",
+        "Hombre peruano de cuarenta y ocho años, despachador de taxis, voz ronca, terrosa y amable, español andino peruano, pronuncia todas las eses",
+        "A Peruvian man, 49 years old, low weathered voice, tired and kind, Andean Pacific Spanish from Lima, crisp consonants",
+        "Peruvian taxi dispatcher with highland parents, 48 years old, low rough kind voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Atentos, móviles. Las pistas están mojadas y los pasajeros están apurados. Vayan despacito nomás, que las familias esperan."
+    },
+    "v_ceci": {
+      "sex": "f",
+      "age": "senior",
+      "f0": [
+        160,
+        250
+      ],
+      "designs": [
+        "Peruvian mother, 63 years old, retired office cleaner, firm wise voice, sharp tongue, Andean Peruvian Spanish, clear s sounds",
+        "Señora peruana de sesenta y tres años, voz firme, sabia y directa, algo ronca, español andino peruano, pronuncia todas las eses",
+        "Older Peruvian woman, 62 years old, dry steady affectionate voice, no nonsense, Andean Pacific Spanish, crisp consonants",
+        "Peruvian mother from the highlands living in Lima, 63 years old, firm husky wise voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Yo limpié esas oficinas veinte años, hija. Los señores dejan los papeles en los tachos porque piensan que nosotras no sabemos leer."
+    },
+    "v_sergio": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        110,
+        190
+      ],
+      "designs": [
+        "Peruvian man, 34 years old, nervous debt collector, tense quick voice, swallows hard, Andean Peruvian Spanish, clear s sounds",
+        "Hombre limeño de treinta y cuatro años, voz tensa, apurada y nerviosa, español andino peruano, pronuncia todas las eses",
+        "A Peruvian man, 35 years old, strained medium voice, eager to please, frightened, Andean Pacific Spanish from Lima, crisp consonants",
+        "Peruvian man from Lima with highland parents, 34 years old, tense nervous voice, strong Andean Spanish, sharp s sounds, quick rhythm"
+      ],
+      "ref": "Jefe, disculpe la hora. Ya pasé por los puestos, ya hice las cuentas dos veces, y no me salen. Las señoras dicen que no tienen más."
+    },
+    "p_sereno": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        78,
+        142
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_formal": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        88,
+        160
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_joven": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        106,
+        193
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_picaro": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        130,
+        236
+      ],
+      "designs": [
+        "A cheeky Peruvian man, 28 years old, bright quick voice, Andean Pacific Spanish from Lima, clear s sounds, smiling"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_chofer": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        108,
+        196
+      ],
+      "designs": [
+        "A cheeky Peruvian man, 28 years old, bright quick voice, Andean Pacific Spanish from Lima, clear s sounds, smiling"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_bufon": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        147,
+        267
+      ],
+      "designs": [
+        "A cheeky Peruvian man, 28 years old, bright quick voice, Andean Pacific Spanish from Lima, clear s sounds, smiling"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_grave": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        62,
+        113
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "p_duro": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        107,
+        194
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_claro": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        121,
+        219
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_agudo": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        162,
+        293
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_vivaz": {
+      "sex": "f",
+      "age": "young",
+      "f0": [
+        203,
+        368
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_calida": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        182,
+        329
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_firme": {
+      "sex": "f",
+      "age": "senior",
+      "f0": [
+        153,
+        277
+      ],
+      "designs": [
+        "Señora peruana de sesenta y tres años, voz firme, sabia y directa, algo ronca, español andino peruano, pronuncia todas las eses"
+      ],
+      "ref": "Yo limpié esas oficinas veinte años, hija. Los señores dejan los papeles en los tachos porque piensan que nosotras no sabemos leer."
+    },
+    "p_casera": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        178,
+        322
+      ],
+      "designs": [
+        "Señora peruana de sesenta y tres años, voz firme, sabia y directa, algo ronca, español andino peruano, pronuncia todas las eses"
+      ],
+      "ref": "Yo limpié esas oficinas veinte años, hija. Los señores dejan los papeles en los tachos porque piensan que nosotras no sabemos leer."
+    },
+    "p_seria": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        166,
+        300
+      ],
+      "designs": [
+        "Señora peruana de sesenta y tres años, voz firme, sabia y directa, algo ronca, español andino peruano, pronuncia todas las eses"
+      ],
+      "ref": "Yo limpié esas oficinas veinte años, hija. Los señores dejan los papeles en los tachos porque piensan que nosotras no sabemos leer."
+    },
+    "p_ronca": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        142,
+        257
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_nocturno": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        75,
+        145
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "p_control": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        85,
+        165
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_toro": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        70,
+        135
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "p_mozo": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        95,
+        180
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_combi": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        95,
+        190
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_vuelo": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        90,
+        175
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_criollo": {
+      "sex": "m",
+      "age": "elder",
+      "f0": [
+        80,
+        160
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "p_ronda": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        95,
+        180
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_cocina": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        85,
+        170
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_directa": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        155,
+        265
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "p_pregon": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        120,
+        260
+      ],
+      "designs": [
+        "Peruvian man from Lima with highland parents, 34 years old, cool insolent voice, strong Andean Spanish, sharp s sounds"
+      ],
+      "ref": "Casera, buenas tardes. Usted ya sabe cómo es esto: todos los jueves, a las seis, sin falta. Así estamos tranquilos los dos, pues."
+    },
+    "p_sargento": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        75,
+        150
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_bodega": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        85,
+        170
+      ],
+      "designs": [
+        "Peruvian man, 30 years old, big gentle man, low soft hurt voice, sincere, Andean Peruvian Spanish, clear s sounds"
+      ],
+      "ref": "Yo no estoy molesto, estoy triste, que es distinto. Los dos crecimos en las mismas calles, y pensé que entre nosotros las cosas eran claras."
+    },
+    "p_reparto": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        100,
+        190
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "p_capitana": {
+      "sex": "f",
+      "age": "adult",
+      "f0": [
+        150,
+        245
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "v_yordy": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        150,
+        260
+      ],
+      "designs": [
+        "A funny Peruvian man, 27 years old, lively tenor, talks fast, warm, pleading, Andean Peruvian Spanish, crisp consonants"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. Yo salí de mi casa a las seis, y a las seis y media ya estaba perdido, pues."
+    },
+    "v_escolta": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        65,
+        110
+      ],
+      "designs": [
+        "Hombre peruano de cuarenta años, sereno municipal de Lima, voz seca, aburrida y educada, español andino peruano, eses marcadas"
+      ],
+      "ref": "Buenas noches, señor. Esta calle se cierra a las once. Si me hace el favor, circule despacio y por la derecha, pues."
+    },
+    "v_fermin": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        85,
+        190
+      ],
+      "designs": [
+        "Hombre peruano de cuarenta años, sereno municipal de Lima, voz seca, aburrida y educada, español andino peruano, eses marcadas (v_escolta moved by pitch 6 and voice size 1 semitones, tts.shift)"
+      ],
+      "ref": "Buenas noches, señor. Esta calle se cierra a las once. Si me hace el favor, circule despacio y por la derecha, pues."
+    },
+    "v_portero": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        60,
+        110
+      ],
+      "designs": [
+        "Hombre peruano de cuarenta años, sereno municipal de Lima, voz seca, aburrida y educada, español andino peruano, eses marcadas (v_escolta, voice size -2 semitones; the finished line -1 pitch, -1.5 size, tts.shift)"
+      ],
+      "ref": "Buenas noches, señor. Esta calle se cierra a las once. Si me hace el favor, circule despacio y por la derecha, pues."
+    },
+    "v_tecnico": {
+      "sex": "m",
+      "age": "young",
+      "f0": [
+        140,
+        240
+      ],
+      "designs": [
+        "Peruvian theatre director, 39 years old, gentle clear tenor, warm smile, soft Andean Spanish, sharp s sounds, gentle rhythm (p_agudo, pitch -3 semitones, tts.shift)"
+      ],
+      "ref": "Tú siempre dices que las flores son para los estrenos, y yo siempre te las traigo los martes. Los martes también merecen aplausos, mi amor."
+    },
+    "v_admin": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        80,
+        150
+      ],
+      "designs": [
+        "Peruvian man from the highlands, 38 years old, polite clear medium voice, strong Andean Spanish, sharp s sounds, gentle rhythm (bank voice m.7.0, pitch -1, voice size -1 semitones, tts.shift)"
+      ],
+      "ref": "Al fondo hay sitio, causa, suba nomás. El pasaje es completo, pues, y las mochilas van adelante, como siempre."
+    },
+    "v_permisos": {
+      "sex": "m",
+      "age": "senior",
+      "f0": [
+        100,
+        230
+      ],
+      "designs": [
+        "Old Peruvian fish seller from Lima, 65 years old, deadpan tired dignified voice, slightly hoarse, dry comic, strong Andean Spanish, sharp s sounds (fermin.0.1, pitch -4, voice size -1 semitones, tts.shift)"
+      ],
+      "ref": "Treinta años en esta esquina, señor, y todos los días la misma pregunta. El pescado está ahí, la sartén está fría, y yo estoy descansando, pues."
+    },
+    "v_patrullas": {
+      "sex": "m",
+      "age": "adult",
+      "f0": [
+        65,
+        125
+      ],
+      "designs": [
+        "Hombre peruano de cuarenta años, sereno municipal de Lima, voz seca, aburrida y educada, español andino peruano, eses marcadas (v_escolta, pitch +1, voice size -1 semitones; the finished line +2 pitch, +1 size, tts.shift)"
+      ],
+      "ref": "Buenas noches, señor. Esta calle se cierra a las once. Si me hace el favor, circule despacio y por la derecha, pues."
+    }
+  }
+}

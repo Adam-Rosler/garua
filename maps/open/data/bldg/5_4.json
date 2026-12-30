@@ -1,0 +1,4 @@
+[
+{"id":"bsi6kuh0","poly":[[755.91,645.77],[752.1,631.26],[744.36,633.3],[748.17,647.81]],"h":10.23,"fl":3,"fh":3.35,"gh":3.53,"use":"school","style":"institutional","seed":13304345,"edges":"ASAA","front":1,"door":[1,0.794],"garage":[1,0.231,3],"street":"Calle 15 de Enero","col":[0.8,0.66,0.32],"site":"b81gg889"},
+{"id":"bxn7fdxb","poly":[[743.29,585.63],[756.72,591.79],[770.11,561.9],[756.55,555.45]],"h":15.01,"fl":4,"fh":3.59,"gh":4.24,"use":"museum","style":"institutional","seed":7295065,"edges":"SSSS","front":1,"door":[1,0.5],"street":"Calle 15 de Enero","col":[0.27,0.11,0.06],"lm":"parque_reducto"}
+]

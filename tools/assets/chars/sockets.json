@@ -1,0 +1,69 @@
+{
+ "_note": "offsets in the local frame of `joint` (metres, quaternion xyzw = socket orientation in the joint frame). Class independent (hands of all adult classes agree within 2 mm); children: scale pos by handScale",
+ "handScale": {
+  "m": 1.0,
+  "f": 1.0,
+  "cm": 0.8,
+  "cf": 0.8
+ },
+ "grip_r": {
+  "joint": "hand_r",
+  "pos": [
+   0.08,
+   0.022,
+   0.0
+  ],
+  "quat": [
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "use": "centre of the closed fist; +Z barrel / blade / pointing index finger, +Y thumb side, +X out of the palm"
+ },
+ "grip_l": {
+  "joint": "hand_l",
+  "pos": [
+   0.08,
+   0.022,
+   0.0
+  ],
+  "quat": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "use": "same for the left hand; +X out of the back of the hand"
+ },
+ "phone_r": {
+  "joint": "hand_r",
+  "pos": [
+   0.085,
+   0.018,
+   -0.004
+  ],
+  "quat": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "use": "flat object lying in the palm: +Y along the fingers (long axis of a phone), +Z out of the palm (screen side)"
+ },
+ "phone_l": {
+  "joint": "hand_l",
+  "pos": [
+   0.085,
+   0.018,
+   0.004
+  ],
+  "quat": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "use": "same for the left hand"
+ }
+}

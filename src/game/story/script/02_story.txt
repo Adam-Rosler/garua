@@ -1,0 +1,503 @@
+// GARÚA — screenplay, second half.
+
+## m08
+[nena]
+nena (proud): ¿Plomita con blanco? Acá en Kennedy hay noventa y cuatro gatos, señorita. Y cada uno tiene abogado. | Grey and white? Here in Kennedy there are ninety-four cats, miss. Each with its own lawyer.
+maca (dry): Tiene un collar nuevo. Con cascabel. | She has a new collar. With a bell.
+nena (delighted): ¡La Milka, pues! Esa no vive acá. Viene de visita, como los artistas. | Oh, Milka! She doesn’t live here. She drops in like a visiting celebrity.
+nena (knowing): Le gustan las anchovetas y la gente triste. Usted va bien encaminada. | She likes anchovies and sad people. You're on the right track.
+[search]
+maca (embarrassed): ¡Milka! ¡Milkita! Pucha, si me vieran los del rally. | Milka! Milkita! If the rally crew could see me now.
+maca (dry): Tú no. Tú tampoco. Oye, tú eres perro. | Not you. Not you either. Hang on, you’re a dog.
+maca (dry): Disculpe, jefe. Busco a una colega suya. | Excuse me, sir. Looking for a colleague of yours.
+[found]
+maca (whispering): Ahí estás. Quietita, pe. No corras. | There you are. Easy, girl. Don’t run.
+maca (resigned): Se fue. | She’s off.
+[father]
+anselmo (kind): Hija, la misa es a las siete. | My dear, mass is at seven.
+maca (breathless): Padre, se le metió una gata. | Father, a cat slipped in.
+anselmo (kind): La Milka. Viene por el órgano. Ni el sacristán llega tan puntual. | Milka. She comes for the organ. Even the sacristan can’t beat her here.
+anselmo (kind): Ahí adelante, al pie del órgano. Despacito, ah. Ni le mencione a los perros. | Up front by the organ. Go slowly. Don’t even mention dogs.
+[card]
+maca (soft): Ven, reina. Préstame tu cuellito. | Come here, sweetheart. Let me see that collar.
+maca (thoughtful): El cascabel no suena porque no es un cascabel. | The bell doesn't ring because it isn't a bell.
+maca (amazed): Beto le puso una memoria a la gata. Este huevón no está bien de la cabeza. | Beto put a memory card on a cat. That idiot’s out of his mind.
+[photos]
+teo (thoughtful): A ver. Cisterna, cisterna, hueco, cisterna. ¿Y el paisaje? Bien, gracias. | Let’s see. Tanker, tanker, hole, tanker. So much for the scenery.
+maca (alert): Espera. Esa última. | Wait. That last one.
+teo (amused): Es Beto. Una selfi. Mira la cara de susto. | That’s Beto. A selfie. Look how scared he is.
+maca (firm): No es una selfi. Nos está diciendo dónde. Mira esa luz. Blanco, blanco, pausa, blanco. | It’s not a selfie. He’s telling us where. Look at that light. White, white, pause, white.
+teo (realizing): El faro. | The lighthouse.
+
+## m09
+[hilario]
+hilario (gruff): Cerrado al público desde mil novecientos noventa y nueve. | Closed to the public since nineteen ninety-nine.
+teo (charming): ¿Y usted qué hace adentro? | Then what are you doing inside?
+hilario (proud): ¿Yo? Yo no soy público, joven. Treinta y un años prendí esa luz. Ahora se prende sola y mis rodillas siguen subiendo. | Me? I’m not the public, son. I lit that lamp for thirty-one years. It lights itself now. My knees still climb the stairs.
+teo (serious): Buscamos a un pata. Fotógrafo, flaco, medio asustado. | We’re looking for a friend. Photographer, skinny, a bit spooked.
+hilario (low): Estuvo acá dos noches. Llegó en bote, chorreando como pejerrey. Ni preguntó dónde dormir. Quería saber a qué hora pasaban las cisternas. | He stayed two nights. Came by boat, dripping like a fresh-caught fish. Didn’t ask for a bed. Wanted to know when the tankers went by.
+teo (serious): ¿Y a qué hora pasan? | And what time do they come by?
+hilario (gruff): Suba y mire, pues. Noventa y dos escalones. Cuéntelos, por si me falta uno. | Go up and see. Ninety-two steps. Count them in case I’ve lost one.
+[top]
+hilario (low): Ahí, en la boca del cerro. Abren a las once, cuando ya no queda nadie en el parque. | There, at the opening in the cliff. They open at eleven, once the park’s empty.
+hilario (instructive): Espere a que pase el haz y dispare. Tres segundos de luz, siete de noche. | Wait for the beam to come round and shoot. Three seconds of light, seven of night.
+[shot_plate]
+teo (whispering): Ya salió la placa. Una menos. | Got the plate. One down.
+[shot_man]
+teo (whispering): Zubiate. Míralo, camina como si hasta el piso le debiera plata. | Zubiate. Look at him. Walks like even the ground owes him money.
+[shot_pumps]
+// id m09_shot_pumps_hczly
+teo (whispering): Puta madre, seis bombas azules. Con eso llenas una piscina olímpica en una noche. | Holy shit, six blue pumps. You could fill an Olympic pool in one night with those.
+[belly]
+hilario (grave): De noche, si uno pone la oreja en la baranda, el cerro suena. Antes sonaba a mar. Ahora suena a barriga vacía. | At night, if you put your ear to the railing, the cliff makes a sound. It used to sound like the sea. Now it sounds like an empty belly.
+hilario (warm): El muchacho me dejó esto. Para la que canta curvas, me dijo. | Your friend left me this. “For the one who calls the turns,” he said.
+teo (reading): Noemí A. Turno noche, donde los ladrillos parecen libros. | Noemí A. Night shift, where the bricks look like books.
+teo (exasperated): ¿Una adivinanza? Lo están correteando y se pone a jugar. | A riddle? He’s got people chasing him and he’s playing games.
+[alarm]
+hilario (low): Apagaron las linternas. Ahí vienen. Baje por atrás, al toque. Yo les cuento mi vida. Con eso tenemos hasta mañana. | Their torches went out. Here they come. Quick, down the back. I’ll tell them my life story. That’ll buy us till tomorrow.
+guard1 (gruff): Buenas, don. ¿Hay alguien arriba? | Evening, sir. Anyone upstairs?
+hilario (solemn): La luz, joven. Tome asiento. Corría el año setenta y dos… | The light, son. Have a seat. It was back in seventy-two…
+[riddle]
+maca (phone): La Huaca Pucllana. Ahí ponen los adobes de canto, uno al lado del otro, como libros en un estante. | Huaca Pucllana. They stand the adobe bricks on end, side by side, like books on a shelf.
+teo (tired): ¿En tu familia nadie manda un mensaje normal? | Does anyone in your family send a normal text?
+
+## m10
+[noemi]
+noemi (bitter): Si es de Farallón, ya firmé el informe y la loca soy yo. ¿No quedamos en eso? | If you’re from Farallón, I signed the report and I’m the crazy one. Wasn’t that our deal?
+maca (soft): Soy la hermana de Beto. | I'm Beto's sister.
+noemi (low): Bajito, por favor. Mil quinientos años tiene esta huaca y sigue haciendo eco. | Keep it down. This shrine is fifteen hundred years old and it still echoes.
+maca (firm): ¿Qué están haciendo dentro del acantilado? | What are they doing inside the cliff?
+noemi (precise): Este acantilado es puro canto rodado y arena. Una pared de piedras que se hace el favor de seguir parada. Seca, dura siglos. Con ochenta y cinco por ciento de humedad, una noche. | The cliff is pebbles and sand. A wall of stones doing us the favour of staying up. Dry, it lasts centuries. At eighty-five per cent moisture, one night.
+maca (grave): Van por ochenta y uno. | They're at eighty-one.
+noemi (surprised): ¿Y usted cómo sabe eso? | And how would you know that?
+maca (dry): Un amigo me hizo la taba. Lavó una camioneta. | A friend helped me out. Washed an SUV.
+noemi (grave): En Farallón le dicen Escenario Cuatro. Esperan una garúa fuerte, revientan las cargas y el parque se viene abajo. Lo hacen pasar por desastre natural. Después hay que reconstruir, ¿no? Adivine quién tiene los planos listos hace dos años. | Farallón calls it Scenario Four. Wait for heavy mist, set off the charges and the park comes down. Pass it off as a natural disaster. Then somebody has to rebuild, right? Guess who’s had the plans ready for two years.
+maca (tense): ¿Y la gente que esté en el parque? | And the people in the park?
+noemi (bitter): El modelo dice «afectación menor». | The model says “minor impact.”
+[lights]
+noemi (alarmed): ¿Usted esperaba a alguien? | Were you expecting somebody?
+maca (dry): A nadie. ¿Qué tal corre, ingeniera? | No one. How fast can you run, Engineer?
+noemi (nervous): Soy ingeniera civil. Camino rápido y con fe. | I’m a civil engineer. I walk fast and hope for the best.
+[escort]
+noemi (alarmed): ¡Por la rampa no, que es original! ¡No me pise el siglo quinto, pues! | Stay off that ramp, it’s original! Don’t trample the fifth century!
+zubiate (megaphone): Ingeniera Arrieta. Nadie quiere hacerle daño. Solo queremos que descanse. | Engineer Arrieta. Nobody wants to hurt you. We only want you to rest.
+noemi (whispering): Por el vivero hay salida. ¡Ojo con las llamas, que escupen! | There’s a way out through the nursery. Watch the llamas, they spit!
+[chase]
+noemi (alarmed): ¿Siempre corre así? | Always drive this fast?
+maca (focused): No. A veces sí estoy apurada. | No. Sometimes I’m actually in a hurry.
+// id m10_chase_vop3c
+noemi (alarmed): ¡Rojo! ¡Rojo! ¡Eso era rojo, carajo! | Red! Red! That was red, damn it!
+maca (focused): Granate. Agárrese bien. | Maroon. Hang on tight.
+noemi (faint): Ya saqué la cuenta de nuestras probabilidades. Mejor no le cuento. | I just worked out our odds. I’ll keep them to myself.
+[drive]
+noemi (grave): Sin el disco que Beto sacó de la torre, estamos fritas. Ahí están el modelo, los correos, las firmas. Todo cifrado con mi firma digital. | Without the drive Beto took from the tower, we’re sunk. The model, the emails, the signatures. All encrypted with my digital signature.
+maca (dry): Ya, pues. Firme. | Well then, sign it.
+noemi (ashamed): Mi firma es una llavecita en forma de lobo marino. Está en el escritorio de Renzo Balarezo. | My signature’s a little key shaped like a sea lion. It’s on Renzo Balarezo’s desk.
+maca (resigned): Qué buena suerte la mía. | Just my luck.
+
+## m11
+[order]
+elvira (phone): ¿Ya estás en el mercado de Surquillo? Dos kilos de palta, Macarena. Para hoy, ah. | You at Surquillo market yet? Two kilos of avocados, Macarena. Ripe today, mind.
+maca (tense): Doña Elvira, no es buen momento. | Doña Elvira, this isn't a good time.
+elvira (phone): Ahorita mismo. Puesto cuarenta y uno. Y mira bien quién más anda con antojo de palta. | Right now. Stall forty-one. See who else has a craving for avocados.
+[stall]
+casera (cheerful): ¡Caserita! ¿Palta fuerte o punta? ¿Para hoy o para mañana? | Love, Fuerte or Punta avocados? Ripe today or tomorrow?
+maca (neutral): Para hoy, casera. Me manda la Elvira. | For today. Elvira sent me.
+casera (low): Ah, entonces le doy un datito de yapa. El de gorra y la de casaca llevan media hora acá y ni un limón han comprado. | Then here’s a free tip. Cap and jacket have been here half an hour and haven’t bought so much as a lime.
+casera (low): Sáqueselos de encima y vuelva por su vuelto. | Lose them and come back for your change.
+[shake]
+maca (dry): En la puna los pierdo con el polvo. Acá, a punta de cebolla. | In the highlands I lose them in the dust. Here I’ve got onions.
+cargador (shouting): ¡Carga, carga! ¡Permiso, que mancha! | Coming through! Make way, this stuff stains!
+[change]
+casera (warm): Su vuelto, caserita. | Your change, dear.
+maca (reading): Todo este tiempo mirando el segundo piso equivocado. | All this time looking at the wrong upstairs window.
+maca (realizing): La ventana, la gata en el techo… Ay, doña Elvira. Qué viva. | The window, the cat on the roof… Oh, Doña Elvira. You sly thing.
+[beto]
+beto (nervous): Maca, aguanta. Antes de que digas algo… | Maca, wait. Before you say anything…
+[hug]
+maca (moved): Hueles a la bodega. | You smell like the shop.
+beto (moved): Seis días durmiendo entre el arroz y el detergente, pues. | Six days sleeping between the rice and the detergent.
+[yell]
+maca (shouting): ¡Seis días, carajo! ¡Seis días mirando el mar, Alberto! | Six bloody days! Six days staring at the sea, Alberto!
+beto (ashamed): Te iba a llamar. La Elvira me quitó el celular. | I was going to call. Elvira took my phone.
+[why]
+elvira (firm): Te seguían, hijita. Si sabías, se te iba a notar en la cara. Tú sabes guardar secretos, pero disimular, nada. | They were following you, love. If you’d known, it would’ve shown on your face. You can keep a secret, but you can’t bluff.
+maca (incredulous): ¿Y la única prueba se la das a una gata? | You gave the only evidence to a cat?
+beto (ashamed): En ese momento me pareció una ideaza. | At the time it seemed like a stroke of genius.
+teo (sincere): A mí me sigue pareciendo brillante. | It still seems brilliant to me.
+maca (dry): Tú, calladito. | You, zip it.
+beto (nervous): El disco está en el centro comercial. En objetos perdidos del cine. | The drive’s at the shopping centre. Cinema lost property.
+maca (incredulous): ¿Lo escondiste en sus narices? | You hid it under their noses?
+beto (defensive): ¿Tú buscarías ahí? | Would you look there?
+elvira (wry): Será sonso, pero tiene su método. | He’s a fool, but there’s method to it.
+beto (soft): Pensé que si me ahogaba un ratito iban a dejar de buscarme. | I figured if I drowned for a little while, they’d stop looking.
+maca (soft): La próxima, me avisas antes de ahogarte. | Next time, call me before you drown.
+
+## m12
+[plan]
+teo (cheerful): Ya, repasemos. Yo hago el show, tú te metes. Nadie corre. | Right, let’s go over it. I put on a show, you slip in. Nobody runs.
+maca (dry): ¿Y a seis guachimanes cómo los distraes? | How will you distract six guards?
+teo (proud): Con mi mejor defecto, pe. | With my best flaw, of course.
+[show]
+teo (shouting): ¡Un ratito, por favor! ¡Hoy, delante de todos ustedes, le voy a pedir matrimonio al amor de mi vida! | A moment, please! Today, in front of all of you, I’m going to ask the love of my life to marry me!
+crowd (cheerful): ¡Que salga! ¡Que salga! | Bring her out! Bring her out!
+teo (improvising): Está en el baño. Es tímida, pues. ¿Quién canta? ¿Usted, jefe? ¡Nuestro amigo de seguridad se apunta! | She’s in the loo. She’s shy. Who can sing? You, boss? Our friend from security’s volunteered!
+guard2 (shy): Bueno, en el karaoke, un poquito. | Well, a bit of karaoke.
+teo (delighted): ¡Palmas para el jefe! ¡Sigue soltero, ah! | Give him a hand! He’s still single, by the way!
+[show1]
+teo (cheerful): Nos conocimos en la combi. Me dijo «¡Oe, me estás pisando!». Y pensé, con esa voz quiero despertarme todos los lunes. | We met on a minibus. She said “Oi, you’re on my foot!” And I thought, that’s the voice I want to wake up to every Monday.
+teo (excited): ¿Algún suegro por acá? Quiero ensayar antes de que llegue el mío. | Any fathers-in-law here? I want to practise before mine gets here.
+teo (proud): Les voy a cantar un tema mío. La letra es facilísima. | I’ll sing you one of mine. The words are dead easy.
+[show2]
+teo (serious): Jefe, usted que es de confianza, guárdeme el anillo. Ojo, que es prestado. | Boss, you look trustworthy. Hold this ring for me. Careful, it’s borrowed.
+teo (shouting): ¡Entre todos voy a sortear un vuelo en parapente! Bueno, medio vuelo. | I’m raffling off a paragliding flight! Well, half a flight.
+teo (dreamy): El amor es como meterse por Angamos a las seis. Uno dice «un ratito» y se le va la vida. | Love’s like turning onto Angamos at six. You think “just a minute” and there goes your life.
+[show3]
+teo (cheerful): Dice que ya está subiendo. En Lima eso puede ser media hora. | She says she’s on her way up. In Lima that could mean half an hour.
+teo (shouting): ¡Todos conmigo! ¡Di que sí! ¡Di que sí! | All together now! Say yes! Say yes!
+teo (alarmed): ¡Ahí viene! Pucha, disculpe, señora. Igualita de guapa, ah. | Here she comes! Oh, sorry, ma’am. Just as lovely, though.
+[show_end]
+guard2 (moved): Central, suban todos. Esto está mejor que la novela. | Control, everyone upstairs. This beats my soap opera.
+teo (whispering): Maca, el sótano es tuyo. Apúrate, se me acaba el floro. | Maca, the basement’s yours. Hurry, I’m running out of patter.
+[clerk]
+clerk (bored): Objetos perdidos. ¿Qué perdió? | Lost property. What did you lose?
+maca (firm): Un disco duro negro. Tiene un sticker de un gato. | A black hard drive. There’s a cat sticker on it.
+clerk (bored): Tengo tres paraguas, una dentadura y un táper. El disco se lo llevó un tipo de seguridad hace diez minutos. | I’ve got three umbrellas, some dentures and a lunch box. A security guy took the drive ten minutes ago.
+maca (tense): ¿Seguridad de dónde? | Security from where?
+clerk (bored): Abajo, en control. ¿Y la dentadura? ¿Segura que no es suya? | Downstairs, control room. Sure those teeth aren’t yours?
+[control]
+guard1 (radio): Mayor, ya está. Disco negro con su gatito. | Major, got it. Black drive, little cat.
+zubiate (radio): Ni se les ocurra conectarlo. Ya bajo. | Don’t even think of plugging it in. I’m coming down.
+maca (whispering): Yo también. | So am I.
+[caught]
+zubiate (calm): Señorita Huamán. Su hermano sí que sabe nadar, ¿no? | Ms Huamán. Your brother’s quite the swimmer, isn’t he?
+maca (cold): Es de familia. | It runs in the family.
+// id m12_caught_6lams
+teo (shouting): ¡Cambio de planes! ¡Corre, mierda, corre! | Change of plans! Run, shit, run!
+[getaway]
+teo (breathless): Me preguntaron por la novia. Les dije que me había dejado plantado. | They asked about the bride. I said she stood me up.
+maca (dry): Una mujer sensata. | Sensible woman.
+teo (moved): Igual me aplaudieron. Qué lindo. | They clapped anyway. Lovely.
+[jose]
+jose (charming): ¿Maca, no? Dile a tu amigo que lloré con lo del anillo. Qué artista. | Maca, isn’t it? Tell your friend I cried at the part with the ring. What a performer.
+maca (cold): ¿Quién habla? | Who is this?
+jose (amused): José. Le pago a Renzo, a Zubiate y al señor que barre ese cine. Quédate con el disco, mi amor. Me gusta la gente con iniciativa. | José. I pay Renzo, I pay Zubiate, and I pay the man who sweeps that cinema. Keep the disk, darling. I like people with initiative.
+maca (hard): Váyase a la mierda. | Go to hell.
+jose (soft): Qué boquita. Un segundito. Al guardia que cantó, sáquenlo. No, hijo. Sáquenlo bien. | Such a mouth. One second. The guard who sang, get rid of him. No, son. Properly.
+jose (calm): Perdón, la chamba. Abróchate el cinturón, Maca. Lima está peligrosísima. | Sorry, work. Buckle up, Maca. Lima’s so dangerous these days.
+
+## m13
+[plan]
+noemi (phone): Para subir al último piso necesita tarjeta. Use la de limpieza. La llave está en el escritorio, al costado de la maqueta. | You need a pass for the top floor. Use the cleaning crew’s. The key’s on the desk beside the scale model.
+maca (doubtful): ¿Y si me ven? | And if they see me?
+noemi (phone): A la gente de limpieza nadie la mira. Es la falla estructural de esa torre. | Nobody notices the cleaners. It’s that tower’s structural flaw.
+[lobby]
+guard2 (friendly): Buenas. ¿Turno nuevo? | Evening. New shift?
+maca (neutral): Vengo a cubrir a la Charo. Está con gripe. | I’m covering for Charo. She’s got the flu.
+guard2 (friendly): Pobre Charito. Dígale que se abrigue. Pase nomás. | Poor Charo. Tell her to wrap up warm. In you go.
+[key]
+maca (amazed): Un lobo marino. Pucha, era literal. | A sea lion. Wow, she meant it literally.
+[renzo]
+renzo (silky): La luz malogra la vista. Tome asiento, señorita Huamán. | The light spoils the view. Have a seat, Ms Huamán.
+maca (cold): Estoy trabajando. | I'm working.
+renzo (silky): Todos trabajamos. Mire esas veinte cuadras de malecón. Yo veo un jardín carísimo que nadie quiere pagar. | We all work. Look at those twenty blocks of seafront. I see an expensive garden nobody wants to pay for.
+maca (cold): Yo veo gente comiendo canchita. | I see people eating popcorn.
+renzo (silky): El cerro se va a caer igual. En diez años, en cien. Yo solo le estoy poniendo fecha. | The cliff is going to fall anyway. In ten years, in a hundred. I'm merely giving it a date.
+maca (hard): ¿Con gente encima? | With people on top of it?
+renzo (silky): Siempre hay alguien debajo. José ya me autorizó el gasto. Para usted, su hermano, la señora de la bodega. Dígame un número. | There’s always somebody underneath. José has already approved the expense. For you, your brother, the woman at the shop. Name a figure.
+[number]
+maca (calm): Quince. | Fifteen.
+renzo (amused): ¿Quince mil? | Fifteen thousand?
+maca (calm): Quince pisos. Quería saber si alcanzaba. | Fifteen floors. I wanted to know if it was high enough.
+[mother]
+maca (cold): Mi mamá limpiaba oficinas así. Decía que la peor mugre siempre estaba en el último piso. | My mum cleaned offices like this. She said the worst filth was always on the top floor.
+renzo (amused): Una mujer observadora. | An observant woman.
+[done]
+renzo (cold): Mayor Zubiate, la señorita ya terminó. | Major Zubiate, the young lady has finished.
+maca (dry): Casi. | Almost.
+[roof]
+maca (radio): Teo, terraza. Ahora. | Teo, terrace. Now.
+teo (radio): ¿Ahora, ahora, o ahorita? | Now now, or Peruvian now?
+maca (shouting): ¡Ahora! | Now!
+teo (shouting): ¡Hasta que no haya piso! | Till you’re out of ground!
+maca (shouting): ¡Ya sé, ya! | I know, I know!
+[helicopter]
+// id m13_helicopter_n07wi
+teo (alarmed): ¡Un helicóptero, la concha su madre! ¡Por una llavecita! | A fucking helicopter! Over one little key!
+maca (focused): Métete en la neblina. | Get into the mist.
+teo (alarmed): ¡En la neblina no se ve nada! | You can't see anything in the mist!
+maca (focused): Ellos tampoco ven, pues. Tú vuela, yo te canto. | Neither can they. You fly, I’ll call the turns.
+[mist]
+maca (focused): Izquierda cuatro, larga. Suave. Edificio a la derecha, veinte metros. | Left four, long. Easy. Building on the right, twenty metres.
+maca (focused): Baja. Baja. Ahora derecha tres, y abre. | Down. Down. Now right three, and opens.
+teo (awed): Eres un radar con mal genio. | You’re a radar with a temper.
+[landed]
+teo (breathless): Novecientas dos. | Nine hundred and two.
+maca (breathless): Novecientas una y media. La mitad la hice yo. | Nine hundred and one and a half. I did half of it.
+
+## m14
+[tello]
+tello (dry): ¿El puente Villena, de noche y con neblina? Usted ve demasiadas películas, Huamán. | Villena Bridge, at night, in the fog? You watch too many films, Huamán.
+maca (neutral): Acá nadie puede escuchar. | Nobody can listen in here.
+tello (dry): Lo que voy a agarrar acá es un resfrío. A ver, ¿qué tiene? | What I’ll catch out here is a cold. Let’s see what you’ve got.
+noemi (firm): Un modelo, ciento doce correos y mi firma. En la página nueve dice colapso inducido. | A model, a hundred and twelve emails and my signature. Page nine says induced collapse.
+tello (bitter): ¿Sabe cuántos expedientes impecables tengo? Dos. Uno debajo de cada pata corta del escritorio. | Know how many airtight cases I have? Two. One under each short leg of my desk.
+tello (grave): El fiscal juega tenis con Balarezo. Con estos papeles no le hago ni cosquillas. Necesito agarrarlos en flagrancia. Adentro, con las manos en las cargas. | The prosecutor plays tennis with Balarezo. This paperwork won’t touch him. I need to catch them in the act. Inside, with their hands on the charges.
+maca (firm): ¿Y si se lo consigo? | And if I get you that?
+tello (soft): Llevo veinte años esperando esa llamada. | I’ve waited twenty years for that call.
+[ambush]
+tello (alert): ¿Usted esperaba a más gente? | Were you expecting more people?
+maca (exasperated): ¿Y dale con esa pregunta? | Why does everyone ask me that?
+tello (firm): ¡Detrás del carro! Agáchese, pues, que esta blusa es nueva. | Behind the car! Get down, please. This blouse is new.
+[fight]
+tello (shouting): ¡Policía! ¡Tiren las armas! | Police! Drop your weapons!
+tello (dry): Nunca funciona. | It never works.
+tello (shouting): ¡Ojo a la escalera! ¡Por ahí vienen! | Watch the stairs! They’re coming up!
+tello (dry): Dos años pidiendo chalecos, carajo. | Two bloody years I’ve been asking for vests.
+[badges]
+// id m14_badges_q0b2g
+tello (bitter): Esos tres tenían placa. Placa de verdad, carajo. | Those three had badges. Real fucking badges.
+maca (soft): ¿De los suyos? | Yours?
+tello (tired): Eran. Ábrase, Huamán. Si preguntan, yo vine sola y me tropecé. | They were. Get going, Huamán. If anyone asks, I came alone and tripped.
+tello (soft): Y, Maca. Cuando entre a ese hueco, no entre sola. | And, Maca. When you go into that hole, don't go in alone.
+
+## m15
+[pier]
+hilario (gruff): El bote es de mi primo Chalo. No apuren el motor, que tose. Si se hunde, eso sí, el bote es de ustedes. | The boat belongs to my cousin Chalo. Easy on the engine, it coughs. If it sinks, mind you, it’s yours.
+beto (firm): Yo voy. | I'm going.
+maca (firm): Tú te quedas. | You're staying.
+beto (firm): Yo sé dónde están las bombas. Y a mí las fotos me salen derechitas. ¿A Teo? Pregúntale. | I know where the pumps are. And I can take a steady picture. Teo? Ask him.
+teo (hurt): ¡Oe, qué bajo! | Hey, that was low.
+maca (resigned): Detrás de mí. Pegadito, ¿ya? | Behind me. Stay close, okay?
+[sea]
+beto (quiet): Desde acá parece enorme. Y allá arriba, la gente comiendo su helado como si nada. | It looks huge from here. Up there people are eating ice cream like nothing’s wrong.
+teo (quiet): Setenta metros de piedritas. Nunca más me recuesto en una baranda. | Seventy metres of little stones. I’m never leaning on a railing again.
+[tunnel]
+beto (whispering): Obras del setenta y tres. Se acabó la plata y ahí quedó la cosa. En Lima hasta los huecos se quedan a medias. | Works from ’73. The money ran out and that was that. In Lima even the holes get left half finished.
+teo (whispering): Acá gotea, ah. | It’s dripping in here.
+maca (whispering): No gotea. Suda. | It's not dripping. It's sweating.
+[charges]
+beto (whispering): Seis bombas, igual que en la foto. Oye, ¿y eso amarillo en la pared? | Six pumps, just like the photo. Hey, what’s that yellow stuff on the wall?
+maca (whispering): Dime que son desagües. | Tell me those are drains.
+beto (whispering): Hay cables. | There are wires.
+teo (whispering): Mierda. Cuarenta huecos, cuarenta cargas. | Shit. Forty holes, forty charges.
+[record]
+beto (whispering): Ya graba. Fecha, hora y todas las caras. Capitana, va por usted. | It’s rolling. Date, time, everybody’s faces. Captain, this one’s for you.
+zubiate (calm): Mañana llega a noventa y ocho por ciento. A las once de la noche ponen el letrero en el parque. Se acabó. | Tomorrow it hits ninety-eight per cent. At eleven at night, put the sign up in the park. That’s it.
+guard2 (uneasy): ¿Y si hay gente, mayor? | And if there are people, Major?
+zubiate (calm): Con la neblina, ¿quién ve? | Who’ll see in that fog?
+[run]
+zubiate (sharp): ¿Quién anda ahí? | Who's there?
+// id m15_run_jv2r7
+maca (shouting): ¡Corran, carajo! ¡Corran! | Run, damn it! Run!
+beto (shouting): ¡La compuerta! ¡Se cierra! | The gate! It’s closing!
+[gate]
+maca (desperate): ¡Beto, la mano! ¡Dame la mano! | Beto, your hand! Give me your hand!
+beto (breathless): ¡No entro! Toma la cámara. ¡La cámara, Maca! | I can’t fit! Take the camera. The camera, Maca!
+maca (desperate): ¡No me voy sin ti! | I'm not leaving without you!
+beto (tender): Cántame la salida. Como en la puna. Canta, Maca. | Call the way out for me. Like in the highlands. Call it, Maca.
+maca (broken): Izquierda tres. Recto cincuenta. Vuelvo por ti. | Left three. Straight fifty. I'm coming back for you.
+[jose]
+jose (charming): Macarena Huamán. Estás temblando. ¿Quieres mi saco? | Macarena Huamán. You’re shivering. Would you like my jacket?
+maca (cold): ¿Y usted quién es? | And who are you?
+jose (calm): José. Así nomás. La torre es mía, el hueco es mío. Y por esta noche, tu hermano también. | José. Just José. The tower’s mine, the tunnel’s mine. And for tonight, so is your brother.
+maca (hard): Le tocas un pelo y te mato, conchasumadre. | Touch one hair on his head and I’ll kill you, you son of a bitch.
+jose (amused): Eso me dicen todos la primera vez. Yo vendo polvo y compro cerros, mi amor. El parque me estorba. Nada personal. | They all say that the first time. I sell powder and I buy cliffs, darling. The park’s in my way. Nothing personal.
+jose (soft): Mañana a las once quédate en tu casa. El domingo te devuelvo a Beto, peinadito y desayunado. | Stay home tomorrow at eleven. On Sunday you get Beto back, hair combed and breakfast eaten.
+maca (cold): ¿Y la gente del parque? | And the people in the park?
+jose (calm): Yo mando las flores. Siempre mando flores. | I’ll send flowers. I always send flowers.
+maca (hard): Mañana saco a mi hermano. Y después vengo por ti, carajo. | Tomorrow I’m getting my brother out. Then I’m coming for you, damn it.
+jose (amused): Quédate con tu video. El juez cena en mi casa los viernes. | Keep your video. The judge has dinner at my place on Fridays.
+jose (cold): Al que los dejó salir del túnel, que no salga. | The man who let them out of the tunnel. See that he stays in it.
+[after]
+teo (soft): Está vivo, Maca. Hasta mañana lo necesitan vivo. | He’s alive, Maca. They need him alive till tomorrow.
+maca (cold): Mañana a las once. | Tomorrow at eleven.
+teo (soft): Maca. | Maca.
+maca (cold): Mañana a las once, Teo. Ni un minuto más. | Eleven tomorrow, Teo. Not a minute later.
+
+## m16
+[council]
+// id m16_council_fjveb
+tello (furious): El juez está «en reunión» desde el mediodía, la puta madre que lo parió. Puerta cerrada, celular apagado. | The judge has been “in a meeting” since noon, the son of a bitch. Door shut, phone off.
+noemi (grave): La humedad va por noventa y cuatro. | Moisture's at ninety-four.
+elvira (firm): Entonces no se lo digan al juez. Díganselo a Lima. | Then don't tell the judge. Tell Lima.
+teo (doubtful): ¿Y cómo se le habla a Lima? | And how do you talk to Lima?
+elvira (wry): Hernando, el de la radio, me debe once meses de café. Y por ahí me han dateado que perdió su dentadura. | Hernando from the radio owes me eleven months of coffee. And a little bird told me he’s lost his dentures.
+[ride]
+teo (nervous): ¿Cómo se viste uno para hablarle a todo Lima? | What do you wear to address all of Lima?
+noemi (dry): En radio, lo que quiera. | On the radio, whatever you like.
+maca (dry): Yo hablo con la gente por el retrovisor. | I talk to people through the rear-view mirror.
+teo (warm): Imagínate que todo Lima va atrás, pe. | Imagine the whole of Lima’s in the back seat.
+[teeth]
+maca (dry): Don Hernando, ¿esto es suyo? | Don Hernando, is this yours?
+hernando (embarrassed): En mi vida la he visto. Permítame un ratito. | Never seen them in my life. Give me a moment.
+hernando (proud): Buenas noches, Lima. ¡Caramba! Hasta la erre ha vuelto. | Good evening, Lima. Goodness! Even my rolled R is back.
+[studio]
+hernando (worried): ¿Están seguros? Farallón me paga un aviso cada quince minutos. | Are you sure? Farallón pays for an ad every fifteen minutes.
+maca (firm): Y el parque se llena todas las noches. | And the park fills up every night.
+hernando (grave): Úrsula, levanta ese aviso. Mejor levanta toda la tanda. | Úrsula, pull that ad. Better yet, pull the whole break.
+ursula (moved): Pensé que nunca lo ibas a decir. | I thought you'd never say it.
+[cut]
+ursula (alarmed): ¡Nos bajaron la llave! | They cut our power!
+hernando (tense): En la azotea está el grupo electrógeno. Con cariño arranca. Y a patadas. | The generator’s on the roof. A bit of love gets it going. And a few kicks.
+[generator]
+teo (straining): Vamos, preciosa. No me hagas quedar mal. | Come on, gorgeous. Don’t let me down.
+teo (triumphant): ¡Cariño y patadas! ¡Como mi abuela! | Love and kicks! Just like my grandmother!
+ursula (radio): ¡Volvió la señal! ¡Dos minutos, aguanten! | We’re back on air! Hold on for two minutes!
+[air]
+hernando (soft): Señorita, diez segundos. | Miss, ten seconds.
+maca (nervous): No sé hablar al aire. | I can’t talk on air.
+hernando (soft): Nadie sabe. Cuéntelo como en el taxi. | Nobody can. Tell it like you’re in your cab.
+maca (nervous): Buenas noches. Soy Macarena Huamán. Manejo un taxi. De repente alguna vez lo he llevado a su casa. | Good evening. I'm Macarena Huamán. I drive a taxi. Maybe I've taken you home some time.
+maca (firm): Esta noche, a las once, van a tumbar el malecón. No es una manera de hablar. Lo van a tumbar. | Tonight, at eleven, they're going to bring down the malecón. That's not a figure of speech. They're going to bring it down.
+maca (firm): Si está en el Parque del Amor, salga de ahí. Si tiene a alguien allá, llámelo. Si no contesta, vaya, tóquele el hombro y sáquelo. | If you’re in Parque del Amor, leave now. If you know someone there, call them. If they don’t answer, go, tap them on the shoulder and get them out.
+maca (soft): Mi hermano está metido ahí. Yo voy a sacarlo. | My brother’s in there. I’m going to get him out.
+hernando (moved): Son las ocho y doce de la noche. Esto es Radio Neblina. Quédense con nosotros. | It's eight twelve in the evening. This is Radio Neblina. Stay with us.
+
+## m17
+[cordon]
+tello (dry): Tengo nueve policías de confianza. Uno es mi cuñado. Digamos ocho y medio. | I’ve got nine cops I trust. One’s my brother-in-law. Let’s say eight and a half.
+tello (firm): Yo cierro el puente. Ustedes sáquenme a toda esa gente. | I’ll close the bridge. Get everybody out of there for me.
+noemi (grave): Si cruje el piso, corran. Si deja de crujir, corran más. | If the ground creaks, run. If it stops creaking, run faster.
+[wedding]
+bride (upset): ¡Ay, pero si recién vamos por la foto doce! | Oh, but we’re only on photo number twelve!
+groom (resigned): Te dije en la playa, mi amor. | I said the beach, sweetheart.
+maca (dry): En la playa tampoco, señor. | Not the beach either, sir.
+maca (firm): La trece se la toman en la avenida. ¡Ya! | Take number thirteen on the avenue. Now!
+[wedding_go]
+photographer (excited): ¡Eso, corran, corran! ¡Sin mirar a la cámara! ¡Está quedando bravaza! | That’s it, run, run! Don’t look at the camera! This is coming out great!
+[elders]
+elder (dignified): Señorita, a mi edad uno no evacúa. Uno se retira. | Miss, at my age one doesn't evacuate. One withdraws.
+maca (kind): Ya, retírese rapidito, porfa. | Okay, make it a quick exit, please.
+elder (dignified): Rapidito ya no me sale. Deme el brazo y me retiro con elegancia. | I don’t do quick these days. Give me your arm and I’ll make a graceful exit.
+[elder_walk]
+elder (calm): Despacito, señorita. El cerro es tan viejo como yo. Tampoco corre. | Easy, miss. The cliff’s as old as I am. It doesn’t run either.
+elder (nostalgic): En el setenta y cuatro sí que tembló, ah. Esto es un suspiro. | Now in seventy-four, that was a quake. This is just a sigh.
+elder (moved): En esa banca le pedí la mano a mi señora. «Lo voy a pensar», me dijo. Cincuenta años lo pensó, casada conmigo. | I proposed to my wife on that bench. “I’ll think about it,” she said. Spent fifty years thinking it over, married to me.
+[wili]
+wili (worried): ¿Y mi carrito, pues? Son treinta años con mi carrito. | What about my cart? I’ve had that cart for thirty years.
+maca (tender): Don Wili, le debo cuarenta sonrisas. No se me vaya a morir sin cobrar. | Don Wili, I owe you forty smiles. Don’t you die on me before you collect.
+wili (moved): Empuje usted, casera. Es que… se me han empañado los lentes. | You push, love. It’s just… my glasses have steamed up.
+[wili_walk]
+wili (worried): ¡Uy, la linaza! ¡Recién la he hervido! | Careful with the flaxseed! I’ve just boiled it!
+wili (proud): Treinta años, casera. Tres alcaldes, dos devaluaciones y ni una sola llanta baja. | Thirty years, love. Three mayors, two devaluations and never a flat tyre.
+wili (tender): Cuando pase el susto, su emoliente doble. Invita la casa. | Once this scare’s over, a double emoliente for you. On the house.
+[listener]
+listener (surprised): ¿Ah? No la escuché, estaba con la radio a todo volumen. Un ratito… ¡usted es la de la radio! | Sorry? Didn’t hear you, I had the radio cranked up. Hang on… you’re the woman on the radio!
+maca (firm): Ya sabes por qué tienes que correr, pues. | Then you know why you need to run.
+listener (excited): ¡Ya, ya corro! ¡Mis patas no me van a creer! | Okay, I’m running! My mates won’t believe me!
+[clear]
+maca (shouting): ¡Todos a la avenida! ¡Sin empujar, sin selfis! | Everyone to the avenue! No pushing, no selfies!
+maca (shouting): ¡Señora, suelte la manta! ¡Que se la lleve el mar! | Let go of that blanket, ma’am! Let the sea have it!
+maca (shouting): ¡Vamos, vamos! ¡El mar no se mueve de acá, ustedes sí! | Move it! The sea’s staying put, you’re leaving!
+[megaphone]
+teo (megaphone): ¡Señores, les habla su piloto! ¡El parque está por aterrizar! ¡A la salida más cercana, por favor! | This is your pilot speaking! The park’s coming in to land! Please head for the nearest exit!
+teo (megaphone): ¡Los tortolitos del fondo! ¡Qué lindo, qué lindo! ¡Ahora se me siguen queriendo en Larco! | You lovebirds in the back! How lovely! Now take it over to Larco Avenue!
+teo (megaphone): ¡Señor, el del perro! ¡Su perro ya entendió, sígalo! | Sir, you with the dog! Your dog gets it. Follow him!
+[crack]
+noemi (radio): La grieta se está abriendo. Tres centímetros… cuatro. | The crack’s opening up. Three centimetres… four.
+maca (tense): ¿Cuánto tenemos? | How long have we got?
+noemi (radio): Cuarenta minutos, si no se adelantan. Y se van a adelantar. | Forty minutes, unless they get a head start. And they will.
+[combis]
+cobrador (shouting): ¡Todo Larco, Larco, Larco! ¡Sube, sube! ¡Pasaje gratis, hoy paga el susto! | All the way up Larco, Larco, Larco! Hop on! Free ride, the scare’s picking up the fare!
+cobrador (cheerful): ¡Avancen, avancen, que al fondo hay sitio! | Move along, move along, there's room at the back!
+chato (awkward): Hermanito, traje la grúa. ¿Qué me miras así? Uno también tiene su corazoncito, pe. Hipotecado, pero tiene. | Mate, I brought the tow truck. What’s that look for? I’ve got a heart too, you know. There’s a mortgage on it, but it’s there.
+[slap]
+cobrador (shouting): ¡Lleno, lleno! ¡Arranca, causa, arranca! | Full, full! Go, mate, go!
+cobrador (shouting): ¡Baja en Pardo, baja en Comandante! ¡Baja donde sea, pero lejitos de acá! | Get off at Pardo, get off at Comandante! Anywhere you like, just far from here!
+[empty]
+maca (breathless): Ya no queda nadie. | Everyone’s out.
+tello (radio): Queda uno. | There's one left.
+maca (firm): Ya sé. Yo lo saco. | I know. I’ll get him out.
+
+## m18
+[down]
+noemi (radio): Noventa y uno por ciento. A los cien, el agua manda. | Ninety-one per cent. At a hundred, the water is in charge.
+maca (focused): ¿En minutos, Noemí? | In minutes, Noemí?
+noemi (radio): Cinco. Si manejas como dicen, te sobra uno. | Five. If you drive like they say, you’ve a minute to spare.
+teo (radio): Maca, de acá arriba veo tu faro bueno. El otro, ni con telescopio. | Maca, I can see your good headlight from up here. The other one, not even with a telescope.
+maca (dry): Ese faro tiene más calle que tú. Respétalo. | That headlight’s been around the block more than you. Show some respect.
+[gate]
+tello (radio): Huamán, esa puerta es de acero. | Huamán, that gate is steel.
+maca (dry): Mi taxi también, capitana. Más o menos. | So’s my cab, Captain. More or less.
+[door]
+maca (tender): Perdóname, viejito, ya. | Forgive me, old timer, okay?
+maca (focused): Recto cincuenta, a fondo, hay puerta. | Straight fifty, flat out, there's a door.
+[desert]
+guard2 (scared): Mayor, está goteando barro. A mí me esperan en casa. | Major, that’s mud dripping down. I’ve got people waiting for me at home.
+zubiate (sharp): ¡A su puesto! | To your post!
+guard2 (firm): Mi puesto es en mi casa, mayor. | My post is back home, Major.
+zubiate (cold): En doce minutos, señorita, este va a ser un pésimo sitio para tener razón. | In twelve minutes, miss, this will be a terrible place to be right.
+[beto]
+beto (weak): Volviste. | You came back.
+maca (tender): Te dije a las once, pe. ¿Puedes caminar? | I said eleven, didn’t I? Can you walk?
+beto (weak): Chueco. | Crooked.
+maca (tender): Como siempre. | As always.
+[renzo]
+renzo (weary): Se me fueron todos. Treinta años pagando planillas y al final me toca apretar el botón a mí. | They’ve all left me. Thirty years of meeting payroll and I have to press the button myself.
+// id m18_renzo_0d4hd
+maca (hard): Suelte esa mierda. | Let go of that shit.
+renzo (calm): Ya lo apreté, señorita. Las seis cargas ya no dependen de mí. Dependen del reloj. | I’ve already pressed it, miss. Those six charges are out of my hands. It’s up to the clock now.
+noemi (radio): Maca, escúchame bien. ¿Ves la compuerta roja? Es la de purga. Si la abres, sale el agua y el cerro aguanta. Casi todo. | Maca, listen carefully. See the red gate? It’s the purge gate. Open it and the water drains out. The cliff will hold. Most of it.
+beto (grave): Si sueltas el agua, se lleva todo, Maca. Las bombas, las cargas, el tablero. Ni una prueba nos queda. | Let the water out and it takes everything, Maca. The pumps, the charges, the console. We won’t have a shred of evidence.
+renzo (silky): Y yo me voy tranquilo. | And I walk free.
+tello (radio): Huamán, tráeme a ese tipo y el tablero y lo guardo veinte años. Tú decides. La que está ahí eres tú. | Huamán, bring me that man and the console and I’ll put him away for twenty years. Your call. You’re the one in there.
+[jose]
+renzo (weary): José llamó a las diez. «Tú firmaste, tú aprietas». Ni buenas noches me dijo. | José called at ten. “You signed it, you press it.” He didn’t even say good evening.
+maca (hard): Tanta torre, tanta corbata, y al final es su mandadero. | All that tower, all those ties, and you’re just his errand boy.
+[save]
+maca (firm): El parque no es mío, ingeniero. Suyo tampoco. | The park doesn’t belong to me, Mr Balarezo. Or to you.
+renzo (cold): Se va a arrepentir. | You're going to regret it.
+maca (dry): De hecho. Pero con vista al mar. | No doubt. But with a sea view.
+[justice]
+maca (hard): El parque se vuelve a sembrar. Usted, camine. | We can plant the park again. You, get moving.
+renzo (incredulous): ¿Va a dejar caer todo eso por mí? | You're going to let all of that fall because of me?
+maca (hard): No. Por el que venga detrás de usted. | No. For whoever comes after you.
+[run]
+maca (shouting): ¡Izquierda tres, sube! ¡Derecha dos, no corta, no corta! | Left three, climbs! Right two, don't cut, don't cut!
+beto (scared): ¡Maca, el techo! | Maca, the roof!
+maca (shouting): ¡No mires el techo! ¡Mira la luz! | Don't look at the roof! Look at the light!
+[run_out]
+beto (panicked): ¡Conchasumadre! ¡Se cae el malecón! | Fuck! The whole seafront’s coming down!
+maca (focused): Recta larga. Sin freno derecho. Tú reza, que yo manejo. | Long straight. No right brake. You pray, I’ll drive.
+beto (scared): ¡Piedra, Maca! ¡A la derecha! | Rock, Maca! On the right!
+maca (hard): La vi. | I saw it.
+[renzo_car]
+renzo (weary): Esa curva la diseñé yo. La han hecho mal. | I designed that bend myself. They’ve built it wrong.
+// id m18_renzo_car_84pxq
+maca (hard): Cállese, carajo, y póngase el cinturón. | Shut the hell up and buckle up.
+[silence]
+teo (radio): Maca. Contesta. Maca, contesta. | Maca. Answer me. Maca, answer.
+teo (broken): Por favor. | Please.
+maca (weak): Novecientas dos, Zárate. No pierdas la cuenta. | Nine hundred and two, Zárate. Don’t lose count.
+
+## m19
+[news_save]
+hernando (moved): Seis de la mañana en Radio Neblina. Ahí sigue el malecón, señores. Abollado, pero ahí. | Six in the morning on Radio Neblina. The malecón’s still there, folks. Dented, but still there.
+hernando (dry): Del ingeniero Balarezo, ni noticias. Dicen que salió del país y que en el avión pidió ventana. | Still no word on Mr Balarezo. They say he’s left the country. Asked for a window seat on the plane, too.
+[news_justice]
+hernando (moved): Seis de la mañana en Radio Neblina. Donde estaba el parque hay un hueco de ochenta metros. No hubo muertos. Qué gusto poder repetirlo. No hubo muertos. | Six in the morning on Radio Neblina. There’s an eighty-metre hole where the park used to be. Nobody died. What a joy it is to say that again. Nobody died.
+hernando (dry): El ingeniero Renzo Balarezo declaró esta madrugada, esposado y sin corbata. | Mr Renzo Balarezo gave his statement in the small hours, in handcuffs and without a tie.
+[table]
+elvira (warm): Coman, pues. Con la panza vacía nadie salva una ciudad. Y ustedes, por un pelito. | Eat up. Nobody saves a city on an empty stomach. And you lot only just managed it.
+chato (hopeful): Ya apunté lo mío. Una grúa, cuatro mangueras y el sustazo. ¿A quién le paso la cuenta? | I’ve got it all down here. One tow truck, four hoses and the fright of my life. Who gets the bill?
+elvira (wry): A mí, Chatito. Y de pasadita te cobro la tuya. | Me, Chatito. And while I’m at it, I’ll collect what you owe me.
+[tello_save]
+tello (tired): Me mandaron a Tránsito. Dizque de castigo. Dos horas llevo dirigiendo el tráfico y hasta ahorita nadie me ha mentido. | They’ve put me on traffic duty. Supposed to be a punishment. Two hours directing cars and nobody’s lied to me yet.
+[tello_justice]
+tello (tired): Me ofrecieron un ascenso. Les dije que lo iba a pensar y me fui a jatear. Siete horas de corrido. Primera vez en veinte años. | They offered me a promotion. I told them I’d think it over and went straight to bed. Seven hours solid. First time in twenty years.
+[jose_save]
+tello (serious): El avión de Renzo lo pagó José. Farallón ponía el letrero. El que manda es él. | José paid for Renzo’s plane. Farallón was just the name on the sign. He’s the one in charge.
+[jose_justice]
+tello (serious): Renzo confesó todo, menos un nombre. Le pregunté por José y se puso a llorar. Prefiere veinte años de cárcel. | Renzo confessed to everything except one name. I asked him about José and he burst into tears. He’d rather do twenty years.
+[jose]
+maca (cold): Entonces esto no se ha acabado. | Then this isn’t over.
+tello (firm): Se acabó Renzo. José sigue desayunando tranquilo. Cuando quiera malograrle el desayuno, me llama. | Renzo is over. José’s still eating his breakfast in peace. When you feel like ruining it for him, call me.
+[noemi]
+noemi (warm): El cerro está al sesenta y dos por ciento. Sigue bajando. Me han contratado para cuidarlo. Primera vez que me pagan por cuidar algo y no por calcular cómo se rompe. | The cliff’s at sixty-two per cent and dropping. They’ve hired me to look after it. First time I’ve been paid to care for something instead of working out how it breaks.
+[last]
+beto (shy): Oigan, se me ha ocurrido una cosa. Una foto de todos. Desde arriba. | Hey, I’ve had an idea. A photo of all of us. From up there.
+maca (firm): No. | No.
+teo (smiling): Novecientas tres. | Nine hundred and three.
+maca (smiling): Cinco minutos, ya. Y esta vez manejo yo. | Five minutes, okay. And I’m driving this time.
+wili (delighted): ¡Esa sí la vi, casera! ¡Ya solo me debe treinta y nueve! | I saw that smile, love! Only thirty-nine left on your tab!

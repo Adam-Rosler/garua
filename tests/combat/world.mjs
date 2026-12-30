@@ -1,0 +1,20 @@
+// A small world of boxes that answers like ctx.physics, ctx.ents, ctx.events …: enough for the rules of combat and police without a browser.
+import { build } from 'esbuild'; import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { pathToFileURL } from 'node:url';
+export const ROOT = path.resolve(import.meta.dirname, '../..');
+export async function load(entry) { const out = path.join(os.tmpdir(), `garua-cmb-${process.pid}-${path.basename(entry).replace(/\W/g, '_')}.mjs`); await build({ entryPoints: [path.join(ROOT, entry)], bundle: true, format: 'esm', platform: 'node', target: 'es2023', outfile: out, logLevel: 'error', loader: { '.wgsl': 'text' }, define: { 'import.meta.glob': '__glob' }, banner: { js: 'function __glob() { return {}; }' } }); try { return await import(pathToFileURL(out).href); } finally { fs.rmSync(out, { force: true }); } }
+/** box: {a:[x,y,z], b:[x,y,z], surf, layer?, entity?} */
+export function world(M, boxes = []) {
+  const { LAYER, PS } = M; const B = [{ a: [-500, -5, -500], b: [500, 0, 500], surf: PS.asphalt }, ...boxes]; const list = new Set(); let id = 1;
+  const slab = (o, d, max, b, r = 0) => { let t0 = 0, t1 = max, ax = -1, sg = 0; for (let i = 0; i < 3; i++) { const lo = b.a[i] - r, hi = b.b[i] + r; if (Math.abs(d[i]) < 1e-9) { if (o[i] < lo || o[i] > hi) return null; continue; } let p = (lo - o[i]) / d[i], q = (hi - o[i]) / d[i], s = -1; if (p > q) { [p, q] = [q, p]; s = 1; } if (p > t0) { t0 = p; ax = i; sg = s; } if (q < t1) t1 = q; if (t0 > t1) return null; } return { t: t0, ax, sg }; };
+  const cast = (o, d, max, mask, ig, r) => { let best = null, k = -1; for (let i = 0; i < B.length; i++) { const b = B[i]; if (!((b.layer ?? LAYER.world) & mask) || (typeof ig === 'number' ? ig === i : ig?.includes(i))) continue; const h = slab(o, d, best ? best.t : max, b, r); if (h && (!best || h.t < best.t)) { best = h; k = i; } } if (!best) return null; const n = [0, 0, 0]; if (best.ax >= 0) n[best.ax] = best.sg; else if (r) n[1] = 1; else for (let i = 0; i < 3; i++) n[i] = -d[i]; /* a ray that starts inside a solid hits it at once, like Jolt */ const c = o.map((v, i) => v + d[i] * best.t), p = c.map((v, i) => v - n[i] * r); return { dist: best.t, point: p, normal: n, body: k, surface: B[k].surf ?? PS.concrete, entity: B[k].entity ?? null }; };
+  const heard = [], ev = new Map(); const ctx = { time: { now: 0, dt: 1 / 60 }, settings: { user: { gore: false } }, view: { pos: [0, 2, 0], fwd: [0, 0, 1], fov: 1 },
+    physics: { raycast: (o, d, max, mask = 0xffff, ig) => cast([...o], [...d], max, mask, ig, 0), sphereCast: (o, d, max, r, mask = 0xffff, ig) => cast([...o], [...d], max, mask, ig, r), mass: () => 1e6, has: () => false, impulse() { } },
+    ents: { near: (p, r, kind, out = []) => { out.length = 0; const K = kind && (Array.isArray(kind) ? kind : [kind]); for (const e of list) if ((!K || K.includes(e.kind)) && Math.hypot(e.pos[0] - p[0], e.pos[2] - p[2]) <= r) out.push(e); return out; } },
+    events: { on: (n, f) => { let l = ev.get(n); if (!l) ev.set(n, l = []); l.push(f); }, emit: (n, e) => { heard.push([n, e]); for (const f of ev.get(n) ?? []) f(e); } }, env: { state: { night: 0, skyLux: [2e4, 2e4, 2e4], sunLux: [6e4, 6e4, 6e4], sunDir: [.3, .8, .2], fogDensity: 0 } } };
+  const person = (pos, o = {}) => { const e = { id: id++, kind: 'ped', pos: [...pos], yaw: 0, vel: [0, 0, 0], hp: 100, armor: 0, alive: true, faction: 'civil', height: 1.72, sex: 'm', stop() { }, setRagdoll(v) { this.ragdoll = v; }, ...o }; list.add(e); return e; };
+  return { ctx, boxes: B, list, person, heard, add: b => B.push(b) - 1 };
+}
+let n = 0, bad = 0;
+export const ok = (c, what, detail = '') => { n++; if (!c) { bad++; console.log('  FAIL', what, detail); } else if (process.argv.includes('-v')) console.log('  ok  ', what, detail); };
+export const near = (a, b, tol, what) => ok(Math.abs(a - b) <= tol, what, `${(+a).toFixed(4)} expected ${(+b).toFixed(4)} ± ${tol}`);
+export const done = name => { console.log(`${name}: ${n - bad} of ${n} checks ok`); process.exitCode = bad ? 1 : 0; };

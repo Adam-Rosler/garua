@@ -1,0 +1,87 @@
+{
+ "_doc": "Source of the district trips story. build.py speaks, mixes and measures it, then writes src/trips/story.ts. voice = id in tools/audio/speech/voices.json, tts = spelling for the engine, bed = [ambience or music, dB under the voice, start s], hits = [[sound, seconds from start (negative = before the end of the voice), dB under the voice]].",
+ "stories": {
+  "callao": [
+   {"who": "Teo", "voice": "teo", "es": "Callao, Maca. Este fuerte se hizo contra los piratas. Así que baja la voz.", "en": "Callao, Maca. They built this fort to stop pirates. So keep your voice down.", "style": "complicit, playful half whisper", "bed": ["amb/amb_ocean_mid", 13, 4], "hits": [["sfx/ship_horn_1", 0, 19], ["sfx/gull_call_2", -0.6, 12]]},
+   {"who": "Vigilante", "voice": "c_sereno", "es": "¡Oigan! ¡Esa caja salió del astillero! ¡Paren ese taxi!", "en": "Hey! That crate came out of the shipyard! Stop that taxi!", "style": "shouting, alarmed, out of breath", "bed": ["amb/amb_construction", 15, 2], "hits": [["sfx/whistle_police_1", 0, 8], ["sfx/hit_metal_ring_1", -0.2, 10]]},
+   {"who": "Teo", "voice": "teo", "es": "¡Acelera! Es contrabando fino: veinte kilos de limón. ¡Al precio que está!", "en": "Step on it! It's premium contraband: twenty kilos of limes. At today's prices!", "style": "excited, laughing, fast", "bed": ["music/cue_chase_drums", 15, 6], "hits": [["sfx/horn_taxi_2", -0.1, 10]]},
+   {"who": "Vigilante", "voice": "c_sereno", "es": "¿Limón? ¡Haber avisado! Plaza Grau, a la una: yo pongo el pescado. ¡Chim pum, Callao!", "en": "Limes? You should have said so! Plaza Grau, one o'clock: I'll bring the fish. Chim pum, Callao!", "style": "delighted, loud, festive", "bed": ["amb/amb_ocean_mid", 15, 12], "hits": [["sfx/cheer_small_1", -0.5, 5], ["sfx/ship_horn_2", -0.3, 13]]}
+  ],
+  "punta": [
+   {"who": "Maca", "voice": "maca", "es": "La Punta. Se acabó el Callao, se acabó la pista… y se acabó la gasolina.", "en": "La Punta. We're out of Callao, out of road… and out of petrol.", "style": "dry, ironic, deadpan", "bed": ["amb/amb_ocean_near", 14, 3], "hits": [["sfx/gull_call_1", 0, 12]]},
+   {"who": "Botero", "voice": "m_abuelo", "es": "Es Cantolao, señorita. Escuche: el mar se lleva las piedras, y ellas protestan.", "en": "This is Cantolao beach, miss. Listen: the sea drags the stones away, and they complain.", "style": "tender, unhurried storyteller", "bed": ["amb/amb_ocean_near", 14, 14], "hits": [["sfx/pebble_drag_1", 0, 7], ["sfx/pebble_drag_2", -0.4, 5]]},
+   {"who": "Botero", "voice": "m_abuelo", "es": "Y ese es El Camotal. Dicen que antes se iba a pie hasta la isla San Lorenzo.", "en": "And that's El Camotal. They say you could once walk all the way to San Lorenzo island.", "style": "mysterious, telling a legend", "bed": ["amb/amb_ocean_near", 14, 25], "hits": [["sfx/wave_break_2", -0.5, 9]]},
+   {"who": "Maca", "voice": "maca", "es": "¿A pie, dice? Perfecto. Teo: bájate y empuja.", "en": "On foot, you say? Perfect. Teo: get out and push.", "style": "dry, ironic, amused", "bed": ["amb/amb_ocean_near", 14, 33], "hits": [["sfx/cardoor_open_1", -0.1, 6], ["sfx/pebble_drag_3", 0.5, 9]]}
+  ],
+  "centro": [
+   {"who": "Maca", "voice": "maca", "es": "Plaza Mayor. Casi cinco siglos de historia… y ni un sitio para estacionar.", "en": "Plaza Mayor. Nearly five centuries of history… and nowhere to park.", "style": "dry, ironic", "bed": ["amb/amb_city_day", 16, 5], "hits": [["sfx/church_bells", 0, 14]]},
+   {"who": "Fotógrafo", "voice": "r_vals", "es": "Plaza San Martín. Mire esa estatua: cuentan que pidieron una llama, de fuego, en la cabeza.", "en": "Plaza San Martín. See that statue? They say the order was for a flame on her head: in Spanish, una llama.", "style": "charming old storyteller", "bed": ["music/busker_vals", 15, 8], "hits": [["sfx/camera_shutter_1", 0, 7]]},
+   {"who": "Teo", "voice": "teo", "es": "Y le pusieron una llama. ¡De las que escupen!", "en": "And they gave her a llama. The kind that spits!", "style": "laughing, delighted", "bed": ["music/busker_vals", 15, 16], "hits": [["sfx/camera_shutter_2", -0.1, 7]]},
+   {"who": "Maca", "voice": "maca", "es": "Por eso yo siempre pido la dirección por escrito.", "en": "That's why I always ask for the address in writing.", "style": "dry, deadpan", "bed": ["amb/amb_city_day", 16, 12], "hits": [["sfx/horn_taxi_1", -0.1, 9]]}
+  ],
+  "olivos": [
+   {"who": "Teo", "voice": "teo", "es": "¡Los Olivos! Aquí la cumbia no descansa. Este es el famoso cono norte, ¿no?", "en": "Los Olivos! The cumbia never rests here. So this is the famous 'northern cone', right?", "style": "cheerful, showing off", "bed": ["music/combi_paradero", 13, 14], "hits": []},
+   {"who": "DJ", "voice": "r_dembowf", "es": "¿Cono? Cono es de helado, amigo. Esto es Lima Norte.", "en": "Cone? Cones are for ice cream, my friend. This is Lima Norte.", "style": "sassy, confident, smiling", "bed": ["music/combi_paradero", 15, 22], "hits": [["sfx/crowd_gasp_1", -0.1, 9]]},
+   {"who": "Maca", "voice": "maca", "es": "Aquí te perdonan si bailas. Pero yo te he visto bailar: mejor pide disculpas.", "en": "They'll forgive you if you dance. But I've seen you dance. Better apologise.", "style": "dry, teasing", "bed": ["music/combi_paradero", 15, 30], "hits": []},
+   {"who": "Teo", "voice": "teo", "es": "Ya, ya, aprendí. Dos helados, por favor… en vasito.", "en": "All right, lesson learned. Two ice creams, please… in a cup.", "style": "humble, embarrassed, comic", "bed": ["music/combi_paradero", 14, 38], "hits": [["sfx/whistle_heladero_1", -0.1, 8]]}
+  ],
+  "sur": [
+   {"who": "Maca", "voice": "maca", "es": "Chorrillos. Si un pelícano te mira así, no es amor. Es tu pan con pejerrey.", "en": "Chorrillos. If a pelican looks at you like that, it isn't love. It's your fish sandwich.", "style": "dry, ironic", "bed": ["amb/amb_gulls", 14, 2], "hits": [["sfx/gull_flock_1", 0, 20]]},
+   {"who": "Pescadora", "voice": "f_mercado", "es": "Y allá está el Salto del Fraile. Cuenta la leyenda que se lanzó al mar por amor.", "en": "And over there is the Friar's Leap. Legend says he threw himself into the sea for love.", "style": "warm, dramatic storyteller", "bed": ["amb/amb_ocean_mid", 14, 8], "hits": [["sfx/wave_break_4", -0.5, 8]]},
+   {"who": "Teo", "voice": "teo", "es": "Yo también salto por amor, señora. Pero con parapente.", "en": "I jump for love too, ma'am. But with a paraglider.", "style": "charming, flirting with himself, proud", "bed": ["amb/amb_ocean_mid", 14, 16], "hits": [["sfx/canopy_flap_1", -0.1, 7]]},
+   {"who": "Maca", "voice": "maca", "es": "¿Por amor? Saltaste porque debías tres meses de alquiler.", "en": "For love? You jumped because you owed three months' rent.", "style": "low voice, quiet, dry, deadpan", "bed": ["amb/amb_gulls", 14, 10], "hits": [["sfx/gull_call_4", -0.1, 7]]}
+  ],
+  "ate": [
+   {"who": "Maca", "voice": "maca", "es": "Vitarte. Aquí los obreros textiles pelearon por la jornada de ocho horas.", "en": "Vitarte. The textile workers here fought for the eight-hour day.", "style": "respectful, calm, sure", "bed": ["amb/amb_traffic_near", 15, 3], "hits": [["sfx/horn_truck_1", 0, 13]]},
+   {"who": "Tejedor", "voice": "s_bodega", "es": "Ocho para trabajar, ocho para descansar… y ocho en la Carretera Central.", "en": "Eight hours to work, eight to rest… and eight stuck on the Carretera Central.", "style": "wry, tired, good humoured", "bed": ["amb/amb_traffic_near", 15, 11], "hits": [["sfx/horn_bus_2", -0.4, 9], ["sfx/horn_combi_2", -0.1, 9]]},
+   {"who": "Central 2077", "voice": "c_central", "fx": "radio", "es": "Central Lima, año dos mil setenta y siete. Taxi volador: su pista sigue en obras.", "en": "Lima Dispatch, year 2077. Flying taxi: your lane is still under construction.", "style": "calm professional radio dispatcher", "bed": ["music/cue_night_pulse", 14, 8], "hits": [["sfx/siren_blip_1", 0, 14]]},
+   {"who": "Teo", "voice": "teo", "es": "¿Oíste, Maca? Medio siglo más… y seguimos en hora punta.", "en": "Hear that, Maca? Half a century from now… and it's still rush hour.", "style": "amazed, then resigned, comic", "bed": ["amb/amb_traffic_near", 15, 18], "hits": [["sfx/horn_musical", -0.1, 11]]}
+  ],
+  "chaclacayo": [
+   {"who": "Teo", "voice": "teo", "es": "Maca, frena. Hay una cosa amarilla en el cielo… y nos está mirando.", "en": "Maca, stop. There's a yellow thing in the sky… and it's looking at us.", "style": "worried, hushed, comic", "bed": ["amb/amb_birds_day", 14, 4], "hits": [["sfx/brake_squeak", -0.2, 12]]},
+   {"who": "Maca", "voice": "maca", "es": "Es el sol, Teo. En Chaclacayo sí viene a trabajar.", "en": "That's the sun, Teo. In Chaclacayo it actually shows up for work.", "style": "dry, amused", "bed": ["amb/amb_birds_day", 14, 12], "hits": [["sfx/bird_tanager_2", -0.2, 9]]},
+   {"who": "Sombrerera", "voice": "f_senora", "es": "¡Sombreros, sombreros! ¡Para limeños recién salidos de la neblina!", "en": "Hats, hats! For city folk fresh out of the fog!", "style": "street vendor calling out, singsong", "bed": ["amb/amb_birds_day", 15, 20], "hits": [["sfx/bell_cart_1", 0, 9]]},
+   {"who": "Teo", "voice": "teo", "es": "Deme dos. Y un frasquito de garúa, por si me da nostalgia.", "en": "Two, please. And a little jar of garúa, in case I get homesick.", "style": "charming, wistful, comic", "bed": ["amb/amb_birds_day", 14, 28], "hits": [["sfx/coins_2", -0.2, 7]]}
+  ],
+  "sjl": [
+   {"who": "Maca", "voice": "maca", "es": "San Juan de Lurigancho, el distrito más poblado del Perú. Y hoy salieron todos.", "en": "San Juan de Lurigancho, the most populous district in Peru. And today they all came out.", "style": "low voice, clear diction, dry, ironic", "bed": ["amb/amb_crowd", 15, 3], "hits": [["sfx/horn_combi_1", 0, 11]]},
+   {"who": "Cobrador", "voice": "d_cobrador", "es": "¡Bayóvar, Bayóvar, Bayóvar! ¡Sube, sube, que al fondo hay sitio!", "en": "Bayóvar, Bayóvar, Bayóvar! Hop on, hop on, there's room at the back!", "style": "shouting the route very fast, nasal", "bed": ["sfx/eng_bus_idle", 14, 0], "hits": [["sfx/busdoor_open", 0, 9]]},
+   {"who": "Teo", "voice": "teo", "es": "Oiga, amigo, ¿y cuánto falta para salir del distrito?", "en": "Say, friend, how much longer until we're out of the district?", "style": "polite, exhausted", "bed": ["sfx/eng_bus_mid_on", 16, 0], "hits": []},
+   {"who": "Cobrador", "voice": "d_cobrador", "es": "¿Salir? Mi tío subió en el paradero uno… ¡y recién va por el nueve!", "en": "Out? My uncle got on at stop one… and he's only just reached stop nine!", "style": "mocking, laughing, fast", "bed": ["sfx/eng_bus_idle", 15, 0], "hits": [["sfx/laugh_group", -0.2, 8], ["sfx/horn_combi_3", -0.1, 11]]}
+  ],
+  "carabayllo": [
+   {"who": "Maca", "voice": "maca", "es": "Carabayllo, valle del Chillón. Apaga la radio: aquí todavía se escucha la chacra.", "en": "Carabayllo, Chillón valley. Turn off the radio: you can still hear the farmland here.", "style": "soft, content, calm", "bed": ["amb/amb_leaves", 15, 3], "hits": [["sfx/dove_cuculi_1", 0, 17], ["sfx/dove_cuculi_2", -0.6, 7]]},
+   {"who": "Agricultor", "voice": "b_heladero", "es": "Se proclamó la independencia, y a la semana ya éramos distrito.", "en": "Independence was proclaimed, and a week later we were already a district.", "style": "proud, cheerful old farmer", "bed": ["amb/amb_leaves", 15, 11], "hits": [["sfx/dove_cuculi_3", -0.3, 9]]},
+   {"who": "Teo", "voice": "teo", "es": "¿Una semana? ¡Si a mí el brevete me demoró tres años!", "en": "One week? My driving licence took three years!", "style": "indignant, comic", "bed": ["amb/amb_leaves", 15, 19], "hits": []},
+   {"who": "Agricultor", "voice": "b_heladero", "es": "Es que antes el trámite venía a caballo, joven. No hacía cola.", "en": "Back then the paperwork came on horseback, young man. It didn't have to queue.", "style": "wry, unhurried, amused old farmer", "bed": ["amb/amb_leaves", 15, 27], "hits": [["sfx/dove_cuculi_4", -0.1, 7]]}
+  ],
+  "trujillo": [
+   {"who": "Maca", "voice": "maca", "es": "Despierta, Teo. Plaza de Armas… de Trujillo. Me pasé una salida.", "en": "Wake up, Teo. Plaza de Armas… in Trujillo. I missed an exit.", "style": "dry, deadpan, innocent", "bed": ["music/vals_marinera", 14, 10], "hits": [["sfx/church_bell_1", 0, 13]]},
+   {"who": "Cocinera", "voice": "f_adulta", "es": "¡Y justo en lunes! Pasen, pasen: los lunes aquí se come shámbar.", "tts": "¡Y justo en lunes! Pasen, pasen: los lunes aquí se come shambar.", "en": "And on a Monday, too! Come in, come in: here, Monday means shámbar soup.", "style": "welcoming, warm, proud", "bed": ["amb/amb_restaurant", 15, 4], "hits": [["sfx/dishes_1", 0, 11]]},
+   {"who": "Teo", "voice": "teo", "es": "Trigo, menestras, chancho… Maca, yo de aquí no me muevo hasta el martes.", "en": "Wheat, beans, pork… Maca, I'm not moving from here until Tuesday.", "style": "blissful, mouth watering", "bed": ["amb/amb_restaurant", 15, 12], "hits": [["sfx/cutlery_2", -0.2, 8]]},
+   {"who": "Maca", "voice": "maca", "es": "Perfecto. Tienes hasta el martes para pagarme la carrera: quinientos kilómetros.", "en": "Perfect. You have until Tuesday to pay the fare: five hundred kilometres.", "style": "dry, triumphant", "bed": ["music/vals_marinera", 14, 26], "hits": [["sfx/till", -0.1, 7]]}
+  ],
+  "barranco": [
+   {"who": "Maca", "voice": "maca", "es": "Teo, ¿por qué hay un edificio en el asiento de atrás?", "en": "Teo, why is there a building in the back seat?", "style": "amused mock shock", "bed": ["amb/amb_city_day", 16, 4]},
+   {"who": "Arquitecta", "voice": "f_adulta", "es": "Es mi maqueta. ¡Con cuidado en la bajada, por favor!", "en": "It’s my scale model. Easy on the downhill, please!", "style": "nervous, earnest", "bed": ["amb/amb_traffic_near", 16, 3]},
+   {"who": "Teo", "voice": "teo", "es": "Ya se le cayó un balcón. ¿Le pongo cinta?", "en": "One balcony fell off already. Should I tape it back on?", "style": "nervous, suppressed laughter", "bed": ["amb/amb_ocean_mid", 16, 4]},
+   {"who": "Arquitecta", "voice": "f_adulta", "es": "Déjalo así. Ahora tiene vista al mar.", "en": "Leave it. It has an ocean view now.", "style": "dry, relieved punchline", "bed": ["amb/amb_gulls", 16, 2]}
+  ],
+  "prado": [
+   {"who": "Teo", "voice": "teo", "es": "Lunes, seis de la tarde. Maca, ¿por qué te metiste a Javier Prado?", "en": "Monday, six p.m. Maca, why would you take Javier Prado?", "style": "exasperated and disbelieving", "bed": ["sfx/eng_bus_idle", 16, 0]},
+   {"who": "Cobrador", "voice": "d_cobrador", "es": "¡Avanza, avanza! ¡Toda la Javier Prado, todo Aviación!", "en": "Keep moving! All the way down Javier Prado and Aviación!", "style": "loud, ringing like a fare collector", "bed": ["music/combi_paradero", 16, 9]},
+   {"who": "Maca", "voice": "maca", "es": "Teo, no ronques. Ya avanzamos dos cuadras.", "en": "Teo, stop snoring. We’ve gone two blocks.", "style": "deadpan, slightly teasing", "bed": ["amb/amb_traffic_near", 16, 1]},
+   {"who": "Teo", "voice": "teo", "es": "¿Dos cuadras? ¡Asu, hoy sí volamos!", "en": "Two blocks? Wow, we’re flying today!", "style": "playful, big laugh", "bed": ["music/combi_paradero", 16, 8]}
+  ],
+  "costa": [
+   {"who": "Maca", "voice": "maca", "es": "La una de la mañana y toda la Costa Verde para nosotros.", "en": "One a.m. and the whole Costa Verde to ourselves.", "style": "calm, delighted whisper", "bed": ["amb/amb_ocean_near", 16, 3]},
+   {"who": "Central", "voice": "c_central", "es": "Maca, te estoy viendo. Sin hacer locuras.", "en": "Maca, I can see you. Nothing crazy.", "style": "stern, dry", "bed": ["amb/amb_ocean_mid", 16, 4]},
+   {"who": "Teo", "voice": "teo", "es": "Qué bonito el mar de noche. ¡Maca, mira la pista!", "en": "The ocean is beautiful at night. Maca, watch the road!", "style": "admiring, then startled and emphatic", "bed": ["music/cue_night_pulse", 16, 1]},
+   {"who": "Maca", "voice": "maca", "es": "Tranquilo, causa. Tu ceviche llega entero.", "en": "Relax, buddy. Your ceviche is in one piece.", "style": "warm chuckle, triumphant", "bed": ["amb/amb_gulls", 16, 3]}
+  ]
+ },
+ "tags": [
+  {"id": "maca-sube", "voice": "maca", "take": 0, "es": "¡Sube, sube!", "en": "Get in, get in!", "style": "urgent, bright, grinning, calling out"},
+  {"id": "teo-mas", "voice": "teo", "es": "¿Qué más le metemos?", "en": "What else do we throw in?", "style": "mischievous, excited, grinning"}
+ ]
+}

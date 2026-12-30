@@ -1,0 +1,24 @@
+{
+ "file": "",
+ "duration": 0,
+ "per": 4,
+ "bars": 0,
+ "beats": [],
+ "sections": [],
+ "voice": [],
+ "cues": [],
+ "shots": [],
+ "loop": {
+  "file": "",
+  "period": 0
+ },
+ "parts": {
+  "guitar": [],
+  "bass": [],
+  "left": [],
+  "right": [],
+  "kick": [],
+  "keys": []
+ },
+ "roll": []
+}

@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "sourceBuild": "nb0a4fd6ab2",
+  "note": "Curated mobile combi shift corridors built strictly from mapped OpenStreetMap stops in garua-pages/dist/data/net/routes.json.",
+  "routes": [
+    {
+      "id": "R1",
+      "sourceLine": "C1",
+      "color": "#F2A900",
+      "accent": "#1F6F8B",
+      "name": [
+        "Diagonal – 28 de Julio – Armendáriz",
+        "Diagonal – 28 de Julio – Armendáriz"
+      ],
+      "board": "R1 · 28 JULIO",
+      "fare": 3,
+      "bonus": 28,
+      "length": 1820,
+      "stops": [
+        {
+          "id": 28,
+          "name": "Berlín",
+          "street": "Avenida Diagonal",
+          "x": -263.85,
+          "y": 82.5,
+          "z": 94.27,
+          "yaw": 0.96,
+          "shelter": false,
+          "waiters": 3
+        },
+        {
+          "id": 66,
+          "name": "San Martín",
+          "street": "Malecón 28 de Julio",
+          "x": -448.77,
+          "y": 77.09,
+          "z": 420.84,
+          "yaw": 1.051,
+          "shelter": true,
+          "waiters": 3
+        },
+        {
+          "id": 55,
+          "name": "José Larco",
+          "street": "Avenida 28 de Julio",
+          "x": -97.95,
+          "y": 79.41,
+          "z": 601.42,
+          "yaw": 2.762,
+          "shelter": true,
+          "waiters": 2
+        },
+        {
+          "id": 68,
+          "name": "San Ignacio de Loyola",
+          "street": "Avenida Armendáriz",
+          "x": 205.57,
+          "y": 75.28,
+          "z": 1378.45,
+          "yaw": 2.474,
+          "shelter": false,
+          "waiters": 4
+        },
+        {
+          "id": 70,
+          "name": "Malecón Armendáriz",
+          "street": "Avenida Armendáriz",
+          "x": 375.91,
+          "y": 74.91,
+          "z": 1511.97,
+          "yaw": 2.466,
+          "shelter": false,
+          "waiters": 0
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "sourceLine": "C1",
+      "color": "#0E8A7D",
+      "accent": "#F2A900",
+      "name": [
+        "Reducto – Larco – Arequipa",
+        "Reducto – Larco – Arequipa"
+      ],
+      "board": "R2 · AREQUIPA",
+      "fare": 3,
+      "bonus": 30,
+      "length": 2370,
+      "stops": [
+        {
+          "id": 24,
+          "name": "Leonidas Avendaño",
+          "street": "Avenida Reducto",
+          "x": 590.19,
+          "y": 80.65,
+          "z": 1029.56,
+          "yaw": -1.47,
+          "shelter": true,
+          "waiters": 2
+        },
+        {
+          "id": 7,
+          "name": "La Paz",
+          "street": "Avenida 28 de Julio",
+          "x": 234.79,
+          "y": 81.54,
+          "z": 723.86,
+          "yaw": -0.374,
+          "shelter": true,
+          "waiters": 4
+        },
+        {
+          "id": 67,
+          "name": "Alfredo Benavides",
+          "street": "Avenida José Larco",
+          "x": -53.21,
+          "y": 82.4,
+          "z": 376.1,
+          "yaw": -1.603,
+          "shelter": false,
+          "waiters": 2
+        },
+        {
+          "id": 56,
+          "name": "Manuel Bonilla",
+          "street": "Avenida José Larco",
+          "x": -10.27,
+          "y": 87.85,
+          "z": -140.82,
+          "yaw": -1.604,
+          "shelter": true,
+          "waiters": 4
+        },
+        {
+          "id": 44,
+          "name": "Contralmirante Montero",
+          "street": "Avenida Arequipa",
+          "x": -141.56,
+          "y": 95.9,
+          "z": -1062.11,
+          "yaw": -1.404,
+          "shelter": true,
+          "waiters": 0
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "sourceLine": "R12",
+      "color": "#B23A48",
+      "accent": "#F6C244",
+      "name": [
+        "Arequipa – Diagonal – Benavides",
+        "Arequipa – Diagonal – Benavides"
+      ],
+      "board": "R3 · BENAVIDES",
+      "fare": 3,
+      "bonus": 28,
+      "length": 1564,
+      "stops": [
+        {
+          "id": 27,
+          "name": "Ayacucho",
+          "street": "Avenida Arequipa",
+          "x": -174.37,
+          "y": 95.92,
+          "z": -1102.76,
+          "yaw": 1.747,
+          "shelter": false,
+          "waiters": 2
+        },
+        {
+          "id": 33,
+          "name": "Angamos Este",
+          "street": "Avenida Arequipa",
+          "x": -135.06,
+          "y": 94.18,
+          "z": -879.25,
+          "yaw": 1.75,
+          "shelter": true,
+          "waiters": 3
+        },
+        {
+          "id": 45,
+          "name": "2 de Mayo",
+          "street": "Avenida Arequipa",
+          "x": -52.78,
+          "y": 90.03,
+          "z": -407.66,
+          "yaw": 1.741,
+          "shelter": false,
+          "waiters": 4
+        },
+        {
+          "id": 28,
+          "name": "Berlín",
+          "street": "Avenida Diagonal",
+          "x": -263.85,
+          "y": 82.5,
+          "z": 94.27,
+          "yaw": 0.96,
+          "shelter": false,
+          "waiters": 3
+        },
+        {
+          "id": 2,
+          "name": "José Larco",
+          "street": "Avenida Alfredo Benavides",
+          "x": -81.36,
+          "y": 82.39,
+          "z": 349.43,
+          "yaw": 2.98,
+          "shelter": false,
+          "waiters": 0
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "sourceLine": "R4",
+      "color": "#D97706",
+      "accent": "#1E3A5F",
+      "name": [
+        "José Pardo – Del Ejército",
+        "José Pardo – Del Ejército"
+      ],
+      "board": "R4 · PARDO",
+      "fare": 3,
+      "bonus": 32,
+      "length": 1844,
+      "stops": [
+        {
+          "id": 29,
+          "name": "Independencia",
+          "street": "Avenida José Pardo",
+          "x": -415.67,
+          "y": 84.27,
+          "z": -265.81,
+          "yaw": -0.002,
+          "shelter": false,
+          "waiters": 4
+        },
+        {
+          "id": 145,
+          "name": "Plaza Morales Barros",
+          "street": "Avenida José Pardo",
+          "x": -1172.39,
+          "y": 75.52,
+          "z": -266.92,
+          "yaw": -0.002,
+          "shelter": false,
+          "waiters": 4
+        },
+        {
+          "id": 146,
+          "name": "Plaza Centroamérica",
+          "street": "Avenida José Pardo",
+          "x": -1476.13,
+          "y": 71.17,
+          "z": -268.76,
+          "yaw": -0.006,
+          "shelter": false,
+          "waiters": 3
+        },
+        {
+          "id": 39,
+          "name": "Manuel Tovar",
+          "street": "Avenida del Ejército",
+          "x": -1741.24,
+          "y": 70.53,
+          "z": -490.46,
+          "yaw": -0.794,
+          "shelter": false,
+          "waiters": 2
+        },
+        {
+          "id": 52,
+          "name": "José Toribio Polo",
+          "street": "Avenida del Ejército",
+          "x": -2048.04,
+          "y": 69.98,
+          "z": -802.82,
+          "yaw": -0.793,
+          "shelter": false,
+          "waiters": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+// What feet leave behind: prints in sand and soil, wet soles on dry floors, blood from a pool somebody walked through, splashes in the rain. Uses the documented hook actor.onFoot of ctx.actors
+import { PS } from '../core/types'; import { sat, type V3 } from '../core/math'; import type { Fx } from './index';
+interface Sole { wet: number; blood: number } const soles = new WeakMap<object, Sole[]>(), HARD = new Set<number>([PS.asphalt, PS.concrete, PS.tile, PS.stone, PS.brick, PS.wood, PS.metal]);
+let wait = 0;
+/** a foot of a person comes down; side 0 left, 1 right */
+function person(f: Fx, h: any, side: number, F: any, s: number) { const p: V3 = [(F.bx + F.hx) / 2, F.g, (F.bz + F.hz) / 2], D = f.dist(p); if (D > 34) return; let S = soles.get(h); if (!S) soles.set(h, S = [{ wet: 0, blood: 0 }, { wet: 0, blood: 0 }]); const o = S[side ? 1 : 0], E = f.ctx.env.state, inside = f.env(p) !== 255, sp = h.spd ?? 0, wy = f.ctx.world?.waterY?.(p[0], p[2]) ?? -1e5, deep = wy > -1e4 && wy > p[1] - .015;
+  const street = inside ? 0 : E.wet; o.wet = Math.max(o.wet * .81, street > .25 ? sat(street * 1.3) : 0, deep ? 1 : 0, (h.wet ?? 0) > .25 ? sat(h.wet) : 0); if (HARD.has(s)) { const b = D < 26 && f.ctx.settings.user.gore ? f.D?.bloodAt(p) ?? 0 : 0; o.blood = Math.max(o.blood * .74, b); }
+  const yaw = F.head as number, size = .29 * (h.scale ?? 1); if (deep) { if (D < 22) f.burst('water_splash_s', [p[0], wy, p[2]], { scale: Math.min(1.1, .32 + .11 * sp), vel: [Math.sin(yaw) * sp * .3, 0, Math.cos(yaw) * sp * .3] }); return; }
+  if (street > .55 && HARD.has(s) && D < 14 && sp > 1) { const k = sat((street - .55) * 2.2) * (.4 + .6 * E.puddles); if (Math.random() < k) f.burst('water_splash_s', p, { scale: Math.min(.55, .12 + .07 * sp), n: 3 + 2 * sp, vel: [Math.sin(yaw) * sp * .35, 0, Math.cos(yaw) * sp * .35] }); }
+  // on a wet street the soles leave nothing that could be seen
+  f.footprint(p, yaw, side ? 1 : -1, s, { wet: street > .3 || o.wet < .12 ? 0 : o.wet, blood: o.blood < .06 ? 0 : o.blood, speed: sp, size }); }
+/** a dog's paw */
+function paw(f: Fx, a: any, x: number, y: number, z: number) { const p: V3 = [x, y, z]; if (f.dist(p) > 16) return; const s = f.ctx.world?.surface?.(x, z); if (s !== PS.sand && s !== PS.soil) return; /* the paw fills 7 of the 11 cm of the texture */ const w = .11 * Math.min(1.5, Math.max(.4, (a.scale ?? 1) * (/cat|gato/.test(a.species ?? '') ? .55 : 1))); f.decal('paw_sand', p, [0, 1, 0], w, { up: [Math.sin(a.yaw ?? 0), 0, Math.cos(a.yaw ?? 0)], life: 130, alpha: s === PS.sand ? 1 : .7, press: s === PS.sand ? 1 : .6, depth: .06 }); }
+/** hang on to everybody who comes near */
+export function watch(f: Fx, dt: number) { if ((wait -= dt) > 0) return; wait = .6; const A: any = f.ctx.actors; if (!A?.all) return; for (const a of A.all) { if (a.onFoot || !a.pos || a.removed || f.dist(a.pos) > 45) continue; const man = A.people?.has?.(a); if (man) a.onFoot = (side: number, F: any, s: number) => person(f, a, side, F, s); else if (/dog|cat|perro|gato/.test(a.species ?? a.kind ?? '')) a.onFoot = (_: string, x: number, y: number, z: number) => paw(f, a, x, y, z); } }

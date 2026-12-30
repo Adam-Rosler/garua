@@ -1,0 +1,35 @@
+// Near façades: unique chunks with the normal 28-byte vertex. nrm.w says what a triangle is (KD in nb.ts), light carries that kind's data, instance.bone = record in B.
+#include "frame.wgsl"
+#include "scene.wgsl"
+#include "vertex.wgsl"
+#include "material.wgsl"
+#include "bld_common.wgsl"
+struct NOut { @builtin(position) pos: vec4f, @location(0) rel: vec3f, @location(1) n: vec3f, @location(2) uv: vec2f, @location(3) col: vec4f, @location(4) light: vec4f, @location(5) cur: vec3f, @location(6) prev: vec3f, @location(7) @interpolate(flat) ids: vec4u, @location(8) @interpolate(flat) bld: u32 }
+@vertex fn vsNear(@builtin(instance_index) ii: u32, @location(0) q: vec4u, @location(1) nrm: vec4f, @location(2) uv: vec2f, @location(3) col: vec4f, @location(4) light: vec4f) -> NOut {
+  let id = visible[ii]; let I = instances[id]; let M = models[I.model]; let p = vec4f(M.mn + vec3f(q.xyz) / 65535.0 * M.ext, 1.0); var o: NOut; let rel = vec3f(dot(I.r0, p), dot(I.r1, p), dot(I.r2, p)) - F.cam.xyz; let was = vec3f(dot(I.p0, p), dot(I.p1, p), dot(I.p2, p)) - F.cam.xyz + F.camDelta.xyz; o.rel = rel; o.n = vec3f(dot(I.r0.xyz, nrm.xyz), dot(I.r1.xyz, nrm.xyz), dot(I.r2.xyz, nrm.xyz)); o.uv = uv; o.col = col; o.light = light; o.pos = F.viewProj * vec4f(rel, 1.0); let c = F.viewProjNJ * vec4f(rel, 1.0); let e = F.prevViewProjNJ * vec4f(was, 1.0); o.cur = c.xyw; o.prev = e.xyw;
+  let k = vec4u(round(col * 255.0)); o.ids = vec4u(q.w, id, u32(round(nrm.w * 127.0)), k.x | (k.y << 8u) | (k.z << 16u) | (k.w << 24u)); o.bld = I.bone; return o; }
+const KD_WALL = 1u; const KD_PANE = 2u; const KD_TRIM = 3u; const KD_DECK = 4u; const KD_FROST = 5u; const KD_SPANDREL = 6u; const KD_SHUTTER = 7u; const KD_FABRIC = 8u; const KD_LAMP = 10u; const KD_LEAF = 11u; const KD_SHOP = 12u; const KD_METAL = 13u; const KD_BARS = 14u;
+@fragment fn fsNear(i: NOut) -> GOut {
+#if FADE
+  if (fadedOut(i.pos.xy, instances[i.ids.y].fade)) { discard; }
+#endif
+  let kd = i.ids.z; let b = B[i.bld]; let p2 = fwidth(i.uv); let px = max(max(p2.x, p2.y), 1e-5); let n = normalize(i.n); let v = normalize(i.rel); let noise = ign(i.pos.xy + 7.0); let wear = f32((b.info >> 24u) & 15u) / 15.0; let seed = f32(b.seed & 65535u) / 65535.0; let yb = i.rel.y + F.cam.y - b.oy; var flags = 0u;
+  let special = kd == KD_PANE || kd == KD_SHOP; let glassy = special || kd == KD_FROST || kd == KD_SPANDREL;
+  if (kd == KD_BARS) { let sp = i.light.x * 0.255; if (lineCov(abs(fract(i.uv.x / sp) - 0.5) * sp, i.light.y * 0.0255, p2.x) < noise) { discard; } flags = GF_THIN; }
+  var o: VOut; o.pos = i.pos; o.rel = i.rel; o.n = n; o.uv = i.uv; o.cur = i.cur; o.prev = i.prev; o.lpos = i.rel; o.mat = i.ids.x; o.inst = i.ids.y; o.col = select(i.col, vec4f(1.0), special); o.light = vec4f(0.0, 0.0, 1.0, select(i.light.w, mix(0.72, 1.0, sat(yb / 15.0)), special));
+  wallWear = grime(wear); var s = evalMaterial(o, true, i.pos.xy); let gt = tintW(b.glass); let T = vec3f(n.z, 0.0, -n.x); let dir = vec3f(dot(v, T), v.y, max(dot(v, -n), 0.05));
+  if (special) { let h = i.ids.w; let lz = u32(round(i.light.z * 255.0)); let broken = (lz & 16u) != 0u; var q = i.uv; var rad: vec3f; var alb: vec3f; let S = sunLocal(n, T); let along = dot(i.rel.xz + F.cam.xz, T.xz);
+    if (kd == KD_SHOP) { let k = u32(round(i.light.w * 255.0)); let R = shopRoom(q, i.light.x * 25.5, i.light.y * 6.375, dir, h, lz >> 5u, shopLight(b, k), px, S); rad = R.rad; alb = R.alb; }
+    else { let at = floor(q.x / 64.0 + 0.002); q.x -= at * 64.0; let cls = lz & 15u; let R = room(q, i.light.x * 12.75, i.light.y * 6.375, i.light.w * 6.375, dir, h, cls, litAt(b, cls, h, storeyAt(b, yb), along), select(curtainOf(h), 0.0, cls == 4u || broken), px, S, 2.0); rad = R.rad; alb = R.alb; q.x += at * 3.0; }
+    if (broken) { s.albedo = alb; s.emissive = rad; s.rough = 1.0; s.metal = 0.0; s.shade = SH_DEFAULT; s.p1 = 0.0; s.sky *= 0.5; s.ao = 0.8; s.n = n; } else { glassSurface(&s, n, T, v, q + vec2f(f32(h & 255u)), rad, alb, h, gt * gt, (b.glass & 0x8000000u) != 0u && kd == KD_PANE, px); } }
+  else if (kd == KD_FROST) { let h = (u32(round(i.light.x * 255.0)) << 16u) | (u32(round(i.light.y * 255.0)) << 24u); let on = litAt(b, u32(round(i.light.z * 255.0)) & 15u, h, storeyAt(b, yb), dot(i.rel.xz + F.cam.xz, T.xz)); let warm = mix(vec3f(1.0, 0.76, 0.5), vec3f(0.9, 0.96, 1.0), step(0.6, h8(h, 24u))); let sw = 0.75 + 0.5 * vnoise(i.uv * vec2f(2.1, 1.7) + f32(h >> 24u)); s.emissive = (F.interior.rgb * 0.30 + warm * on * 95.0) * sw / PI * mix(vec3f(1.0), s.albedo * 2.0, 0.6); s.albedo = min(s.albedo * 0.35 + 0.05, vec3f(0.3)); s.shade = SH_GLASS; s.p1 = 0.7; s.metal = 0.0; s.rough = max(0.22, s.rough * 0.7); s.n = normalize(mix(n, s.n, 0.5)); }
+  else if (kd == KD_SPANDREL) { s.albedo = gt * gt * 0.22; s.metal = 1.0; s.rough = 0.07 + 0.05 * vnoise(i.uv * 2.3); s.p1 = 0.0; s.n = normalize(n + (vec3f(vnoise(i.uv * 0.9), vnoise(i.uv * 0.9 + 7.0), vnoise(i.uv * 0.9 + 13.0)) - 0.5) * 0.012); }
+  else if (kd == KD_LAMP) { s.emissive = select(i.col.rgb * i.col.rgb * i.light.z * 14000.0 * F.misc.w, vec3f(0.0), dark(b)); s.rough = 0.3; }
+  else if (kd == KD_WALL) { let yp = -i.uv.y; var j = 0.0; if (yp > b.gh - 0.02 && yp < b.gh + b.fh * f32((b.info & 255u) - 1u) - 0.1) { let r = (yp - b.gh) / b.fh; let e = abs(r - round(r)) * b.fh; j = smoothstep(0.010 + px, 0.003, e) * (1.0 - smoothstep(0.02, 0.2, px)) * 0.35; }
+    let w = weather(s.albedo * (1.0 - j), s.rough, i.uv.x, i.light.z * 4.0, i.light.x * 16.0, select(9.0, (1.0 - i.light.y) * 3.0, i.light.y > 0.003), wear, seed, px); s.albedo = w.alb; s.rough = w.rough; }
+  else if (kd == KD_DECK && n.y > 0.8) { let P = i.rel.xz + F.cam.xz; let sd = f32(b.seed & 1023u); let f1 = fbm(P * 0.35 + sd); let f2 = vnoise(P * 1.9 + sd); let pud = smoothstep(0.52, 0.64, f1); s.albedo *= mix(1.10, 0.68, pud * (0.3 + 0.5 * wear)); s.albedo = mix(s.albedo, vec3f(0.44, 0.39, 0.32), 0.22 * smoothstep(0.4, 0.7, f2) * (0.4 + wear)); }
+  else { // joinery, ironwork, sills, copings: dust lies on everything flat, rain splashes the foot
+    let up = smoothstep(0.55, 0.9, n.y); let f1 = vnoise(i.uv * vec2f(3.0, 1.1) + seed * 50.0); let dust = vec3f(0.42, 0.37, 0.30); s.albedo = mix(s.albedo, dust, up * (0.18 + 0.42 * wear) * (0.6 + 0.6 * f1)); s.rough = mix(s.rough, 0.92, up * 0.6); if (kd != KD_METAL && kd != KD_BARS) { s.albedo *= mix(vec3f(1.0), vec3f(0.62, 0.56, 0.48), wear * 0.45 * smoothstep(0.35, 0.85, f1) * (1.0 - up)); }
+    if (kd == KD_METAL) { let wq = i.uv * vec2f(1.7, 1.1) + seed * 30.0; s.n = normalize(s.n + (vec3f(vnoise(wq), vnoise(wq + 5.0), vnoise(wq + 11.0)) - 0.5) * 0.022); s.rough = sat(s.rough + 0.14 * (f1 - 0.5)); s.albedo *= 0.94 + 0.12 * f1; } // sheet metal is never quite flat
+    let foot = smoothstep(0.55 + 0.3 * f1, 0.0, yb + 0.15) * step(-3.0, yb); s.albedo *= mix(vec3f(1.0), vec3f(0.62, 0.56, 0.47), foot * (0.25 + 0.5 * wear)); if (kd == KD_FABRIC) { s.shade = SH_CLOTH; } if (kd == KD_SHUTTER) { let g = vnoise(i.uv * vec2f(1.3, 0.5) + seed * 9.0); s.albedo *= 0.82 + 0.3 * g; zincSheet(&s, i.col.rgb * i.col.rgb, foot, g); } }
+  return gout(s, flags, i.pos.xy, i.cur, i.prev); }

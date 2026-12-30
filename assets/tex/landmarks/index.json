@@ -1,0 +1,366 @@
+{
+ "adobe_shelf": {
+  "metres": 2.0,
+  "file": "tex/landmarks/adobe_shelf.gtex",
+  "ph": "clay_plaster"
+ },
+ "adobe_shelf_b": {
+  "metres": 2.0,
+  "file": "tex/landmarks/adobe_shelf_b.gtex",
+  "ph": "clay_plaster"
+ },
+ "adobe_top": {
+  "metres": 2.0,
+  "file": "tex/landmarks/adobe_top.gtex",
+  "ph": "dirt_floor"
+ },
+ "art": {
+  "metres": 1.0,
+  "file": "tex/landmarks/art.gtex",
+  "kind": "atlas"
+ },
+ "carpet": {
+  "metres": 1.0,
+  "file": "tex/landmarks/carpet.gtex",
+  "ph": "dirty_carpet"
+ },
+ "ceiling": {
+  "metres": 1.6,
+  "file": "tex/landmarks/ceiling.gtex",
+  "ph": "ceiling_interior"
+ },
+ "church_floor": {
+  "metres": 2.4,
+  "file": "tex/landmarks/church_floor.gtex"
+ },
+ "church_floor_b": {
+  "metres": 2.4,
+  "file": "tex/landmarks/church_floor_b.gtex"
+ },
+ "cobble": {
+  "metres": 1.9199998378753662,
+  "file": "tex/landmarks/cobble.gtex",
+  "ph": "stone_tiles_03"
+ },
+ "concrete_board": {
+  "metres": 2.1599998474121094,
+  "file": "tex/landmarks/concrete_board.gtex",
+  "ph": "concrete_wall_007"
+ },
+ "concrete_floor": {
+  "metres": 3.0,
+  "file": "tex/landmarks/concrete_floor.gtex",
+  "ph": "concrete_floor_worn_001"
+ },
+ "concrete_smooth": {
+  "metres": 2.7100000381469727,
+  "file": "tex/landmarks/concrete_smooth.gtex",
+  "ph": "concrete_wall_008"
+ },
+ "concrete_worn": {
+  "metres": 2.0,
+  "file": "tex/landmarks/concrete_worn.gtex",
+  "ph": "concrete_floor_02"
+ },
+ "corrugated": {
+  "metres": 1.1200000047683716,
+  "file": "tex/landmarks/corrugated.gtex",
+  "ph": "corrugated_iron"
+ },
+ "dust": {
+  "metres": 2.0699996948242188,
+  "file": "tex/landmarks/dust.gtex",
+  "ph": "dirt_floor"
+ },
+ "dust_gravel": {
+  "metres": 2.4800000190734863,
+  "file": "tex/landmarks/dust_gravel.gtex",
+  "ph": "gravelly_sand"
+ },
+ "fabric": {
+  "metres": 0.2707081392676629,
+  "file": "tex/landmarks/fabric.gtex",
+  "ph": "rough_linen"
+ },
+ "gold_leaf": {
+  "metres": 1.0,
+  "file": "tex/landmarks/gold_leaf.gtex"
+ },
+ "granite": {
+  "metres": 2.0,
+  "file": "tex/landmarks/granite.gtex",
+  "ph": "granite_tile_04"
+ },
+ "granite_dark": {
+  "metres": 2.299999952316284,
+  "file": "tex/landmarks/granite_dark.gtex",
+  "ph": "granite_tile"
+ },
+ "hydraulic_a": {
+  "metres": 1.6,
+  "file": "tex/landmarks/hydraulic_a.gtex"
+ },
+ "hydraulic_b": {
+  "metres": 1.6,
+  "file": "tex/landmarks/hydraulic_b.gtex"
+ },
+ "lapboard": {
+  "metres": 1.2,
+  "file": "tex/landmarks/lapboard.gtex"
+ },
+ "leather": {
+  "metres": 0.5,
+  "file": "tex/landmarks/leather.gtex",
+  "ph": "fabric_leather_02"
+ },
+ "mall": {
+  "metres": 1.0,
+  "file": "tex/landmarks/mall.gtex",
+  "kind": "atlas"
+ },
+ "mall2": {
+  "metres": 1.0,
+  "file": "tex/landmarks/mall2.gtex",
+  "kind": "atlas"
+ },
+ "mesh_grille": {
+  "metres": 0.25,
+  "file": "tex/landmarks/mesh_grille.gtex"
+ },
+ "metal_paint": {
+  "metres": 1.6,
+  "file": "tex/landmarks/metal_paint.gtex"
+ },
+ "metal_plate": {
+  "metres": 0.5,
+  "file": "tex/landmarks/metal_plate.gtex",
+  "ph": "metal_plate"
+ },
+ "metal_rust": {
+  "metres": 1.0,
+  "file": "tex/landmarks/metal_rust.gtex",
+  "ph": "rusty_metal_02"
+ },
+ "mosaic_brown": {
+  "metres": 1.6,
+  "file": "tex/landmarks/mosaic_brown.gtex"
+ },
+ "mosaic_field": {
+  "metres": 1.6,
+  "file": "tex/landmarks/mosaic_field.gtex"
+ },
+ "mosaic_night": {
+  "metres": 1.6,
+  "file": "tex/landmarks/mosaic_night.gtex"
+ },
+ "mosaic_sun": {
+  "metres": 1.6,
+  "file": "tex/landmarks/mosaic_sun.gtex"
+ },
+ "mosaic_waves": {
+  "metres": 1.6,
+  "file": "tex/landmarks/mosaic_waves.gtex"
+ },
+ "mosaic_white": {
+  "metres": 1.2,
+  "file": "tex/landmarks/mosaic_white.gtex"
+ },
+ "mud_plaster": {
+  "metres": 1.9999996423721313,
+  "file": "tex/landmarks/mud_plaster.gtex",
+  "ph": "clay_plaster"
+ },
+ "parquet": {
+  "metres": 3.4000000953674316,
+  "file": "tex/landmarks/parquet.gtex",
+  "ph": "herringbone_parquet"
+ },
+ "pavers": {
+  "metres": 2.0,
+  "file": "tex/landmarks/pavers.gtex",
+  "ph": "rectangular_paving"
+ },
+ "pavers_red": {
+  "metres": 2.0,
+  "file": "tex/landmarks/pavers_red.gtex",
+  "ph": "concrete_pavers_02"
+ },
+ "planks": {
+  "metres": 2.4,
+  "file": "tex/landmarks/planks.gtex"
+ },
+ "plaster": {
+  "metres": 2.0,
+  "file": "tex/landmarks/plaster.gtex",
+  "ph": "painted_plaster_wall"
+ },
+ "plaster_worn": {
+  "metres": 2.5,
+  "file": "tex/landmarks/plaster_worn.gtex",
+  "ph": "white_plaster_02"
+ },
+ "render_grey": {
+  "metres": 2.5,
+  "file": "tex/landmarks/render_grey.gtex",
+  "ph": "grey_plaster"
+ },
+ "river_stone": {
+  "metres": 1.4,
+  "file": "tex/landmarks/river_stone.gtex"
+ },
+ "rock_cliff": {
+  "metres": 3.0,
+  "file": "tex/landmarks/rock_cliff.gtex",
+  "ph": "excavated_soil_wall"
+ },
+ "roof_clay": {
+  "metres": 2.5,
+  "file": "tex/landmarks/roof_clay.gtex",
+  "ph": "clay_roof_tiles_02"
+ },
+ "sand": {
+  "metres": 2.09999942779541,
+  "file": "tex/landmarks/sand.gtex",
+  "ph": "sandy_gravel"
+ },
+ "shingle": {
+  "metres": 1.6,
+  "file": "tex/landmarks/shingle.gtex"
+ },
+ "shutter": {
+  "metres": 2.0,
+  "file": "tex/landmarks/shutter.gtex",
+  "ph": "painted_metal_shutter"
+ },
+ "signs": {
+  "metres": 1.0,
+  "file": "tex/landmarks/signs.gtex",
+  "kind": "atlas"
+ },
+ "stone_ashlar": {
+  "metres": 3.0,
+  "file": "tex/landmarks/stone_ashlar.gtex",
+  "ph": "sandstone_blocks_08"
+ },
+ "stone_slab": {
+  "metres": 3.0,
+  "file": "tex/landmarks/stone_slab.gtex",
+  "ph": "large_floor_tiles_02"
+ },
+ "stone_white": {
+  "metres": 1.5,
+  "file": "tex/landmarks/stone_white.gtex",
+  "ph": "marble_01"
+ },
+ "stucco": {
+  "metres": 1.6,
+  "file": "tex/landmarks/stucco.gtex",
+  "ph": "white_stucco_02"
+ },
+ "terracotta": {
+  "metres": 2.0799999237060547,
+  "file": "tex/landmarks/terracotta.gtex",
+  "ph": "terracotta_floor_tiles"
+ },
+ "terrazzo": {
+  "metres": 2.0,
+  "file": "tex/landmarks/terrazzo.gtex",
+  "ph": "terrazzo_tiles"
+ },
+ "tile_beige": {
+  "metres": 1.5,
+  "file": "tex/landmarks/tile_beige.gtex",
+  "ph": "floor_tiles_08"
+ },
+ "tile_black": {
+  "metres": 0.8,
+  "file": "tex/landmarks/tile_black.gtex"
+ },
+ "tile_blue": {
+  "metres": 1.2,
+  "file": "tex/landmarks/tile_blue.gtex"
+ },
+ "tile_checker": {
+  "metres": 3.0,
+  "file": "tex/landmarks/tile_checker.gtex",
+  "ph": "floor_tiles_06"
+ },
+ "tile_kitchen": {
+  "metres": 1.2,
+  "file": "tex/landmarks/tile_kitchen.gtex"
+ },
+ "tile_white": {
+  "metres": 1.2699999809265137,
+  "file": "tex/landmarks/tile_white.gtex",
+  "ph": "long_white_tiles"
+ },
+ "timber": {
+  "metres": 0.5,
+  "file": "tex/landmarks/timber.gtex",
+  "ph": "rough_wood"
+ },
+ "track": {
+  "metres": 2.0,
+  "file": "tex/landmarks/track.gtex",
+  "ph": "rubberized_track"
+ },
+ "turf": {
+  "metres": 2.0,
+  "file": "tex/landmarks/turf.gtex",
+  "ph": "leafy_grass"
+ },
+ "vasija": {
+  "metres": 1.0,
+  "file": "tex/landmarks/vasija.gtex"
+ },
+ "velvet": {
+  "metres": 0.28422817052147237,
+  "file": "tex/landmarks/velvet.gtex",
+  "ph": "velour_velvet"
+ },
+ "vitral": {
+  "metres": 1.0,
+  "file": "tex/landmarks/vitral.gtex",
+  "kind": "atlas"
+ },
+ "wood_brown": {
+  "metres": 1.7999999523162842,
+  "file": "tex/landmarks/wood_brown.gtex",
+  "ph": "weathered_brown_planks"
+ },
+ "wood_dark": {
+  "metres": 1.5,
+  "file": "tex/landmarks/wood_dark.gtex",
+  "ph": "wood_table_001"
+ },
+ "wood_deck": {
+  "metres": 1.5,
+  "file": "tex/landmarks/wood_deck.gtex",
+  "ph": "wood_planks_grey"
+ },
+ "wood_floor": {
+  "metres": 1.6999996900558472,
+  "file": "tex/landmarks/wood_floor.gtex",
+  "ph": "wood_floor"
+ },
+ "wood_oak": {
+  "metres": 1.8300000429153442,
+  "file": "tex/landmarks/wood_oak.gtex",
+  "ph": "oak_veneer_01"
+ },
+ "wood_old": {
+  "metres": 3.0,
+  "file": "tex/landmarks/wood_old.gtex",
+  "ph": "old_wood_floor"
+ },
+ "wood_paint": {
+  "metres": 1.8000000715255737,
+  "file": "tex/landmarks/wood_paint.gtex",
+  "ph": "white_planks_clean"
+ },
+ "wood_paint_worn": {
+  "metres": 1.0,
+  "file": "tex/landmarks/wood_paint_worn.gtex",
+  "ph": "blue_painted_planks"
+ }
+}

@@ -1,0 +1,73 @@
+# Needs no secrets and publishes nothing, so it is safe for pull requests from
+# forks. Skipped while the repository is private: only public ones run for free.
+name: Check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  short:
+    name: Types and short tests
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # The source and the few data files that the short tests read, about
+      # 200 MB of the 3.6 GB.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/*
+            !/maps/*
+            /assets/chars/manifest.json
+            /assets/models/props_custom/manifest.json
+            /assets/models/props_ph/manifest.json
+            /assets/mobile/models/
+            /assets/tex/atmos/coast.gbin
+            /maps/*/data/landmarks.json
+            /maps/*/data/height.gbin
+            /maps/*/data/bldg/
+            /maps/*/data/net/
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22.24.0
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Put these data files where the game expects them
+        run: |
+          map=open
+          if [ -d maps/municipal/data ]; then map=municipal; fi
+          mkdir public
+          cp -r assets/. "maps/$map/." public/
+      - run: npm test
+  full:
+    name: Whole game, simulation and build
+    # After a merge, by hand, or when the owner puts the label "full test" on a pull request.
+    if: ${{ !github.event.repository.private && (github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'full test')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      # Git data, the installed game and the build need about 17 GB together.
+      - name: Make room on the disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup
+          df -h /
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/game
+      - run: npm test
+      - run: npm run test:simulation
+      - run: npm run build
+      - run: node tools/open/live.mjs --local dist

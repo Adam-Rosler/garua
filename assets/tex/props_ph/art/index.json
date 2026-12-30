@@ -1,0 +1,386 @@
+[
+ {
+  "id": "foto_marina",
+  "set": "tex/props_ph/art/foto_marina.gtex",
+  "aspect": 1.71,
+  "kind": "foto",
+  "title": "Marea baja",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_orilla",
+  "set": "tex/props_ph/art/foto_orilla.gtex",
+  "aspect": 1.5,
+  "kind": "foto",
+  "title": "Primera luz",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_rocas",
+  "set": "tex/props_ph/art/foto_rocas.gtex",
+  "aspect": 1.5,
+  "kind": "foto",
+  "title": "Peñas",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_cielo",
+  "set": "tex/props_ph/art/foto_cielo.gtex",
+  "aspect": 1.5,
+  "kind": "foto",
+  "title": "Cielo de invierno",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_cerros",
+  "set": "tex/props_ph/art/foto_cerros.gtex",
+  "aspect": 1.5,
+  "kind": "foto",
+  "title": "Lomas",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_acantilado",
+  "set": "tex/props_ph/art/foto_acantilado.gtex",
+  "aspect": 1.5,
+  "kind": "foto",
+  "title": "El morro",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_arbol",
+  "set": "tex/props_ph/art/foto_arbol.gtex",
+  "aspect": 0.7,
+  "kind": "foto",
+  "title": "El árbol solo",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "foto_pozas",
+  "set": "tex/props_ph/art/foto_pozas.gtex",
+  "aspect": 0.72,
+  "kind": "foto",
+  "title": "La poza",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "foto_laguna",
+  "set": "tex/props_ph/art/foto_laguna.gtex",
+  "aspect": 0.675,
+  "kind": "foto",
+  "title": "Reflejos",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "foto_ficus",
+  "set": "tex/props_ph/art/foto_ficus.gtex",
+  "aspect": 0.72,
+  "kind": "foto",
+  "title": "Raíces de ficus",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "foto_naufragio",
+  "set": "tex/props_ph/art/foto_naufragio.gtex",
+  "aspect": 0.72,
+  "kind": "foto",
+  "title": "Naufragio",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "oleo_ensenada",
+  "set": "tex/props_ph/art/oleo_ensenada.gtex",
+  "aspect": 1.35,
+  "kind": "oleo",
+  "title": "La ensenada",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "oleo_ficus",
+  "set": "tex/props_ph/art/oleo_ficus.gtex",
+  "aspect": 0.784,
+  "kind": "oleo",
+  "title": "Camino del malecón",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "oleo_bahia",
+  "set": "tex/props_ph/art/oleo_bahia.gtex",
+  "aspect": 1.5,
+  "kind": "oleo",
+  "title": "Bahía a contraluz",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "oleo_bodegon",
+  "set": "tex/props_ph/art/oleo_bodegon.gtex",
+  "aspect": 1.4,
+  "kind": "oleo",
+  "title": "Bodegón con jarra",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "foto_busto",
+  "set": "tex/props_ph/art/foto_busto.gtex",
+  "aspect": 0.72,
+  "kind": "foto",
+  "title": "Estudio de busto",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "lamina_calatea",
+  "set": "tex/props_ph/art/lamina_calatea.gtex",
+  "aspect": 0.72,
+  "kind": "lamina",
+  "title": "Calatea",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "lamina_anturio",
+  "set": "tex/props_ph/art/lamina_anturio.gtex",
+  "aspect": 0.72,
+  "kind": "lamina",
+  "title": "Anturio",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "lamina_helecho",
+  "set": "tex/props_ph/art/lamina_helecho.gtex",
+  "aspect": 0.72,
+  "kind": "lamina",
+  "title": "Helecho",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "abstracto_sol",
+  "set": "tex/props_ph/art/abstracto_sol.gtex",
+  "aspect": 0.72,
+  "kind": "grabado",
+  "title": "Sol de adobe",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "abstracto_cerros",
+  "set": "tex/props_ph/art/abstracto_cerros.gtex",
+  "aspect": 1.5,
+  "kind": "grabado",
+  "title": "Cerros",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "abstracto_olas",
+  "set": "tex/props_ph/art/abstracto_olas.gtex",
+  "aspect": 1.5,
+  "kind": "grabado",
+  "title": "Olas",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "abstracto_peces",
+  "set": "tex/props_ph/art/abstracto_peces.gtex",
+  "aspect": 0.72,
+  "kind": "grabado",
+  "title": "Cardumen",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "textil_tapiz",
+  "set": "tex/props_ph/art/textil_tapiz.gtex",
+  "aspect": 1.5,
+  "kind": "textil",
+  "title": "Tapiz de listas",
+  "fits": [
+   "picture_frame_a",
+   "picture_frame_d"
+  ]
+ },
+ {
+  "id": "mapa_miraflores",
+  "set": "tex/props_ph/art/mapa_miraflores.gtex",
+  "aspect": 0.72,
+  "kind": "mapa",
+  "title": "Plano de Miraflores",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "afiche_vuelo",
+  "set": "tex/props_ph/art/afiche_vuelo.gtex",
+  "aspect": 0.675,
+  "kind": "afiche",
+  "title": "Vuela sobre la Costa Verde",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "afiche_feria",
+  "set": "tex/props_ph/art/afiche_feria.gtex",
+  "aspect": 0.675,
+  "kind": "afiche",
+  "title": "Feria del libro",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "afiche_cafe",
+  "set": "tex/props_ph/art/afiche_cafe.gtex",
+  "aspect": 0.675,
+  "kind": "afiche",
+  "title": "Café Neblina",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "afiche_cine",
+  "set": "tex/props_ph/art/afiche_cine.gtex",
+  "aspect": 0.675,
+  "kind": "afiche",
+  "title": "Cineclub La Garúa",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ },
+ {
+  "id": "afiche_criolla",
+  "set": "tex/props_ph/art/afiche_criolla.gtex",
+  "aspect": 0.675,
+  "kind": "afiche",
+  "title": "Noche criolla",
+  "fits": [
+   "picture_frame_b",
+   "picture_frame_c",
+   "picture_frame_e",
+   "picture_frame_f",
+   "ph:picture_frame_table"
+  ]
+ }
+]

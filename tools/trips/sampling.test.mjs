@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';
+const {outputFiles}=await build({entryPoints:['src/trips/lab/sampling.ts'],write:false,platform:'node',format:'esm'});
+const {Study,hz,duration,warmup,table}=await import('data:text/javascript;base64,'+Buffer.from(outputFiles[0].contents).toString('base64'));
+const setup={cars:2,people:1,peak:true,stop:1,small:false};
+const first=new Study(setup);
+const car=(speed,cap=12,kind='car')=>({speed,trip:{kind,speed:cap}});
+const sample={cars:[car(0),car(-10),car(1),car(0,0),car(0,1,'bike'),{}],population:{walkers:5}};
+function step(s,data,seconds){
+  let n=0;
+  for(let i=0;i<seconds*hz;i++)if(s.add(data))n++;
+  return n;
+}
+assert.equal(step(first,sample,warmup),0);
+assert.equal(first.remaining,0);
+assert.equal(step(first,sample,1),1);
+let a=first.totals[0];
+assert.equal(a.vehicles,3);
+assert.equal(a.walkers,5);
+assert(Math.abs(a.speed-13.2)<1e-6);
+assert(Math.abs(a.stopped-100/3)<1e-6);
+assert.equal(step(first,{cars:[],population:{walkers:1}},1),1);
+assert.deepEqual(first.series[1],{vehicles:0,walkers:1,stopped:null,speed:null});
+assert.deepEqual(first.totals[1],{...a,vehicles:1.5,walkers:3});
+const match=new Study({...setup,cars:0},first.series.length);
+assert.equal(step(match,sample,99),2);
+assert.equal(match.complete,true);
+assert.equal(match.series.length,2);
+const rows=table('prado',match,first).trimEnd().split('\r\n');
+assert.equal(rows.length,5);
+assert.equal(rows[2],'A,prado,1,2,1,1,0,2,0.000,1.000,,');
+assert.equal(rows[3],'B,prado,1,0,1,1,0,1,3.000,5.000,33.333,13.200');
+assert.equal(step(first,sample,99),duration-2);
+assert.throws(()=>table('=INJECT()',match,first));
+console.log('PASS warm-up, measurement window, unequal populations, empty streets, backing up, parking, queue boundary and comparison export.');

@@ -1,0 +1,38 @@
+// Button and map symbols share the same 24-unit drawing grid.
+export const symbols = {
+  school: '<path d="M2 9 12 4 22 9 12 14ZM6 11v6q6 5 12 0v-6M22 9v7"/>',
+  search: '<circle cx="10" cy="10" r="6.75"/><path d="M15.25 15.25 21 21"/>',
+  pause: '<path fill="currentColor" stroke="none" d="M5 4q0-1 1-1h3q1 0 1 1v16q0 1-1 1H6q-1 0-1-1zm9 0q0-1 1-1h3q1 0 1 1v16q0 1-1 1h-3q-1 0-1-1z"/>',
+  camera: '<path d="M3.5 6.5h3l2-3h7l2 3h3a1.5 1.5 0 0 1 1.5 1.5v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="12" cy="13" r="4.1"/><circle cx="18.5" cy="9.8" r=".7" fill="currentColor" stroke="none"/>',
+  jump: '<circle cx="12" cy="4.6" r="2.35" fill="currentColor" stroke="none"/><path stroke-width="2.6" d="m5 10.8 3-3 5.2 1.7 4.5-2.1 1.7-4.2m-6.6 6.5-2 4.9-3.6 4.1-5.1-1.6m8.7-2.8 6.3-.8 2.3 5.1"/><path stroke-width="1.5" d="M7.5 22H3"/>',
+  attack: '<g transform="rotate(-16 12 12)" stroke-width="1.85"><path d="M4.3 11V6.8a2 2 0 0 1 4 0v2.1-4.3a2 2 0 0 1 4 0v4.3-3.2a2 2 0 0 1 4 0v4.1-2.4a2 2 0 0 1 4 0v5.8c0 3.2-2.7 4.6-2.7 6.4v1.2H7.2V20c0-1.5-3.9-3.1-3.9-6.6v-.6c0-1.4.8-2.1 2.1-2.1h6.2c.6 0 .9.3.9.9 0 2.2-1.4 3-4 3h-.3"/><path d="M12.5 11.4c.9 1.4 3.2 1.3 3.8-.5.5 1.7 3.9 1.7 3.9-.5"/></g>',
+  vehicle: '<path d="M2 12.3 4.4 10l1.4-4.1a2.2 2.2 0 0 1 2.1-1.5h8.2a2.2 2.2 0 0 1 2.1 1.5l1.4 4.1 2.4 2.3v5.9H2zM4.5 10h15M2 9l2.4 1M22 9l-2.4 1M5 14h2m10 0h2M4.6 18.6v1.6m14.8-1.6v1.6" />',
+  exit: '<path d="M12 19.5V21H4V3h8v1.5m-3 7.4h12m-4.3-4.3 4.3 4.3-4.3 4.3"/>',
+  horn: '<path d="M15 4 8 8H3v8h5l7 4ZM19 8a7 7 0 0 1 0 8M7.5 8v8"/>',
+  handbrake: '<circle cx="12" cy="12" r="7.3"/><path d="M3.2 5.5a11 11 0 0 0 0 13m17.6-13a11 11 0 0 1 0 13M10.4 15.6V8.5h2.2a2.1 2.1 0 0 1 0 4.2h-2.2"/>',
+  gas: '<path stroke-width="2.6" d="m6 10 6-6 6 6m-12 8 6-6 6 6"/>',
+  brake: '<path stroke-width="2.5" d="M5 5h14M6 12l6 6 6-6"/>',
+  use: '<path d="m10 14-2.6-2.7a1.8 1.8 0 0 0-2.7 2.4l4.9 6.1c1 1.1 2.1 1.6 4.4 1.6 4.7 0 6.3-2.2 6.3-7.2v-2.5c0-.9-.6-1.7-1.5-1.8-1.2-.1-4.2-.8-5.7-1V5.1a1.6 1.6 0 0 0-3.2 0V14M5 7.1a6.6 6.6 0 0 1 13-.6"/>',
+  mission: '<path d="m12 1.7 10.3 10.3L12 22.3 1.7 12Z" stroke-width="1.7"/><path stroke-width="2.6" d="M12 7.6v4.6m0 4v.1"/>',
+  expand: '<path stroke-width="2.5" d="M13.5 4H20v6.5M10.5 20H4v-6.5M20 4l-6.2 6.2M4 20l6.2-6.2"/>',
+  way: '<path stroke-width="2.7" d="M12 21V4M5 11l7-7 7 7"/>',
+  ask: '<circle cx="12" cy="12" r="9.6"/><path stroke-width="2.3" d="M8.8 9.4a3.2 3.2 0 1 1 4.6 2.9c-1 .5-1.4 1-1.4 2m0 2.9v.1"/>',
+  chevron: '<path d="m9 5 7 7-7 7"/>',
+  health: '<path fill="currentColor" stroke="none" d="M8.6 2h6.8v6.6H22v6.8h-6.6V22H8.6v-6.6H2V8.6h6.6Z"/>',
+  star: '<path fill="currentColor" stroke="none" d="m12 1 3.4 7 7.7 1-5.6 5.5 1.4 7.7-6.9-3.7-6.9 3.7 1.4-7.7L.9 9l7.7-1Z"/>',
+  close: '<path d="M5.5 5.5l13 13m0-13-13 13"/>',
+  plus: '<path d="M5 12h14M12 5v14"/>',
+  minus: '<path d="M5 12h14"/>',
+  locate: '<circle cx="12" cy="12" r="7.3"/><path d="M12 1.5v2.8M12 22.5v-2.8M1.5 12h2.8M22.5 12h-2.8"/><circle cx="12" cy="12" r="2.3" stroke="none" fill="currentColor"/>',
+  pin: '<path d="M12 22c1.8-2 7.6-7 7.6-12.2a7.6 7.6 0 0 0-15.2 0C4.4 15 10.2 20 12 22Z"/><circle cx="12" cy="10" r="2.8"/>',
+  go: '<path d="m5 6 6 6-6 6m8-12 6 6-6 6"/>',
+  combi: '<rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M3 11h18M7 17v2.5M17 17v2.5M6.5 14h2M15.5 14h2M8 5V3h8v2"/>',
+  bat: '<path d="M5 19l3.5-3.5m0 0L17.8 4.8a1.9 1.9 0 0 1 2.7 2.7L9.8 16.8zM4 20l2-2"/>',
+  stun: '<path d="M13 2 4.5 13h6.5L9.5 22 19.5 10.5H13Z"/>',
+  pistol: '<path d="M3 8h15l2 2v3h-6l-2 7H8l1.6-7H3Z M6 13v2.5h3"/>',
+  reload: '<path d="M20 12a8 8 0 1 1-2.34-5.66L20 8.5"/><path d="M20 3.5v5h-5"/>',
+  weapon: '<path d="M5 19 19 5M14 5h5v5M5 9l4 4"/>',
+};
+export function icon(id: keyof typeof symbols) {
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + symbols[id] + '</svg>';
+}

@@ -1,0 +1,23 @@
+# GARÚA characters, motion and sound
+
+**The scripted voices, radio hosts and sung parts are AI-generated.** The cast was designed from written descriptions with [VoxCPM2](https://github.com/OpenBMB/VoxCPM). Later takes use the project's own synthetic voice references. Some crowd, breath and reaction effects use credited field or studio recordings.
+
+Paths below start at the runtime asset root. A file can combine several sources. The project's license covers the contributions GARÚA can license. The [source notices](performances/NOTICE.md) and the upstream terms below travel with their respective material.
+
+| Where to look | What it contains |
+| --- | --- |
+| `chars/*.gmdl`, `chars/skeleton.json`, `chars/manifest.json`, `tex/chars/` | 96 adult and profession models plus Maca and Teo, each assembled from two adult models. GARÚA adapted meshes, rigs, clothing, textures and levels of detail from [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) under [MIT](performances/Rocketbox-LICENSE.md). Include streamed texture levels as well. |
+| `chars/animals/`, `tex/chars/animals/`, `anim/animals.gbin` | Five dogs use Rocketbox beagle and shepherd meshes and textures. GARÚA made the cat, kitten, five birds, coat variants and animal motion. The dog rigs and animation data retain adapted proportions. |
+| `anim/human.gbin`, `anim/core.gbin`, `anim/rest.gbin` | 311 retargeted Rocketbox takes plus project animation and aliases. Some new movements start from Rocketbox poses. [Rocketbox.csv](performances/Rocketbox.csv) maps the imported takes and models to source files. |
+| `mobile/models/cast.gbin`, `room.gbin`, `people.webp`, `leads.webp` | Simplified cast, rigs, animation, texture atlas and portraits from the same sources. The vehicle data in the room file has separate credits. |
+| `src/audio/dsp/hrir.bin` in the source tree, `assets/hrir-*.bin` in the build | The [University of York's original SADIE database](https://www.york.ac.uk/sadie-project/database_old.html), [Subject 002](https://doi.org/10.5281/zenodo.12542676) (KU100). The project generator `hrir.py` transformed the measurements into compact headphone filters. Include the [Apache 2.0 license](performances/SADIE-LICENSE.txt) and [credit and change notice](performances/SADIE-NOTICE.txt) with the binary. |
+| `audio/sfx/`, `audio/amb/`, `audio/manifest.json`, `mobile/audio/*.mp3` | Synthesis, edited [Freesound recordings](performances/Freesound.csv), instrument samples, ambience loops and mobile mixes. The listed recordings and the [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) and [VCSL](https://github.com/sgossner/VCSL) sample libraries are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [FSD50K](https://zenodo.org/records/4060432) curation and selected metadata carry [CC BY 4.0](performances/CC-BY-4.0.txt). |
+| `audio/voice/`, `audio/voice.json`, `audio/barrio/`, `mobile/audio/barrio/`, `mobile/story/`, `mobile/trips/voices/` | Scripted dialogue, including revised campaign lines and neighborhood stories. District trips mix narration with the credited effects and ambience. |
+| `audio/music/`, `audio/radio/`, `audio/music.json`, `audio/radio.json`, `mobile/audio/radio/` | Project scores, songs, stems, jingles, vocals and fictional broadcasts. Causa FM uses the shared `causa.json` playlist, new breaks, phone edits and the huayno *Vuelta al Cerro*. *Two-Ply Thunder* is an original GARÚA track, written and performed for the fictional band Doble Hoja. The rock tracks use the CC0 libraries Black and Blue Basses, Black and Green Guitars and Virtuosity Drums. Instrument and effect sources apply to the mixes too. |
+
+## When sharing a fork
+
+- Include the [Microsoft copyright and MIT permission notice](performances/Rocketbox-LICENSE.md) with copies or substantial portions of Rocketbox material, including standalone downloads.
+- Keep the [SADIE notices](performances/SADIE-NOTICE.txt) and [license](performances/SADIE-LICENSE.txt) with the headphone filters. Mark further modifications prominently.
+- Keep the [FSD50K credit and change history](performances/NOTICE.md), [dataset notice](performances/FSD50K-LICENSE-DATASET.txt) and [license](performances/CC-BY-4.0.txt) when sharing the selected metadata. Identify your own changes. The CC0 dedications apply to the source recordings. Complete performances and mixes contain additional work.
+- The game ships rendered sound. The speech model, offline analysis tools, voice references and raw sample libraries are separate. Model licenses do not assign rights in a person's voice or in generated output. Preserve the synthetic voice disclosure and obtain permission before using an identifiable person's voice or likeness.

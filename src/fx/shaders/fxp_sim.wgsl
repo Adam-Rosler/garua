@@ -1,0 +1,46 @@
+#include "frame.wgsl"
+#include "fxp_common.wgsl"
+struct Cmd { pos: vec3f, radius: f32, prev: vec3f, age0: f32, dir: vec3f, cone: f32, vel: vec3f, scale: f32, ext: vec3f, speed: f32, base: u32, count: u32, layer: u32, seed: u32, color: u32, env: u32, floorY: f32, first: u32, dens: f32, life: f32, axis: u32, start: u32 } // 128 B; colour = sqrt coded
+@group(1) @binding(0) var<uniform> U: SimU;
+@group(1) @binding(1) var<uniform> CU: vec4u;
+@group(1) @binding(2) var<storage, read_write> P: array<Part>;
+@group(1) @binding(3) var<storage, read> LY: array<Layer>;
+@group(1) @binding(4) var<storage, read> CM: array<Cmd>;
+@group(1) @binding(5) var<storage, read> GR: array<vec2u>;
+@group(1) @binding(6) var<storage, read_write> CT: array<atomic<u32>, 16>;
+@group(1) @binding(7) var<storage, read_write> VI: array<u32>;
+@group(1) @binding(8) var tD: texture_depth_2d;
+@group(1) @binding(9) var tN: texture_2d<f32>;
+@group(1) @binding(10) var tM: texture_2d<f32>;
+var<private> rs: u32;
+fn rnd() -> f32 { rs = rs * 747796405u + 2891336453u; let w = ((rs >> ((rs >> 28u) + 4u)) ^ rs) * 277803737u; return f32(((w >> 22u) ^ w) >> 8u) / 16777216.0; }
+fn sph() -> vec3f { let z = rnd() * 2.0 - 1.0; let a = rnd() * TAU; let r = sqrt(max(0.0, 1.0 - z * z)); return vec3f(cos(a) * r, z, sin(a) * r); }
+@compute @workgroup_size(64) fn spawn(@builtin(workgroup_id) w: vec3u, @builtin(local_invocation_index) li: u32) {
+  let g = GR[w.x]; let C = CM[g.x]; let i = g.y + li; if (i >= C.count) { return; } let L = LY[C.layer]; let fl = L.flags; let id = C.first + i; rs = C.seed ^ (id * 2654435769u); rs = u32(rnd() * 16777216.0) * 257u + id; let sd = u32(rnd() * 16777216.0) * 256u + u32(rnd() * 256.0);
+  let st = (f32(i) + rnd()) / f32(C.count); let sub = select(st, 1.0, C.age0 >= 0.0); var pos = mix(C.prev, C.pos, sub); var age = select(U.dt * (1.0 - sub), C.age0, C.age0 >= 0.0);
+  var d = normalize(C.dir + vec3f(0.0, 1e-5, 0.0)); let B = basis(d); let e = (vec3f(rnd(), rnd(), rnd()) * 2.0 - 1.0); pos += e * C.ext;
+  var dir: vec3f; var off = vec3f(0.0); let cone = clamp(L.cone * C.cone, 0.0, 1.0); let vol = L.cls == 0u; var reach = 1.0; var tire = 0.0; // vol + CLUMP: bundles of water fly in many fingers of different length; the fast ones tear into single drops sooner
+  if ((fl & FL_RING) != 0u) { let a = (st + rnd() * 0.02) * TAU; let r = B * vec3f(cos(a), sin(a), 0.0); let el = cone * rnd(); dir = normalize(r + d * el); off = r * C.radius * (0.75 + 0.25 * rnd()); }
+  else { var ca = 1.0 - cone * 2.0 * rnd(); if ((fl & FL_CLUMP) != 0u) { let k = floor(rnd() * select(7.0, 19.0, vol)); let q = C.seed + u32(k) * 977u; ca = mix(1.0 - cone * 2.0 * hs(q, 5u), ca, 0.22); let sa = sqrt(max(0.0, 1.0 - ca * ca)); let a = hs(q, 6u) * TAU + (rnd() - 0.5) * select(0.8, 0.45, vol); if (vol) { reach = mix(0.45, 1.0, hs(q, 7u)); } dir = B * vec3f(cos(a) * sa, sin(a) * sa, ca); } else { let sa = sqrt(max(0.0, 1.0 - ca * ca)); let a = rnd() * TAU; dir = B * vec3f(cos(a) * sa, sin(a) * sa, ca); } let q = sph(); off = q * C.radius * select(pow(rnd(), 0.3333), 1.0, (fl & FL_SHELL) != 0u); if ((fl & FL_GROUND) != 0u) { off.y = abs(off.y) * 0.25; } }
+  pos += off; let us = select(rnd(), sq(rnd()), (fl & FL_CLUMP) != 0u && !vol); let sp = mix(L.speed.x, L.speed.y, us) * C.speed * reach; if (vol && (fl & FL_CLUMP) != 0u) { tire = us * reach; } var p: Part; var v = dir * sp + C.vel * L.inherit; if ((fl & FL_SHELL) != 0u) { v = normalize(off + dir * 1e-3) * sp + C.vel * L.inherit; }
+  p.life = max(0.02, mix(L.life.x, L.life.y, rnd()) * C.life * (1.0 - 0.58 * tire)); p.size = mix(L.size.x, L.size.y, pow(rnd(), L.look.w)) * C.scale; p.vel = v; p.pos = pos + v * select(age, 0.0, (fl & FL_LINE) != 0u); if (age > 0.0 && (fl & FL_LINE) == 0u) { p.vel.y -= 9.81 * L.dyn.x * age; } p.age = max(age, 0.0);
+  p.rot = L.spin.z + (rnd() * 2.0 - 1.0) * L.spin.w; p.spin = select(bitcast<u32>(mix(L.spin.x, L.spin.y, rnd()) * select(-1.0, 1.0, rnd() > 0.5)), C.axis, (fl & (FL_UPRIGHT | FL_ALIGN)) != 0u); if ((fl & FL_VEL) != 0u) { p.spin = pack2x16unorm(octEnc(normalize(v + vec3f(0.0, 1e-4, 0.0)))); } p.layer = C.layer | (u32(sat(C.dens * (1.0 - 0.72 * tire * tire)) * 65535.0) << 16u);
+  let va = 1.0 + (rnd() * 2.0 - 1.0) * L.col0.w; let c = unpack4x8unorm(C.color); p.color = pack4x8unorm(vec4f(sqrt(sat3(c.rgb * c.rgb * va)), c.a)); p.env = C.env; p.floorY = C.floorY; p.seed = sd; P[C.base + (C.start + i) % U.cap[L.cls]] = p; }
+/** cheap divergence-free flow, about ±1 */
+fn flow(p: vec3f, t: f32) -> vec3f { let a = p + vec3f(t * 0.31, t * 0.17, -t * 0.23); let b = p * 2.17 + vec3f(-t * 0.7, t * 0.53, t * 0.61); let c = p * 4.7 + vec3f(t * 1.3, -t * 1.1, t * 0.9); return 0.45 * (vec3f(sin(a.z + 1.3) + cos(a.y * 1.3 + 0.7), sin(a.x * 1.1 + 2.1) + cos(a.z * 1.2 + 0.3), sin(a.y * 0.9 + 4.2) + cos(a.x + 1.1)) + 0.6 * vec3f(sin(b.y + 0.4) + cos(b.z), sin(b.z + 2.2) + cos(b.x), sin(b.x + 1.7) + cos(b.y)) + 0.35 * vec3f(sin(c.z) + cos(c.y + 1.0), sin(c.x) + cos(c.z + 2.0), sin(c.y) + cos(c.x + 3.0))); }
+fn hit(p: ptr<function, Part>, L: ptr<function, Layer>, n: vec3f, push: f32) { let fl = (*L).flags; (*p).pos += n * push; let vn = dot((*p).vel, n); if (vn >= 0.0) { return; } if ((fl & FL_KILL) != 0u) { (*p).age = (*p).life; return; } let vt = (*p).vel - n * vn; let e = (*L).tur.z * (0.6 + 0.8 * hs((*p).seed, u32((*p).age * 37.0))); (*p).vel = vt * (1.0 - (*L).tur.w) - n * vn * e; if ((fl & (FL_UPRIGHT | FL_ALIGN)) == 0u) { (*p).spin = bitcast<u32>(bitcast<f32>((*p).spin) * 0.6 + length(vt) * 1.5 * (hs((*p).seed, 9u) - 0.5)); }
+  if (n.y > 0.55 && dot((*p).vel, (*p).vel) < 0.16 && (*L).cls == 1u) { (*p).layer |= P_SETTLED; (*p).vel = n; (*p).spin = bitcast<u32>((*p).age); } }
+fn push(k: u32, base: u32, cap: u32, slot: u32) -> u32 { let i = atomicAdd(&CT[k], 1u); if (i < cap) { VI[base + i] = slot; } return i; }
+@compute @workgroup_size(64) fn sim(@builtin(global_invocation_id) g: vec3u) {
+  let c = CU.x; if (g.x >= U.cnt[c]) { return; } let slot = U.base[c] + (U.tail[c] + g.x) % U.cap[c]; var p = P[slot]; if (p.age >= p.life) { return; } let id = p.layer & 1023u; var L = LY[id]; let fl = L.flags; let dt = U.dt;
+  if (dt > 0.0) { p.age += dt; if (p.age >= p.life) { P[slot].age = p.age; return; }
+    if ((p.layer & P_SETTLED) == 0u && (fl & FL_LINE) == 0u) { let ph = hs(p.seed, 3u) * TAU; let gust = 0.72 + 0.4 * sin(U.time * 0.7 + p.pos.x * 0.05) + 0.28 * sin(U.time * 1.9 + p.pos.z * 0.11); let street = mix(0.45, 1.0, sat((p.pos.y - max(p.floorY, -9e4) - 2.0) / 14.0)); var air = U.wind.xyz * L.dyn.z * gust * street * unpack4x8unorm(p.env).x; if (L.dyn.w > 0.0) { air += flow(p.pos * L.tur.x + f32(p.seed & 3u) * 0.0, U.time * L.tur.y) * L.dyn.w; }
+      if ((fl & FL_FLUTTER) != 0u) { let w = 2.2 + 2.0 * hs(p.seed, 4u); air += vec3f(cos(p.age * w + ph), 0.35 * sin(p.age * w * 2.0 + ph), sin(p.age * w * 0.83 + ph)) * 0.75; }
+      let k = exp(-L.dyn.y * dt); let v0 = p.vel; p.vel = air + (p.vel - air) * k; p.vel.y -= 9.81 * L.dyn.x * dt; if ((fl & FL_GROUND) != 0u) { p.vel.y = max(p.vel.y, (p.floorY + curSize(p, L.grow) * 0.22 - p.pos.y) * 2.0); } p.pos += 0.5 * (v0 + p.vel) * dt; if ((fl & (FL_UPRIGHT | FL_ALIGN)) == 0u) { p.rot += bitcast<f32>(p.spin) * dt; } if ((fl & FL_VEL) != 0u) { let vl = length(p.vel); if (vl > 0.2) { let a = octDec(unpack2x16unorm(p.spin)); let t = p.vel / vl; p.spin = pack2x16unorm(octEnc(normalize(mix(a, t, 1.0 - exp(-dt * vl * 1.5)) + t * 1e-3))); } }
+      let r = p.size * select(0.35, 0.02, L.cls == 0u); if ((fl & FL_FLOOR) != 0u && p.pos.y < p.floorY + r) { if ((fl & FL_WATER) != 0u && L.cls != 0u) { p.age = p.life; } hit(&p, &L, vec3f(0.0, 1.0, 0.0), p.floorY + r - p.pos.y); }
+      if ((fl & FL_DEPTH) != 0u) { let q = F.prevViewProjNJ * vec4f(p.pos - F.cam.xyz + F.camDelta.xyz, 1.0); if (q.w > 0.06) { let nd = q.xy / q.w; if (all(abs(nd) < vec2f(0.995))) { let px = vec2i((nd * vec2f(0.5, -0.5) + 0.5) * F.res.xy); let d = textureLoad(tD, px, 0); if (d > 0.0) { let dz = q.w - linDepth(d); if (dz > -r && dz < 0.30 + r * 3.0 + length(p.vel) * dt * 1.5) { let m = textureLoad(tM, px, 0); let sh = u32(m.g * 255.0 + 0.5) >> 4u; let own = sh == 0u && abs(m.b - 0.9922) < 0.002; if (!own && sh != 1u) { let n = octDec(textureLoad(tN, px, 0).xy); let v = normalize(p.pos - F.cam.xyz); let c0 = max(-dot(v, n), 0.12); hit(&p, &L, n, min((dz + r) * c0, 0.4)); } } } } } } }
+    P[slot] = p; }
+  let rel = p.pos - F.cam.xyz; let z = dot(rel, F.camF.xyz); let s = curSize(p, L.grow); var rad = s * 1.5; if (c == 2u) { rad = s + length(p.vel) * L.grow.w; } if (z < -rad || abs(dot(rel, F.camR.xyz)) > max(z, 0.0) * F.camR.w + rad * 1.7 || abs(dot(rel, F.camU.xyz)) > max(z, 0.0) * F.camU.w + rad * 1.5) { return; } let px = s / max(z, 0.05) * U.misc.y; 
+  if (c == 0u) { if (px < 0.7 || envl(p, L.fade) <= 0.002) { return; } if ((fl & FL_HAZE) != 0u) { let i = push(5u, U.visBase.w, U.visCap.w, slot); return; } let i = push(0u, U.visBase.x, U.visCap.x, slot); if (i < U.visCap.x) { let zz = max(length(rel) + L.look.z, 0.05); VI[U.visBase.x + U.visCap.x + i] = 65535u - u32(clamp((log2(zz) + 4.33) / 17.0, 0.0, 1.0) * 65535.0); } }
+  else if (c == 1u) { if (px < 0.32) { return; } let b = L.mesh >> 16u; push(1u + b, U.visBase.y + b * U.visCap.y, U.visCap.y, slot); }
+  else { if (z > L.look.z) { return; } push(4u, U.visBase.z, U.visCap.z, slot); } }

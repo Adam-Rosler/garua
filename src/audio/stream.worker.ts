@@ -1,0 +1,70 @@
+/** Decoding thread for everything long: radio, score, buskers, organ. The page describes a reel (clips on a time line, src/audio/stream.ts) and asks for windows of it; this thread fetches the Ogg/Opus files,
+ *  decodes just the packets it needs (WebCodecs, 12 packets of run-up after a jump), mixes overlapping clips into 16-bit frames. Works sample-exact across loops. A second copy of this thread fetches and decodes whole files for the sample bank.
+ *  Where the page may share memory both write straight into the heap of the mixer, the page only hears that it is done; elsewhere the frames travel in the message. Without WebCodecs the page decodes whole files instead. */
+import { Weigh, loudest } from './weigh';
+interface Ogg { ch: number; pre: number; /** audible frames */ n: number; data: Uint8Array; off: Uint32Array; /** first frame of every packet, run-in included */ at: Uint32Array; bytes: number; /** whole file: MP3, or no WebCodecs */ raw?: Int16Array[] }
+interface ClipMsg { id: number; u: string; at: number; from: number; n: number; gain: number; env: number[] | null; loop: [number, number] | null }
+const FS = 48000, post = (m: any, t: Transferable[] = []) => (self as any).postMessage(m, t), hasCodec = typeof (self as any).AudioDecoder === 'function' && !/plain/.test(self.name), CACHE = (hasCodec ? 26 : 150) << 20;
+/** heap of the mixer (the page's Core), when it is shared */ let heap: WebAssembly.Memory | null = null;
+const CELT = [120, 240, 480, 960], frames = (d: Uint8Array, o: number) => { const t = d[o], c = t >> 3, one = c < 12 ? [480, 960, 1920, 2880][c & 3] : c < 16 ? [480, 960][c & 1] : CELT[c & 3], k = t & 3; return one * (k === 0 ? 1 : k < 3 ? 2 : d[o + 1] & 63); };
+export function parseOgg(u: Uint8Array): Ogg {
+  const dv = new DataView(u.buffer, u.byteOffset, u.byteLength), data = new Uint8Array(u.length); let o = 0, w = 0, len = 0, start = 0, k = 0, gran = 0; const off: number[] = [], at: number[] = []; let f = 0, ch = 2, pre = 312;
+  while (o + 27 <= u.length) { if (dv.getUint32(o, false) !== 0x4f676753) throw new Error('not an Ogg page at ' + o); const ns = u[o + 26], b = o + 27 + ns, g = dv.getUint32(o + 6, true) + dv.getUint32(o + 10, true) * 4294967296; let size = 0; for (let i = 0; i < ns; i++) size += u[o + 27 + i]; data.set(u.subarray(b, b + size), w);
+    for (let i = 0; i < ns; i++) { const l = u[o + 27 + i]; len += l; if (l === 255) continue; if (k === 0) { if (data[start] !== 0x4f || data[start + 4] !== 0x48) throw new Error('no Opus header'); ch = data[start + 9]; pre = data[start + 10] | data[start + 11] << 8; } else if (k > 1 && len > 0) { off.push(start); at.push(f); f += frames(data, start); } k++; start += len; len = 0; } w += size; if (g > 0 && g < 1e15) gran = g; o = b + size; }
+  off.push(start); at.push(f); return { ch, pre, n: Math.max(0, Math.min(f, gran || f) - pre), data: data.slice(0, start), off: Uint32Array.from(off), at: Uint32Array.from(at), bytes: start };
+}
+/** files in memory, compressed */ const files = new Map<string, { p: Promise<Ogg | null>; used: number; bytes: number }>(); let tick = 0; const asked = new Map<string, (r: Ogg | null) => void>();
+function file(u: string) { let q = files.get(u); if (q) { q.used = ++tick; return q.p; } const e = q = { p: null as any, used: ++tick, bytes: 0 }; q.p = (async () => { for (let k = 0; k < 2; k++) try { const r = await fetch(u); if (!r.ok) throw new Error(String(r.status)); const b = await r.arrayBuffer(); let g: Ogg; if (hasCodec && b.byteLength > 4 && new DataView(b).getUint32(0) === 0x4f676753) g = parseOgg(new Uint8Array(b)); else { /* MP3 as well: the page decodes it */ g = (await new Promise<Ogg | null>(res => { asked.set(u, res); post({ need: u, buf: b }, [b]); }))!; if (!g) throw new Error('cannot decode'); } e.bytes = g.bytes; trim(); return g; } catch (err) { if (k) { post({ fail: u, why: String((err as any)?.message ?? err) }); files.delete(u); } else await new Promise(r => setTimeout(r, 400)); } return null; })(); files.set(u, q); return q.p; }
+function trim() { let sum = 0; for (const f of files.values()) sum += f.bytes; while (sum > CACHE) { let b = '', t = Infinity; for (const [k, f] of files) if (f.bytes && f.used < t && f.used < tick) { t = f.used; b = k; } if (!b) return; sum -= files.get(b)!.bytes; files.delete(b); } }
+
+/** reads one file from any place on */
+class Reader {
+  private d: any = null; private next = 0; private pos = -1; /** decoded stretches, file frames incl. run-in */ private q: { a: number; n: number; c: Float32Array[] }[] = []; private wake: (() => void) | null = null; private bad = false; private got = 0;
+  constructor(private o: Ogg) { }
+  private open() { this.close(); this.d = new (self as any).AudioDecoder({ output: (a: any) => { const n = a.numberOfFrames, c: Float32Array[] = []; for (let k = 0; k < Math.min(2, a.numberOfChannels); k++) { const x = new Float32Array(n); a.copyTo(x, { planeIndex: k, format: 'f32-planar' }); c.push(x); } const at = Math.round(a.timestamp * .048); a.close(); this.q.push({ a: at, n, c }); this.got = at + n; this.wake?.(); }, error: () => { this.bad = true; this.wake?.(); } }); this.d.configure({ codec: 'opus', sampleRate: FS, numberOfChannels: this.o.ch }); this.bad = false; }
+  private jump(f: number) { const o = this.o; let lo = 0, hi = o.at.length - 2; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (o.at[m] <= f) lo = m; else hi = m - 1; } this.next = Math.max(0, lo - 12); this.q.length = 0; this.got = o.at[this.next]; this.open(); this.pos = f; }
+  /** adds n frames from audible frame f, multiplied by g0 + i dg, to L/R at w */
+  async add(f: number, n: number, L: Float32Array, R: Float32Array, w: number, gain: (i: number) => number) {
+    const o = this.o; if (o.raw) { const a = o.raw[0], b = o.raw[1] ?? a; for (let i = 0; i < n && f + i < a.length; i++) { const g = gain(i) / 32767; L[w + i] += a[f + i] * g; R[w + i] += b[f + i] * g; } return; } // samples of whole files are 16-bit
+    f += o.pre; const end = Math.min(f + n, o.at[o.at.length - 1]); if (f >= end) return; if (this.pos !== f || !this.d) this.jump(f); const P = o.at.length - 1; while (this.next < P && o.at[this.next] < end + 960) { const k = this.next++; this.d.decode(new (self as any).EncodedAudioChunk({ type: 'key', timestamp: Math.round(o.at[k] / .048), duration: Math.round((o.at[k + 1] - o.at[k]) / .048), data: o.data.subarray(o.off[k], o.off[k + 1]) })); }
+    for (let t = 0; this.got < end && !this.bad && t < 200; t++) await new Promise<void>(r => { const h = setTimeout(r, 25); this.wake = () => { if (this.got >= end || this.bad) { clearTimeout(h); r(); } }; }); this.wake = null; if (this.bad) { this.d = null; this.pos = -1; return; }
+    for (const s of this.q) { const a = Math.max(f, s.a), b = Math.min(end, s.a + s.n); if (a >= b) continue; const x = s.c[0], y = s.c[1] ?? x; for (let i = a; i < b; i++) { const g = gain(i - f), j = i - s.a, k = w + i - f; L[k] += x[j] * g; R[k] += y[j] * g; } } this.pos = f + n; while (this.q.length && this.q[0].a + this.q[0].n <= this.pos) this.q.shift();
+  }
+  close() { try { this.d?.close(); } catch { } this.d = null; this.q.length = 0; this.pos = -1; }
+}
+class Reel {
+  clips: ClipMsg[] = []; gen = 0; mono = false; private read = new Map<number, Reader>(); private chain = Promise.resolve(); dead = false;
+  set(m: any) { this.clips = m.clips; this.gen = m.gen; this.mono = m.ch === 1; const keep = new Set(this.clips.map(c => c.id)); for (const [k, r] of this.read) if (!keep.has(k)) { r.close(); this.read.delete(k); } for (const c of this.clips.slice(0, 6)) file(c.u); }
+  /** frames from…from+n of the tape; ring: where they go in the shared heap (place, frames) */
+  fill(id: number, gen: number, from: number, n: number, ring: number, cap: number) { this.chain = this.chain.then(() => this.render(id, gen, from, n, ring, cap)).catch(e => { post({ log: String(e?.stack ?? e) }); this.out(id, gen, from, n, ring, cap); }); }
+  private out(id: number, gen: number, from: number, n: number, ring: number, cap: number, L?: Float32Array, R?: Float32Array) {
+    if (this.dead || gen !== this.gen) return; const ch = this.mono ? 1 : 2, H = heap && ring ? new Int16Array(heap.buffer, ring, cap * ch) : null, q = H ?? new Int16Array(n * ch), m = H ? cap - 1 : -1, cl = (v: number) => { const a = Math.abs(v); if (a > .82) v = (v < 0 ? -1 : 1) * (.82 + .17 * Math.tanh((a - .82) / .17)); return v * 32767; }; const o = H ? from : 0;
+    if (!L || !R) for (let i = 0; i < n; i++) { const k = ((o + i) & m) * ch; q[k] = 0; if (ch > 1) q[k + 1] = 0; } else if (this.mono) for (let i = 0; i < n; i++) q[(o + i) & m] = cl((L[i] + R[i]) * .5); else for (let i = 0; i < n; i++) { const k = ((o + i) & m) * 2; q[k] = cl(L[i]); q[k + 1] = cl(R[i]); }
+    if (H) post({ reel: id, gen, from, n }); else post({ reel: id, gen, from, n, pcm: q }, [q.buffer]);
+  }
+  private async render(id: number, gen: number, from: number, n: number, ring: number, cap: number) {
+    if (this.dead || gen !== this.gen) return; const L = new Float32Array(n), R = new Float32Array(n); for (const c of [...this.clips]) {
+      const a = Math.max(from, c.at), b = Math.min(from + n, c.at + c.n); if (a >= b) { if (c.at + c.n < from) { this.read.get(c.id)?.close(); this.read.delete(c.id); } continue; } const g = await file(c.u); if (this.dead || gen !== this.gen) return; if (!g) continue; let r = this.read.get(c.id); if (!r) this.read.set(c.id, r = new Reader(g));
+      const E = c.env, gain = c.gain; let s = 0; const at = (t: number) => { if (!E) return gain; while (s + 2 < E.length && E[s + 2] <= t) s += 2; while (s > 0 && E[s] > t) s -= 2; if (t <= E[s] || s + 2 >= E.length) return gain * E[s + 1]; const u = (t - E[s]) / (E[s + 2] - E[s]); return gain * (E[s + 1] + (E[s + 3] - E[s + 1]) * u); };
+      for (let t = a; t < b;) { let x = c.from + t - c.at, m = b - t; const l = c.loop; if (l) { if (x >= l[1]) x = l[0] + (x - l[0]) % (l[1] - l[0]); m = Math.min(m, l[1] - x); } const t0 = t - c.at; await r.add(x, m, L, R, t - from, i => at(t0 + i)); t += m; }
+    }
+    this.out(id, gen, from, n, ring, cap, L, R);
+  }
+  close() { this.dead = true; for (const r of this.read.values()) r.close(); this.read.clear(); }
+}
+/** decoded files that wait for their place in the shared heap */ const ready = new Map<number, Int16Array>();
+/** a whole file for the sample bank: interleaved 16-bit frames and the loudness of its loudest tenth of a second (windows of 50 ms, first channel) */
+async function whole(id: number, u: string, urgent: boolean, share: boolean) {
+  let buf: ArrayBuffer | null = null; try {
+    for (let k = 0; !buf; k++) try { const r = await fetch(u, { priority: urgent ? 'high' : 'low' } as any); if (!r.ok) throw new Error(String(r.status)); buf = await r.arrayBuffer(); } catch (err) { if (k) throw err; await new Promise(r => setTimeout(r, 400)); }
+    if (!hasCodec) { post({ sample: id, buf }, [buf]); return; } const o = parseOgg(new Uint8Array(buf)), ch = Math.min(2, o.ch), q = new Int16Array(o.n * ch), W = 2400, e = new Float32Array(Math.ceil(o.n / W) + 1), P = o.at.length - 1, ear = new Weigh(); await new Promise<void>((ok, no) => {
+      const d = new (self as any).AudioDecoder({ output: (a: any) => { const n = a.numberOfFrames, at = Math.round(a.timestamp * .048) - o.pre, x = new Float32Array(n), i0 = Math.max(0, -at), i1 = Math.min(n, o.n - at); for (let k = 0; k < ch; k++) { a.copyTo(x, { planeIndex: k, format: 'f32-planar' }); for (let i = i0, w = (at + i0) * ch + k; i < i1; i++, w += ch) { const v = x[i] * 32767; q[w] = v > 32767 ? 32767 : v < -32768 ? -32768 : Math.round(v); } if (!k) ear.add(x, i0, i1, at, e, W); } a.close(); }, error: no });
+      d.configure({ codec: 'opus', sampleRate: FS, numberOfChannels: o.ch }); for (let k = 0; k < P; k++) d.decode(new (self as any).EncodedAudioChunk({ type: 'key', timestamp: Math.round(o.at[k] / .048), duration: Math.round((o.at[k + 1] - o.at[k]) / .048), data: o.data.subarray(o.off[k], o.off[k + 1]) })); d.flush().then(() => { d.close(); ok(); }, no);
+    }); const lu = loudest(e, W); if (share) { ready.set(id, q); post({ sample: id, ch, n: o.n, lu }); } else post({ sample: id, ch, n: o.n, lu, q }, [q.buffer]);
+  } catch (err) { if (buf?.byteLength) post({ sample: id, why: String((err as any)?.message ?? err), buf }, [buf]); else post({ sample: id, why: String((err as any)?.message ?? err) }); }
+}
+/** silence, the frames, silence: `guard` frames on both sides keep the interpolation of the mixer inside the sample */
+function place(id: number, mem: WebAssembly.Memory, ptr: number, ch: number, guard: number) { const q = ready.get(id); if (!q) return; ready.delete(id); const g = guard * ch, H = new Int16Array(mem.buffer, ptr, q.length + 2 * g); H.fill(0, 0, g); H.set(q, g); H.fill(0, g + q.length); post({ placed: id }); }
+const reels = new Map<number, Reel>();
+self.onmessage = (e: MessageEvent) => { const m = e.data; if (m.set !== undefined) { let r = reels.get(m.set); if (!r) reels.set(m.set, r = new Reel()); r.set(m); } else if (m.fill) for (const [id, gen, from, n, ring, cap] of m.fill) reels.get(id)?.fill(id, gen, from, n, ring, cap); else if (m.close !== undefined) { reels.get(m.close)?.close(); reels.delete(m.close); post({ closed: m.close }); } else if (m.heap) heap = m.heap; else if (m.warm) for (const u of m.warm) file(u); else if (m.whole !== undefined) void whole(m.whole, m.u, m.urgent, m.share); else if (m.place !== undefined) place(m.place, m.mem, m.ptr, m.ch, m.guard); else if (m.forget !== undefined) ready.delete(m.forget); else if (m.raw) { const pack = (x: Float32Array) => { const y = new Int16Array(x.length); for (let i = 0; i < y.length; i++) y[i] = Math.max(-1, Math.min(1, x[i])) * 32767; return y; }; const c: Int16Array[] | null = m.c?.map(pack) ?? null; asked.get(m.raw)?.(c ? { ch: c.length, pre: 0, n: c[0].length, data: new Uint8Array(0), off: new Uint32Array(0), at: new Uint32Array(0), bytes: c.length * c[0].length * 2, raw: c } : null); asked.delete(m.raw); } };
+post({ hello: hasCodec });

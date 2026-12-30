@@ -1,0 +1,125 @@
+"""moto_125 / moto_125_delivery - Avispa "125 Reparto" (original design).   python v_moto_125.py [ids]"""
+import sys,time; from vk.moto import *; from vk.livery import *
+RF,RR,ZF,ZR=.2986,.304,.645,-.640; H=np.array([0,.80,.335]); RK=rad(26.5); U=np.array([0,math.cos(RK),-math.sin(RK)]); FW=np.array([0,math.sin(RK),math.cos(RK)]); RM=np.stack([X_,U,FW],1); ML=np.eye(4); ML[:3,:3]=RM; ML[:3,3]=H
+AX=np.array([0,RF,ZF]); ax_=RM.T@(AX-H)       # front axle in the fork frame
+FB='rim_black'
+def build(id):
+    box=id.endswith('delivery'); v=Vehicle(id); v.gr=(.02,.50,.55,.12); t0=time.time(); lv=v.lv=Livery(id,(-.30,.44,-1.02 if box else -.92),(.30,1.36 if box else 1.04,.80),size=(2048,2048) if box else (1024,1024),front=.75); v.mats['paint'].update(set=f'tex/vehicles/{id}_a.gtex',roughness=1.0,metalness=1.0); v.mats['tyre']['set']='tex/vehicles/h_tyre_moto.gtex'
+    A_=lambda ps,node='body',lod=1,M=None,mirror=False,**k: pieces(v,ps,node,lod,M=M,mirror=mirror,**k)
+    B2=lambda ps,node='body',lod=1: (A_(ps,node,lod),A_(ps,node,lod,mirror=True))
+    # ---------------------------------------------------- frame
+    fr=[cyl(H-U*.085,H+U*.080,.0275,18,.004,2),tube(fillet_path([(0,.795,.325),(0,.742,.10),(0,.728,-.12)],.08,4),.021,10),tube(fillet_path([(0,.735,.365),(0,.48,.328),(0,.285,.285)],.05,3),.0165,10)]
+    for s in(1,-1): fr+= [tube(fillet_path([(s*.012,.300,.288),(s*.080,.232,.215),(s*.090,.222,-.06),(s*.098,.262,-.190),(s*.098,.36,-.215),(s*.085,.715,-.200)],.05,4),.0125,9),tube(fillet_path([(s*.018,.728,-.05),(s*.085,.712,-.16),(s*.092,.728,-.50),(s*.086,.770,-.80)],.06,4),.0125,9),tube([(s*.098,.38,-.22),(s*.100,.69,-.50)],.010,8)]
+    fr+= [cyl((-.095,.728,-.50),(.095,.728,-.50),.010,8),cyl((-.086,.766,-.78),(.086,.766,-.78),.010,8),cyl((-.09,.224,-.04),(.09,.224,-.04),.010,8)]; A_([(merge(fr),FB)],lod=2)
+    A_([(extrude(P2([(.350,.735),(.330,.62),(.20,.755),(.22,.775)]),.004,0,1).xf(np.array([[0,0,1,s*.012-.002],[0,1,0,0],[1,0,0,0],[0,0,0,1.]])),FB) for s in(1,-1)],lod=0)
+    # ---------------------------------------------------- engine
+    cc=deform(rbox_div(.196,.190,.340,.055,3,(2,2,3),(0,.318,.030)),lambda V,N: np.stack([V[:,0]*(1-.18*smoothstep(.10,.21,np.abs(V[:,2]-.03))),V[:,1]+.02*smoothstep(-.02,-.16,V[:,2]),V[:,2]],1),55); A_([(cc,'alu')],lod=2)
+    A_(cover(.090,.034,(-.094,.310,-.005),-1,bolts=7)); A_(cover(.076,.030,(.094,.322,.085),1,bolts=5)); A_(cover(.050,.030,(.094,.322,-.080),1,mat='plastic_black',bolts=3,step=False))
+    MC=at(0,.398,.085,rx=12); A_([(m.xf(MC),t) for m,t in fins(9,.150,.152,.0128,.0030,.022,.06)],lod=1); MH=MC@at(0,.119,.0); A_([(m.xf(MH),t) for m,t in fins(4,.156,.158,.0130,.0032,.026)],lod=1); A_([(rbox(.118,.048,.128,.016,2,(0,.074,0)).xf(MH),'alu'),(merge([lathe([(0,.0045),(.007,.0045),(.008,0)],6,'y').tr(x,.0985,z) for x in(-.045,.045) for z in(-.048,.048)]).xf(MH),'steel'),(cyl((.060,.030,.030),(.105,.040,.052),.0095,10,.002,1).xf(MH),'plastic_white'),(cyl((.095,.038,.047),(.135,.048,.062),.0125,12,.004,2).xf(MH),'rubber')],lod=1)
+    A_(cable([(.135,.575,.170),(.14,.63,.18),(.07,.70,.13),(.02,.735,.06)],.0036),lod=0)
+    A_([(cyl((0,.545,-.055),(0,.560,.050),.0235,16,.004,1),'alu'),(rbox(.056,.060,.056,.010,2,(0,.505,.008)),'alu'),(cyl((0,.590,.006),(0,.622,.004),.017,12,.003,1),'plastic_black'),(tube([(0,.540,-.050),(0,.545,-.10),(0,.575,-.15)],.030,12),'rubber')],lod=0); A_([(rbox_div(.150,.200,.250,.03,2,(1,1,1),(0,.592,-.245)),'plastic_black')],lod=1)
+    A_([(cyl((-.075,.262,.165),(-.075,.300,.225),.018,12,.004,1),'steel')],lod=0)
+    # ---------------------------------------------------- exhaust, right side
+    pt=spline_path(fillet_path([(0,.548,.180),(-.004,.552,.262),(-.030,.47,.318),(-.072,.318,.300),(-.118,.232,.190),(-.137,.222,.02),(-.146,.240,-.10)],.05,4),26); A_([(tube(pt,.0165,12),'chrome'),(cyl((0,.546,.166),(0,.550,.196),.027,16,.003,1),'steel')],lod=2)
+    p0,p1=np.array([-.146,.240,-.10]),np.array([-.166,.352,-.815]); d=unit(p1-p0); L=np.linalg.norm(p1-p0); MM=frame(p0,d); mf=lathe([(.0165,-.004),(.022,.02),(.040,.10),(.0425,.13),(.0425,L-.05),(.039,L-.012),(.031,L),(.016,L+.002),(.0155,L-.02)],24,smooth=40); mf=mf if (mf.N[:,:2]*mf.V[:,:2]).sum()>0 else mf.flip(); A_([(mf.xf(MM),'chrome'),(lathe([(0,L-.015),(.0156,L-.015)],16).xf(MM),'under')],lod=2)
+    a=np.linspace(rad(120),rad(240),9); sh=grid(np.array([[[math.cos(t)*.050,math.sin(t)*.050,z] for t in a] for z in np.linspace(.15,.46,4)]),smooth=60); sh=sgnflip(sh,(0,0,.3),(1,1,0)).xf(MM); sh=sh if (sh.N@np.array([-1.,0,0])).sum()>0 else sh.xf(np.eye(4)); A_([(thicken(sh,.002),'chrome')],lod=1); A_([(rbox(.012,.05,.10,.004,1).tr(-.118,.40,-.55),FB)],lod=0)
+    # ---------------------------------------------------- swingarm, rear wheel, drive, shocks
+    n='swingarm'; P=np.array([0,.336,-.205]); v.node(n,P); A_([(merge([sweep([(s*.082,.336,-.195),(s*.096,.328,-.34),(s*.100,RR,ZR-.045)],rect(-.021,-.0095,.021,.0095,.005,2),up=(1,0,0),scale=[1.15,1.05,.9]) for s in(1,-1)]+[cyl((-.09,.336,-.205),(.09,.336,-.205),.020,14),cyl((-.092,.330,-.30),(.092,.330,-.30),.012,10)]),FB),(cyl((-.122,RR,ZR),(.122,RR,ZR),.0085,12),'steel')]+[(rbox(.006,.036,.052,.004,1,(s*.112,RR,ZR-.006)),'alu') for s in(1,-1)]+[(lathe([(0,.012),(.013,.012),(.0135,.0)],6).xf(frame((s*.114,RR,ZR),(s,0,0))),'steel') for s in(1,-1)],n,lod=2)
+    v.node('wheel_r',(0,RR,ZR),n,steer=False,drive=True,r=RR,w=.082); W_=lambda ps,c,node: pieces(v,[(m.tr(*c),t) for m,t in ps],node,lod=2)
+    W_(wheel_cast2(RR,.082,.2286,.058,5,FB),(0,RR,ZR),'wheel_r'); W_([(_ax(lathe([(0,.0),(.078,.0),(.082,-.006),(.082,-.034),(0,-.034)],28,'x')).tr(-.018,0,0),'alu')]+sprocket(.083,.0655,40,.005,'steel',5),(0,RR,ZR),'wheel_r')
+    A_([(_ax(lathe([(0,-.012),(.074,-.010),(.078,-.002),(.078,.006),(0,.006)],28,'x')).tr(-.060,RR,ZR),'alu'),(rbox(.006,.075,.016,.003,1).rot('x',30).tr(-.074,RR-.055,ZR-.030),'steel'),(tube([(-.077,RR-.088,ZR-.048),(-.120,.262,-.03)],.0032,6),'steel')],n,lod=1)
+    A_(chain((.322,-.080),.031,(RR,ZR),.083,.0655,.0150,.0075),n,lod=0); A_([(tube([(.0655,.322+.031,-.08),(.0655,RR+.083,ZR)],.0045,5),'steel'),(tube([(.0655,.322-.031,-.08),(.0655,RR-.083,ZR)],.0045,5),'steel')],n,lod=2) if 0 else None
+    gp=[(.352+.018,-.10),(.385,-.30),(RR+.083+.018,ZR+.03),(RR+.083*.7+.018,ZR-.072),(RR+.03,ZR-.108)]; g=sweep([(.0655,y,z) for y,z in spline_path(gp,14)],rect(-.017,-.002,.017,.002,.001,1),up=(1,0,0) if 0 else None,fixed_up=False) if 0 else None
+    q=spline_path(gp,16); G=[]
+    for y,z in q: G.append([(.0655-.017,y-.010,z),(.0655-.016,y,z),(.0655+.016,y,z),(.0655+.020,y-.004,z),(.0655+.020,y-.030,z)])
+    g=grid(np.array(G),smooth=35); g=sgnflip(g,(.0655,.30,-.35)); A_([(thicken(g,.0018),'plastic_black')],n,lod=1)
+    for s in(1,-1): A_(shock((s*.124,.330,-.598),(s*.112,.672,-.468),.0255,mat='chrome'),'body',lod=1)
+    # ---------------------------------------------------- tank, seat, panels
+    tk=loftz([(.292,0,.812,.030,.030,.022,2.2,2.4),(.272,0,.806,.066,.064,.036,2.2,2.6),(.215,0,.800,.104,.100,.050,2.25,3),(.12,0,.797,.128,.1155,.056,2.3,3.2),(.02,0,.793,.127,.105,.056,2.35,3.2),(-.06,0,.788,.104,.078,.050,2.4,3),(-.115,0,.783,.082,.046,.042,2.4,3),(-.138,0,.780,.045,.022,.022,2.2,2.4)],40,34,q=.0007)
+    def knee(V,N):
+        k=.012*np.exp(-((V[:,2]+.015)/.075)**2-((V[:,1]-.785)/.055)**2); V[:,0]-=np.sign(V[:,0])*k; return V
+    v.add(deform(tk,knee,45),'paint','tank',lod=3,face=True); v.nodes['tank']['p']=np.array([0,.80,.08]); A_([(tube(fillet_path([(0,.70,.10),(0,.70,.09)],0,1),.004,6),FB)],lod=0) if 0 else None
+    yt=.797+.1155; A_([(lathe([(.034,-.004),(.034,.004),(.030,.0085),(.012,.010),(0,.010)],26,'y').rot('x',-3).tr(0,yt,.118),'chrome'),(rbox(.012,.004,.030,.002,1).tr(0,yt+.0105,.118),'plastic_black')],'tank',lod=1); A_([(cyl((-.045,.742,.02),(-.045,.700,.02),.009,10),'steel')],lod=0)
+    for s in(1,-1): A_([(tube(spline_path([(s*.088,.742,.235),(s*.112,.738,.12),(s*.108,.735,.0),(s*.080,.738,-.09)],10),.0045,6),'rubber')],'tank',lod=0)
+    st=loftz([(-.095,0,.803,.052,.018,.022,2.2,4),(-.108,0,.803,.078,.030,.030,2.3,5),(-.17,0,.803,.098,.034,.036,2.5,6),(-.27,0,.803,.124,.038,.038,2.6,6),(-.37,0,.808,.130,.044,.040,2.7,6),(-.44,0,.822,.126,.050,.050,2.7,6),(-.56,0,.832,.118,.049,.056,2.7,6),(-.68,0,.838,.102,.043,.058,2.6,6),(-.725,0,.838,.080,.032,.050,2.4,5),(-.742,0,.836,.045,.016,.026,2.2,4)],44,40,q=.0008)
+    v.add(st.box_uv(),'leather','seat_fl',lod=3); v.nodes['seat_fl']['p']=np.array([0,.80,-.25]); 
+    for z in(-.415,): a=np.linspace(-1,1,13); A_([(tube(np.stack([a*.126,.872-.052*np.abs(a)**2.8-.004,np.full(13,z)-.0*a],1),.0022,5),'plastic_grey')],'seat_fl',lod=0)
+    A_([(tube(np.stack([s*np.interp(np.linspace(0,1,14),np.linspace(0,1,6),[.080,.122,.131,.127,.112,.075]),np.interp(np.linspace(0,1,14),np.linspace(0,1,6),[.782,.776,.778,.782,.786,.795]),np.linspace(-.115,-.725,14)],1),.0032,6),'plastic_grey') for s in(1,-1)],'seat_fl',lod=0)
+    sp=SH((-.080,.700,.03),(-.300,.708,.04),(-.415,.690,.03),(-.345,.535,.05),(-.215,.478,.04),(-.120,.560,.05)); pm=extrude(sp.poly,.020,.009,3,back=False).xf(np.array([[0,0,1,.094],[0,1,0,0],[1,0,0,0],[0,0,0,1.]])); pm=outw_open(pm,1); pm=deform(pm,lambda V,N: np.stack([V[:,0]+.014*(1-((V[:,2]+.25)/.19)**2),V[:,1],V[:,2]],1),50)
+    v.add(pm,'paint','body',lod=3,face=True); v.add(pm.mirror(),'paint','body',lod=3,face=True); B2(bolt((.128,.665,-.19),(1,0,0),.008,.004,'plastic_black'),lod=0)
+    # tail: rear fender, lamp, plate, rack
+    tail=[(0,.742,-.60),(0,.735,-.74),(0,.708,-.842),(0,.600,-.910),(0,.470,-.965)]; q=spline_path(tail,16); G=[]
+    for i,(x,y,z) in enumerate(q): w=.058-.010*i/15; G.append([(a*w,y-.012*abs(a)**3,z+.006*abs(a)**3) for a in np.linspace(-1,1,7)])
+    g=grid(np.array(G),smooth=50); g=sgnflip(g,(0,.55,-.60)); A_([(thicken(g,.003),'plastic_black')],lod=2); A_(fender(RR+.020,.112,28,-68,'plastic_black',.016,.012,18,7,.003,(0,RR,ZR)),n,lod=2) if 0 else A_(fender(.352,.118,22,-60,'plastic_black',.016,.014,16,7,.003,(0,RR+.035,ZR)),lod=2)
+    A_(xfp(plate(.20,.10),at(0,.545,-.950,ry=180,rx=-22)),lod=2); v.node('light_tail',(0,.728,-.880)); A_([(rbox(.128,.062,.050,.016,2,(0,.728,-.862)),'plastic_black')],lod=2); A_([(outw(extrude(rect(-.058,-.026,.058,.026,.012,3),.020,.007,2,back=False)).xf(at(0,.728,-.884,ry=180)),'lens_red')],'light_tail',lod=2); A_([(rbox(.100,.012,.004,.001,1,(0,.742,-.886)),'em_tail')],'light_tail',lod=2); v.node('light_brake',(0,.72,-.88)); A_([(rbox(.080,.024,.004,.001,1,(0,.718,-.887)),'em_brake')],'light_brake',lod=2); A_([(rbox(.05,.005,.016,.002,1,(0,.690,-.878)),'em_rev')],'light_plate',lod=0)
+    rk=fillet_path([(.095,.775,-.50),(.118,.868,-.585),(.118,.875,-.95),(-.118,.875,-.95),(-.118,.868,-.585),(-.095,.775,-.50)],.045,5); A_([(tube(rk,.0085,9),FB)]+[(cyl((-.118,.873,z),(.118,.873,z),.0065,8),FB) for z in(-.66,-.76,-.86)]+[(tube([(s*.088,.765,-.78),(s*.112,.868,-.80)],.007,7),FB) for s in(1,-1)],lod=2)
+    # ---------------------------------------------------- front end (steering node)
+    v.node('fork',H,R=RM); F='fork'; loc=lambda ps: [(m.xf(ML),t) for m,t in ps]; zt=ax_[2]
+    pc=[(rbox(.222,.030,.082,.012,2,(0,-.098,.028)),FB),(rbox(.216,.022,.078,.010,2,(0,.098,.028)),'alu'),(cyl((0,-.10,0),(0,.112,0),.016,14),'steel'),(lathe([(0,.012),(.017,.012),(.018,0)],6,'y').tr(0,.109,0),'chrome')]
+    for s in(1,-1): x=s*.0885; pc+= [(cyl((x,-.31,zt),(x,.115,zt),.0155,16,.003,1),'chrome'),(lathe([(.0165,-.02),(.0225,-.02),(.0262,-.030),(.0262,-.050),(.0235,-.056),(.0228,-.30),(.0205,-.330),(.0150,-.345),(0,-.345)],20,'y',smooth=40).tr(x,-.262,zt),'alu'),(lathe([(.0160,.012),(.0225,.004),(.0265,-.004),(.0265,-.024),(.022,-.026)],20,'y').tr(x,-.268,zt),'rubber')]
+    pc+= [(cyl((-.118,ax_[1],zt),(.118,ax_[1],zt),.0085,12),'steel'),(lathe([(0,.012),(.013,.012),(.0135,0)],6).xf(frame((.112,ax_[1],zt),(1,0,0))),'steel'),(lathe([(0,.010),(.012,.010),(.013,0)],6).xf(frame((-.112,ax_[1],zt),(-1,0,0))),'steel')]; pc=[(outw(m) if t in('alu','rubber') else m,t) for m,t in pc]; A_(loc(pc),F,lod=2)
+    v.node('wheel_f',AX,F,steer=True,drive=False,r=RF,w=.072); W_(wheel_cast2(RF,.072,.2286,.052,5,FB),AX,'wheel_f'); W_(disc2(.120,.062,.086,.004,40,20),AX,'wheel_f'); A_(xfp(caliper2(.120,.062,-58,'alu',.92),at(*AX)),F,lod=1); A_([(rbox(.012,.07,.03,.004,1).rot('x',20).tr(.080,RF+.085,ZF-.075),FB)],F,lod=0)
+    v.add(fender(RF+.020,.104,-56,40,'paint',.016,.012,20,7,.0028,tuple(AX))[0][0],'paint','fender_f',lod=3,face=True); v.nodes['fender_f'].update(parent=F,p=AX+np.array([0,.33,0])); A_([(sweep([(s*.052,RF+.318*math.cos(rad(-6)),ZF+.318*math.sin(rad(-6))),(s*.066,RF+.27,ZF-.052),(s*.070,RF+.20,ZF-.072)],rect(-.012,-.0018,.012,.0018,0,1),up=(1,0,0) if 0 else (0,0,1)),'steel') for s in(1,-1)],F,lod=1)
+    # headlamp, cluster
+    bd,lit=headlamp_hex(.088,.085,1.10,mat='paint'); MHL=at(0,.872,.535); [v.add(m.xf(MHL),t,F,lod=2,**({'face':True} if t=='paint' else {})) for m,t in bd]; A_(xfp(lit,MHL),'light_head',lod=2); v.nodes['light_head'].update(parent=F,p=np.array([0,.872,.535])); B2([(sweep([(.088,.872,.455),(.112,.862,.435),(.098,.845,.395)],rect(-.012,-.003,.012,.003,.001,1),up=(0,1,0)),FB)],F,lod=1)
+    MD=frame((0,.988,.402),(0,.80,-.60)); hx=resample(hexpoly(.062,1.12,.28),30,closed=True); k_=lambda q,z: np.stack([hx[:,0]*q,hx[:,1]*q,np.full(30,z)],1); cup=loft([k_(.98,.006),k_(1.05,.002),k_(1.03,-.018),k_(.70,-.042)],caps=(False,True),smooth=45); cup=sgnflip(cup,(0,0,-.012)); A_([(cup.xf(MD),'plastic_black'),(poly_mesh(hx,z=.0005).xf(MD),'plastic_gloss'),(screen_disc(.047,'speedo').tr(0,0,.0012).xf(MD),'screen'),(poly_mesh(hx*.96,z=.005).xf(MD),'glass')],F,lod=1); A_([(tube([(0,.955,.385),(0,.915,.335)],.010,8),FB)],F,lod=0)
+    # handlebar
+    v.node('handlebar',H+U*.135+FW*.02,F); hb=[(0,.932,.297),(.055,.932,.297),(.150,.998,.300),(.235,1.018,.262),(.365,1.010,.186)]; path=fillet_path([(-x,y,z) for x,y,z in hb[:0:-1]]+hb,.05,4); HB='handlebar'; A_([(tube(path,.011,12),'chrome')]+[(rbox(.032,.044,.046,.008,1,(s*.042,.922,.297)),'alu') for s in(1,-1)],HB,lod=2)
+    d=unit(np.array(hb[4])-np.array(hb[3])); g0=np.array(hb[3])+d*.018
+    for s in(1,-1):
+        sm=np.array([s,1,1]); A_(grip(g0*sm,d*sm,.128,.0162),HB,lod=2); A_([(rbox(.046,.042,.040,.010,2).xf(frame_xy((g0-d*.030)*sm,d*sm*(s),(0,1,0))),'plastic_black'),(rbox(.012,.010,.006,.002,1).tr(*((g0-d*.030)*sm+np.array([0,.004,-.022]))),'plastic_red' if s<0 else 'plastic_yellow'),(ellipsoid(.017,.017,.012,12,8,tuple((np.array(hb[4])+d*.006)*sm)),'alu')],HB,lod=1)
+        pv=(g0-d*.050+np.array([0,.010,.026]))*sm; A_([(rbox(.030,.026,.030,.006,1,tuple(pv)),FB)]+lever(pv+np.array([s*.008,0,.006]),(g0+d*.125+np.array([0,-.004,.052]))*sm),HB,lod=1)
+        A_(mirror2((g0-d*.052+np.array([0,.012,.010]))*sm,np.array([s*.315,1.195,.235]),.052,'hex',aspect=1.28,yaw=s*-10,tilt=4),f'mirror_{"l" if s>0 else "r"}',lod=1); v.nodes[f'mirror_{"l" if s>0 else "r"}'].update(parent=HB)
+        b,l=indicator((s*.100,.862,.432),(s,.05,0),.040,1); A_(b,F,lod=1); nn='light_ind_f'+('l' if s>0 else 'r'); A_(l,nn,lod=1); v.nodes[nn]['parent']=F
+        b,l=indicator((s*.060,.712,-.838),(s,.0,-.05),.055,-1); A_(b,lod=1); A_(l,'light_ind_r'+('l' if s>0 else 'r'),lod=1)
+    A_([(rbox(.046,.026,.034,.006,2,tuple((g0-d*.052)*np.array([-1,1,1])+np.array([0,.030,.024]))),'plastic_black')],HB,lod=1)
+    A_(cable([tuple((g0-d*.05)*np.array([-1,1,1])+np.array([.02,.0,.03])),(-.12,.99,.40),(-.075,.80,.44),(.02,.66,.50),(.085,.50,.555),(.085,.41,.59)],.0034),F,lod=0); A_(cable([tuple(g0-d*.05+np.array([-.02,0,.03])),(.12,.97,.385),(.05,.80,.36),(.03,.60,.27),(-.06,.42,.12)]),lod=0); A_(cable([tuple((g0-d*.03)*np.array([-1,1,1])+np.array([.02,-.01,.02])),(-.11,.95,.37),(-.045,.80,.30),(-.03,.70,.12),(-.01,.622,.01)]),lod=0); A_(cable([(.02,.965,.385),(.05,.80,.42),(.06,.55,.52),(.045,.33,.62)]),F,lod=0)
+    # ---------------------------------------------------- controls
+    for s in(1,-1): A_(peg((s*.105,.262,-.030),s,.080)); A_([(tube([(s*.095,.36,-.215),(s*.118,.372,-.300)],.008,8),FB)]); A_(peg((s*.118,.372,-.300),s,.070)); A_([(rbox(.022,.03,.03,.004,1,(s*.098,.262,-.030)),FB)])
+    A_([(tube(fillet_path([(.112,.292,-.055),(.140,.268,.02),(.142,.262,.095),(.170,.262,.095)],.012,3),.0055,8),'steel'),(cyl((.150,.262,.095),(.186,.262,.095),.0085,10),'rubber')],lod=1); A_([(tube(fillet_path([(-.118,.262,-.05),(-.152,.250,.02),(-.152,.262,.105)],.012,3),.0055,8),'steel'),(rbox(.040,.008,.032,.003,1,(-.168,.270,.110)),'steel')],lod=1)
+    A_([(tube(fillet_path([(-.150,.300,-.045),(-.170,.310,-.050),(-.182,.445,-.115),(-.205,.455,-.118)],.015,3),.0065,8),'chrome'),(cyl((-.186,.452,-.116),(-.232,.462,-.121),.010,10),'rubber')],lod=1)
+    kp=np.array([.098,.232,-.045]); st_=unit(np.array([.10,-.03,-1.])); dp=unit(np.array([.42,-.905,-.10])); kx=unit(np.cross(st_,dp)); kang=math.degrees(math.acos(st_@dp)); v.node('kickstand',kp); A_([(tube([kp,kp+st_*.235],.0075,8),FB),(rbox(.030,.007,.046,.003,1,tuple(kp+st_*.245)),FB)],'kickstand',lod=1); v.info['kick']=(kx,kang)
+    # ---------------------------------------------------- delivery box
+    if box:
+        bw,bh,bd_=.46,.44,.45; c=np.array([0,.890+bh/2,-.755]); m=deform(rbox_div(bw,bh,bd_,.028,3,(4,4,4)),lambda V,N: V*(1+.012*(1-(V[:,[1]]/(bh/2))**2)*np.array([1,0,1])),50).tr(*c); v.add(m,'paint','box',lod=3,face=True); v.nodes['box']['p']=c-np.array([0,bh/2,0]); yl=c[1]+bh*.20
+        q=resample(rect(-bw/2-.003,-bd_/2-.003,bw/2+.003,bd_/2+.003,.03,4),40,closed=True); A_([(sweep(np.stack([q[:,0],np.full(40,yl),q[:,1]+c[2]],1),rect(-.0045,-.007,.0045,.007,.003,1),closed=True,up=(0,1,0)),'rubber')],'box',lod=1); A_([(rbox(.05,.075,.014,.004,1,(x,yl-.012,c[2]-bd_/2-.008)),'steel') for x in(-.13,.13)]+[(rbox(.030,.05,.016,.004,1,(s*(bw/2+.004),yl,c[2]+.10)),'plastic_black') for s in(1,-1)],'box',lod=1); A_([(rbox(.30,.018,.34,.004,1,(0,.882,c[2])),FB)],'box',lod=1); A_([(tube(fillet_path([(-.07,yl+.09,c[2]-bd_/2-.004),(-.07,yl+.09,c[2]-bd_/2-.035),(.07,yl+.09,c[2]-bd_/2-.035),(.07,yl+.09,c[2]-bd_/2-.004)],.012,3),.006,7),'plastic_black')],'box',lod=0)
+        v.add_low(lv.uv(rbox(bw,bh,bd_,0,0,tuple(c))),'paint','body')
+    # phone holder on the bar (couriers)
+    if box: M=frame((.085,1.005,.300),(0,.62,-.78)); A_([(m.xf(M),t) for m,t in [(rbox(.078,.156,.010,.006,1),'plastic_black'),(screen_quad(.066,.140,'nav').tr(0,0,.0055),'screen'),(cyl((0,-.02,-.05),(0,-.02,-.004),.009,8),'plastic_black')]],HB,lod=1)
+    # ---------------------------------------------------- LOD3
+    v.add_low(lv.uv(loftz([(.29,0,.80,.03,.03,.03,2,2),(.15,0,.80,.12,.11,.05,2,2),(-.05,0,.79,.10,.08,.05,2,2),(-.13,0,.78,.05,.03,.03,2,2)],8,5,q=0)),'paint','body'); v.add_low(rbox(.23,.07,.62,0,0,(0,.82,-.42)),'leather','body'); v.add_low(rbox(.22,.46,.34,0,0,(0,.42,.02)),'under','body'); v.add_low(rbox(.05,.05,1.0,0,0,(0,.33,-.35)),'under','body'); v.add_low(rbox(.10,.20,.10,0,0,(0,.87,.47)),'plastic_black','fork'); v.add_low(rbox(.70,.025,.03,0,0,(0,1.0,.25)),'chrome','fork'); [v.add_low(rbox(.03,.60,.03,0,0,(s*.0885,0,0)).xf(ML@at(0,-.25,zt)),'alu','fork') for s in(1,-1)]
+    for nd,c,R,w in(('wheel_f',AX,RF,.072),('wheel_r',(0,RR,ZR),RR,.082)): bike_low(v,nd,c,R,w,12)
+    print(id,'tris',v.tris(),round(time.time()-t0,1),flush=True); return v
+def _ax(m): return m if (m.N[:,1:]*m.V[:,1:]).sum()>0 else m.flip()
+def outw_open(m,s): return m if m.N[:,0].sum()*s>0 else m.flip()
+SCH={'moto_125':{'a':dict(c1='#c4161c',c2='#ffffff'),'b':dict(c1='#1d2a6b',c2='#f4b400'),'c':None},'moto_125_delivery':{'a':dict(n='Vuela Vuela',bg='#ff5a1f',fg='#ffffff',ac='#2b1055'),'b':dict(n='SÚPER CHASQUI',bg='#e4572e',fg='#ffffff',ac='#ffc93c'),'c':dict(n='La Fonda',bg='#0c5c4c',fg='#fff3d6',ac='#f2a900')}}
+def livery(v,k):
+    q=SCH[v.id][k]; lv=v.lv.begin(); W1=(1,1,1)
+    for F in lv.sides():
+        with F:   # tank flash, side panel numbers, reflective fork strip
+            t=F.sgn; dl=v.id.endswith('delivery'); c2=hexc(q['c2']) if q and not dl else (.93,.93,.92)
+            F.band([(.26,.835),(.14,.868),(0,.853),(-.12,.800)],[(.26,.822),(.14,.845),(0,.826),(-.12,.788)],c2); F.band([(.26,.816),(.14,.838),(0,.819),(-.12,.784)],[(.26,.811),(.14,.832),(0,.813),(-.12,.781)],c2)
+            F.text('Avispa',.095,.800,.030,'Lobster-Regular',c2); F.text('125',-.235,.602,.042,'BarlowCondensed-BlackItalic',c2); F.text('REPARTO',-.240,.572,.014,'BarlowCondensed-Bold',c2,track=.002)
+            if dl:
+                b0,b1=-.985,-.525; F.rect(b0,.88,b1,1.34,hexc(q['bg'])); c=(b0+b1)/2; dz=t
+                if k=='a': F.poly([(b0,.88),(b1,.88),(b1,.98),(b0,1.03)] if t>0 else [(b0,.88),(b1,.88),(b1,1.03),(b0,.98)],hexc(q['ac'])); F.text('Vuela',c-dz*.030,1.112,.068,'Shrikhand-Regular',W1); F.text('Vuela',c+dz*.030,1.022,.068,'Shrikhand-Regular',W1); [F.line((c-dz*.205,y),(c-dz*(.205-L),y),W1,.007) for y,L in((1.150,.05),(1.128,.035),(1.058,.055),(1.036,.03))]; F.text('de tu antojo a tu puerta',c,.925,.022,'Barlow-SemiBold',W1); F.text('VUELA VUELA',c,1.245,.034,'BarlowCondensed-ExtraBoldItalic',W1,track=.004)
+                elif k=='b': F.text('SÚPER',c,1.225,.048,'BarlowCondensed-BlackItalic',hexc(q['ac'])); F.text('CHASQUI',c,1.055,.088,'BarlowCondensed-BlackItalic',W1,outline=hexc('#7a1f14'),ow=.007); F.rect(b0,.88,b1,.97,hexc('#7a1f14')); F.text('SÍ, SÍ, SÍ CHASQUI',c,.912,.026,'Lobster-Regular',hexc('#ffe9c2'))
+                else: F.circle(c,1.125,.125,hexc(q['fg'])); F.circle(c,1.125,.114,hexc(q['bg']),stroke=.005); F.text('La Fonda',c,1.112,.046,'Lobster-Regular',hexc(q['bg'])); F.text('CEVICHES',c,1.066,.018,'BarlowCondensed-Bold',hexc(q['bg']),track=.003); F.text('POLLOS · CEVICHES · CHIFA',c,.925,.022,'BarlowCondensed-Bold',hexc(q['ac']))
+                F.rect(b0+.02,.888,b1-.02,.899,hexc('#dfe3e4')); 
+    if v.id.endswith('delivery'):
+        with lv.face('b') as F:
+            F.rect(-.30,.88,.30,1.34,hexc(q['bg'])); 
+            if k=='a': F.rect(-.3,.88,.3,.985,hexc(q['ac'])); F.text('Vuela',0,1.090,.062,'Shrikhand-Regular',W1); F.text('Vuela',.02,1.010,.062,'Shrikhand-Regular',W1); F.text('PEDIDO EN CAMINO',0,.925,.026,'BarlowCondensed-Bold',W1,track=.004)
+            elif k=='b': F.text('CHASQUI',0,1.060,.078,'BarlowCondensed-BlackItalic',W1,outline=hexc('#7a1f14'),ow=.006); F.text('SÚPER',0,1.155,.030,'BarlowCondensed-BlackItalic',hexc(q['ac'])); F.rect(-.3,.88,.3,.965,hexc('#7a1f14')); F.text('U-1204',0,.905,.032,'BarlowCondensed-Bold',W1)
+            else: F.text('La Fonda',0,1.090,.060,'Lobster-Regular',hexc(q['fg'])); F.text('01 700 0177',0,.985,.038,'BarlowCondensed-Bold',hexc(q['ac']))
+            for x in(-.20,.20): F.rect(x-.022,1.19,x+.022,1.31,hexc('#c51b1b'))
+        with lv.face('f') as F: F.rect(-.3,1.0,.3,1.34,hexc(q['bg']))
+        with lv.face('t') as F: F.rect(-.99,-.24,-.52,.24,hexc(q['bg'])); F.text(q['n'],-.755,-.03,.05,'Barlow-Bold',hexc(q['fg']))
+    return lv.finish(f'{v.id}_{k}',dirt=.45,wear=.0,chips=.25,wheels=[],seed=110+ord(k)+(9 if v.id.endswith('delivery') else 0),film=.05,paint_rough=.30,decal_rough=.36)
+def meta(v):
+    dl=v.id.endswith('delivery'); kx,ka=v.info['kick']; R_=lambda p: [round(float(x),3) for x in p]
+    v.nodes['wheel_f']['extra'].update(brake=True); info.record(v,'Avispa','125 Reparto','moto',122 if not dl else 131,RR,.082,(0,.50,-.05),role='moto',name='Avispa 125 Reparto'+(' con caja' if dl else ''),seats=[((0,.845,-.20 if not dl else -.24),0,'','driver')]+([] if dl else [((0,.880,-.53),0,'','pillion')]),hulls=[info.hull(np.array([[x,y,z] for x in(-.12,.12) for y,z in((.22,-.2),(.22,.25),(.92,.28),(.90,-.05),(.88,-.72),(.72,-.86))])),info.hbox((-.05,.02,.36),(.05,.92,.92)),info.hbox((-.05,.02,-.93),(.05,.6,-.36)),info.hbox((-.36,.92,.15),(.36,1.06,.34))]+([info.hbox((-.235,.88,-.985),(.235,1.335,-.525))] if dl else []),eng=dict(peak=10.4,rpk=6200,idle=1400,red=9600,flat=.5,inertia=.012),gears=[2.77,1.88,1.38,1.08,.92],final=9.4,rev=0,drive='rwd',brake=430,steer=42,susp=(.12,2.2,.30),grip=.92,cd=.85,area=.62,exhaust=[(-.166,.354,-.83)],
+        paints=[('rojo',(.42,.012,.010),26),('negro',(.011,.011,.012),26),('azul',(.012,.05,.28),18),('blanco',(.78,.78,.77),8),('plomo',(.10,.105,.11),10),('verde',(.02,.14,.05),6),('naranja',(.62,.13,.01),6),('plata',(.46,.47,.48),5),('vino',(.16,.010,.016),4)],liveries=([('vuela_vuela',v.id+'_a',45),('super_chasqui',v.id+'_b',35),('la_fonda',v.id+'_c',20)] if dl else [('roja_blanca',v.id+'_a',70),('dorada',v.id+'_b',30)]),sound=dict(type='moto_single',cyl=1,cc=125),spawn=2.4 if dl else 2.0,price=5200,tank=11,wheels=None,crumple=[],
+        joints={'fork':('steer',tuple(U),(-42,42)),'swingarm':('hinge',(1,0,0),(-9,9)),'kickstand':('hinge',tuple(kx),(0,round(ka,1)))},extra=dict(leanMax=46,rake=26.5,rider=dict(grips=[R_((.305,1.014,.221)),R_((-.305,1.014,.221))],pegs=[R_((.150,.275,-.030)),R_((-.150,.275,-.030))],pillionPegs=[R_((.155,.385,-.300)),R_((-.155,.385,-.300))]),kickLean=9))
+if __name__=='__main__':
+    for id in (sys.argv[1:] or ['moto_125','moto_125_delivery']): v=build(id); v.export(maxd=(10,28,80)); [livery(v,k) for k,q in SCH[id].items() if q]; meta(v)

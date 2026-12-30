@@ -1,0 +1,24 @@
+/** Centre of the screen: aim, hit confirmation, where damage comes from. Drawn only while there is something to say. */
+import type { Ctx, V3Like } from '../../core/types';
+import type { HudState } from '../state';
+import { project } from '../state';
+import { Canvas, css } from '../core/dom';
+import { unit } from '../core/scale';
+import { getVar } from './top';
+interface Dmg { from: number[]; k: number; t: number }
+export class Reticle {
+  cv = new Canvas('ret'); private dmg: Dmg[] = []; private hitT = 0; private hitK = ''; private sp = 0; private a = 0; private seenH = new Set<any>(); private seenD = new Set<any>(); private live = false; private o = [0, 0, 0];
+  constructor(private c: Ctx) { }
+  hit(kind: string) { this.hitK = kind; this.hitT = kind === 'kill' ? .5 : .24; } damageFrom(p: V3Like, amount: number) { this.dmg.push({ from: [p[0], p[1], p[2]], k: Math.min(1, .35 + amount / 40), t: 1.5 }); if (this.dmg.length > 6) this.dmg.shift(); }
+  update(s: HudState, dt: number) {
+    const w = s.arms; if (w?.hits) for (const x of w.hits) if (!this.seenH.has(x)) { this.seenH.add(x); this.hit(x.kind); if (this.seenH.size > 60) this.seenH = new Set(w.hits); } if (w?.dmg) for (const x of w.dmg) if (!this.seenD.has(x)) { this.seenD.add(x); this.damageFrom(x.from, x.amount); if (this.seenD.size > 60) this.seenD = new Set(w.dmg); }
+    const style = w?.aimStyle ?? 'none', aim = w ? Math.max(w.aim ?? 0, w.show && style !== 'none' && style !== 'melee' ? .55 : 0) : 0; const want = style !== 'none' && style !== 'melee' ? aim : 0; this.a += (want - this.a) * Math.min(1, dt * 14); if (this.hitT > 0) this.hitT -= dt; for (let i = this.dmg.length - 1; i >= 0; i--) if ((this.dmg[i].t -= dt) <= 0) this.dmg.splice(i, 1);
+    const on = this.a > .02 || this.hitT > 0 || this.dmg.length > 0; if (!on) { if (this.live) { this.cv.begin(); css(this.cv.el, 'display', 'none'); this.live = false; } return; } if (!this.live) { this.live = true; css(this.cv.el, 'display', 'block'); }
+    const u = unit, S = 520 * u; this.cv.size(S, S); const g = this.cv.begin(); g.translate(S / 2, S / 2); g.lineCap = 'butt';
+    if (this.a > .02) { const k = innerHeight / 2 / Math.tan(this.c.view.fov / 2), target = Math.max(5 * u, Math.min(150 * u, Math.tan(w.spread ?? .01) * k)); this.sp += (target - this.sp) * Math.min(1, dt * 22); const r = this.sp, col = w.target === 'hostile' ? getVar('--coral') : w.target === 'police' ? getVar('--mar') : w.target === 'friend' ? getVar('--hoja') : getVar('--sand'); g.globalAlpha = this.a; const mark = (lw: number, c: string) => { g.strokeStyle = c; g.fillStyle = c; g.lineWidth = lw; if (style === 'throw') { g.beginPath(); g.arc(0, 0, r + 8 * u, .9, Math.PI - .9); g.stroke(); } else for (const d of [-1, 1]) { g.beginPath(); g.moveTo(d * (r + 11 * u), -7.500 * u); g.lineTo(d * (r + 5 * u), 0); g.lineTo(d * (r + 11 * u), 7.500 * u); g.stroke(); } g.beginPath(); g.arc(0, 0, (style === 'long' ? 1.500 : 1.900) * u + (lw > 3 * u ? 1.200 * u : 0), 0, 7); g.fill(); }; mark(4.600 * u, 'rgba(5,16,18,.55)'); mark(2.400 * u, col);
+      if (w.target === 'friend') { g.strokeStyle = col; g.lineWidth = 2.4 * u; g.beginPath(); g.arc(0, 0, 9 * u, 0, 7); g.moveTo(-6 * u, -6 * u); g.lineTo(6 * u, 6 * u); g.stroke(); } if (w.blocked && project(this.c, w.blocked, this.o)) { const x = this.o[0] - innerWidth / 2, y = this.o[1] - innerHeight / 2; g.strokeStyle = getVar('--coral'); g.lineWidth = 2.4 * u; g.beginPath(); g.moveTo(x - 5 * u, y - 5 * u); g.lineTo(x + 5 * u, y + 5 * u); g.moveTo(x + 5 * u, y - 5 * u); g.lineTo(x - 5 * u, y + 5 * u); g.stroke(); }
+      if (w.reload > 0 && w.reload < 1) { g.strokeStyle = getVar('--sand'); g.lineWidth = 2.6 * u; g.beginPath(); g.arc(0, 0, r + 22 * u, -Math.PI / 2, -Math.PI / 2 + w.reload * Math.PI * 2); g.stroke(); } }
+    if (this.hitT > 0) { const kill = this.hitK === 'kill', t = this.hitT / (kill ? .5 : .24), r0 = (kill ? 13 : 9) * u + (1 - t) * 5 * u, r1 = r0 + (kill ? 15 : 9) * u; g.globalAlpha = Math.min(1, t * 2); g.strokeStyle = this.hitK === 'armor' ? getVar('--mar') : kill || this.hitK === 'head' ? getVar('--coral') : '#fff'; g.lineWidth = (kill ? 3.400 : 2.400) * u; g.beginPath(); for (let i = 0; i < 4; i++) { const a = Math.PI / 4 + i * Math.PI / 2, x = Math.cos(a), y = Math.sin(a); g.moveTo(x * r0, y * r0); g.lineTo(x * r1, y * r1); } g.stroke(); }
+    for (const d of this.dmg) { const a = Math.atan2(d.from[0] - s.p[0], d.from[2] - s.p[2]), rel = -(a - s.cam), R = 196 * u; g.save(); g.rotate(rel); g.globalAlpha = Math.min(1, d.t * 1.6) * .92; g.fillStyle = getVar('--coral'); const th = (9 + 15 * d.k) * u, hw = .26 + .16 * d.k; g.beginPath(); g.arc(0, 0, R, -Math.PI / 2 - hw, -Math.PI / 2 + hw); g.quadraticCurveTo(R * Math.sin(hw * .5), -(R + th * 1.05), 0, -(R + th)); g.quadraticCurveTo(-R * Math.sin(hw * .5), -(R + th * 1.05), R * Math.sin(-hw), -R * Math.cos(hw)); g.fill(); g.restore(); } g.globalAlpha = 1;
+  }
+}

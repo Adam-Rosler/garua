@@ -1,0 +1,19 @@
+// The wheeled stretcher: pushed like a shopping cart, carries one person, disappears into the back of the ambulance.
+import { angDamp, quat, sat } from '../../core/math'; import type { Actor, Ctx, V3Like } from '../types'; import type { Combat } from '../hub'; import type { Worker } from './worker';
+const TOP = .885, GAP = 1.34;
+export class Stretcher { inst = -1; readonly pos = [0, 0, 0]; yaw = 0; by: Worker | null = null; patient: Actor | null = null; private lift = 0; private p0 = [0, 0, 0]; private q0 = [0, 0, 0, 1]; private q = [0, 0, 0, 1]; private t = [0, 0, 0]; private hidden = false; slide = 0; dir = [0, 0, 0]; gone = false; private grips: any[] = [];
+  constructor(private ctx: Ctx, private hub: Combat, p: V3Like, yaw: number) { for (let i = 0; i < 3; i++) this.pos[i] = p[i]; this.yaw = yaw; const h = hub.gear.whole.get('stretcher'); if (h) this.inst = ctx.gfx.scene.addInstance(h, { dynamic: true, pos: this.pos, quat: quat.yaw([0, 0, 0, 1], yaw) }); }
+  /** the handles at the foot end, for whoever pushes */
+  take(w: Worker | null) { if (this.by && this.by !== w) { const a: any = this.by.a; a.ikL = a.ikR = null; a.stop?.(undefined, .3); } this.by = w; if (w) this.hub.clips.play(w.a, 'push', { upper: true, loop: true, fade: .3 }); }
+  /** where the pusher has to stand so that the stretcher is at p */
+  static behind(p: V3Like, yaw: number): number[] { return [p[0] - Math.sin(yaw) * GAP, p[1], p[2] - Math.cos(yaw) * GAP]; }
+  private y(x: number, z: number, y: number) { const g = this.ctx.world?.floorY?.(x, y + .5, z); return g !== undefined && isFinite(g) && Math.abs(g - y) < .7 ? g : y; }
+  /** from the ground onto the mattress in 1.4 s */
+  load(a: Actor) { this.patient = a; this.lift = 0; for (let i = 0; i < 3; i++) this.p0[i] = a.pos[i]; quat.yaw(this.q0, a.yaw ?? 0); }
+  update(dt: number) { if (this.gone) return; const w = this.by, P = this.pos, S = this.ctx.gfx.scene; if (w && !w.gone) { const a: any = w.a, y = a.yaw ?? 0; this.yaw = angDamp(this.yaw, y, 7, dt); const s = Math.sin(this.yaw), c = Math.cos(this.yaw), x = a.pos[0] + s * GAP, z = a.pos[2] + c * GAP; P[0] = x; P[2] = z; P[1] += (this.y(x, z, a.pos[1]) - P[1]) * Math.min(1, dt * 14); for (const [k, d] of [['ikL', 1], ['ikR', -1]] as const) { const h = a[k] ??= [0, 0, 0]; h[0] = a.pos[0] + s * (GAP - .99) + c * .25 * d; h[1] = P[1] + .93; h[2] = a.pos[2] + c * (GAP - .99) - s * .25 * d; } }
+    if (this.slide > 0) for (let i = 0; i < 3; i++) this.t[i] = P[i] + this.dir[i] * this.slide; else for (let i = 0; i < 3; i++) this.t[i] = P[i]; if (this.inst >= 0) S.setTransform(this.inst, this.t, quat.yaw(this.q, this.yaw)); const a: any = this.patient; if (!a || a.removed) return; this.lift = sat(this.lift + dt / 1.4); const u = this.lift * this.lift * (3 - 2 * this.lift), s = Math.sin(this.yaw), c = Math.cos(this.yaw); quat.yaw(this.q, this.yaw + Math.PI); const gx = this.t[0] - s * .02, gy = this.t[1] + TOP - .06, gz = this.t[2] - c * .02; const q = a.quat; quat.slerp(this.qq, this.q0, this.q, u); /* a hair of tilt: the body logic of the actors leaves lying people alone */ q[0] = this.qq[0] + 1e-3; q[1] = this.qq[1]; q[2] = this.qq[2]; q[3] = this.qq[3]; a.yaw = quat.yawOf(this.qq); a.pos[0] = this.p0[0] + (gx - this.p0[0]) * u; a.pos[1] = this.p0[1] + (gy - this.p0[1]) * u + Math.sin(u * Math.PI) * .12; a.pos[2] = this.p0[2] + (gz - this.p0[2]) * u; this.ctx.ents.moved(a); }
+  private qq = [0, 0, 0, 1];
+  get loaded() { return !!this.patient && this.lift >= 1; }
+  hide() { if (this.hidden) return; this.hidden = true; if (this.inst >= 0) this.ctx.gfx.scene.removeInstance(this.inst); this.inst = -1; const a: any = this.patient; if (a && !a.removed) a.visible = false; }
+  remove() { if (this.gone) return; this.take(null); this.hide(); this.gone = true; void this.grips; }
+}

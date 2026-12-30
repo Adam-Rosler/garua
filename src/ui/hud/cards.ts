@@ -1,0 +1,62 @@
+/** Big poster cards: mission, place, passed, failed, wasted, busted. Composition: stripes and sunburst of the chicha posters, cut by the 70° cliff line and by sea mist. */
+import type { Ctx } from '../../core/types';
+import { anim, bi, cls, css, h, motion, s, wait } from '../core/dom';
+import { l, type Txt } from '../core/lang';
+import { mistBand } from '../logo';
+import { cutout, type Tone } from '../art/poster';
+import { sfx } from '../core/sound';
+export type CardKind = 'mission' | 'chapter' | 'place' | 'passed' | 'failed' | 'wasted' | 'busted' | 'activity';
+export interface CardOpt { title: Txt; sub?: Txt; dur?: number; kind?: CardKind | string; rows?: { label: Txt; value: string }[] }
+const NIGHT = l('Se te vino la noche', 'Night fell on you'), NABBED = l('Te chaparon', 'Nabbed');
+let uid = 0;
+/** the thing a job is about, standing in the sunburst; null when nobody knows the title (the game may hand it over in one language only) */
+export function figure(c: Ctx, t: Txt, tone?: Tone): SVGElement | null { const G: any = c.game, k = typeof t === 'string' ? t : t.es, hit = (q: any) => q.title?.es === k || q.title?.en === k, m = G?.missions?.find(hit) ?? G?.activities?.find(hit); return m ? cutout(m.n ? m.id : m.kind ?? m.id, tone) : null; }
+/** A bounded half sunburst. Moving the old, oversized SVG triangles
+ * across the clipped card could reset the WebGPU device in Chromium. */
+export function rays(n: number): HTMLElement {
+  const el = h('div.rays', { 'aria-hidden': 'true' });
+  el.style.setProperty('--ray', (180 / n) + 'deg');
+  return el;
+}
+/** the sun going down behind the headline, cut by the same swell as the logo */
+function sun(): SVGElement { const id = 'sn' + ++uid, m = s('mask', { id, maskUnits: 'userSpaceOnUse', x: 0, y: 0, width: 370, height: 370 }, s('rect', { width: 370, height: 370, fill: '#fff' })); [[205, 3], [225, 5], [246, 7.500], [268, 10.500], [292, 14], [318, 40]].forEach(([y, th], i) => m.append(s('path', { d: mistBand(i * .8, y, th, 1.700 - i * .16), fill: '#000' }))); return s('svg', { viewBox: '0 0 370 370', class: 'sun' }, s('defs', {}, m, s('linearGradient', { id: id + 'g', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-color': '#f2a900' }), s('stop', { offset: .55, 'stop-color': '#db6a2c' }), s('stop', { offset: 1, 'stop-color': '#7c2a22' }))), s('g', { mask: `url(#${id})` }, s('circle', { cx: 185, cy: 185, r: 182, fill: `url(#${id}g)` }))); }
+/** headline whose feet are cut by drifting mist */
+export function misted(t: Txt, size: string, cl = ''): { el: HTMLElement; step(k: number): void } {
+  const id = 'mc' + ++uid; const el = h('div.poster.misted' + (cl ? '.' + cl : ''), { style: { fontSize: size } }, bi(t)); const c = s('clipPath', { id, clipPathUnits: 'objectBoundingBox' }), p = s('path', {}); c.append(p); const v = s('svg', { width: 0, height: 0, style: 'position:absolute' }, c); el.append(v);
+  // the visible part is what the bands leave over; drawn in a 370 × 120 space and scaled to the box
+  // a title on two lines keeps its first one whole: the bands belong to the feet of the last line
+  let n = 0; const step = (k: number) => { if (!n && el.offsetHeight) n = Math.max(1, Math.round(el.offsetHeight / parseFloat(getComputedStyle(el).fontSize) / .84)); const q = 1 / (n || 1), f = (d: string) => d.replace(/(-?[\d.]+) (-?[\d.]+)/g, (_, a, b) => `${(+a / 370).toFixed(4)} ${(+b / 120).toFixed(4)}`); let y = -14, d = ''; for (const [b, th, m] of [[84, 1.700, 1], [95, 2.700, .8], [106, 3.800, .55]] as const) { const c = 120 - (120 - b) * q; d += strip(y, c, th * q, m * q, k); y = c + th * q; } p.setAttribute('d', f(d)); }; step(0); (el as HTMLElement).style.clipPath = `url(#${id})`; return { el, step };
+}
+const edge = (x: number, y: number, m: number, t: number) => y + (Math.sin(x * .026 + t * .9) * 3.200 + Math.sin(x * .06 - t * .62 + 1.7) * 1.200) * m;
+function strip(y0: number, y1: number, _th: number, m: number, t: number) { const a: string[] = [], b: string[] = []; for (let x = -10; x <= 380; x += 15) { a.push(`${x} ${(y0 < 0 ? y0 : edge(x, y0, m, t)).toFixed(2)}`); b.unshift(`${x} ${edge(x, y1, m, t).toFixed(2)}`); } return `M${a.join('L')}L${b.join('L')}z`; }
+/** the largest size at which a title fills its column beside the picture, on one line or two */
+function fill_(m: HTMLElement) { const col = m.parentElement!.clientWidth, r = parseFloat(getComputedStyle(document.documentElement).fontSize); for (const f of [20, 18.5, 17, 15.5, 14.5, 13.5, 12, 10.5]) { m.style.fontSize = f + 'rem'; if (m.scrollWidth <= col + 1 && m.offsetHeight <= 25.5 * r) break; } }
+/** the picture jumps up behind the lower edge */
+export const enter = (f: Element, delay = 300) => void anim(f, [{ opacity: 0, transform: 'translateY(9rem) scale(.82) rotate(-7deg)' }, { opacity: 1, transform: 'translateY(-1.4rem) scale(1.03) rotate(1.5deg)', offset: .6 }, { opacity: 1, transform: 'none' }], .62, { delay, easing: 'cubic-bezier(.2,.8,.3,1)' });
+export class Cards {
+  el = h('div.lay.cards'); /** place names lie under the instruments */ low = h('div.lay.cards'); private queue: Promise<any> = Promise.resolve(); active: string | null = null; /** no names of places now */ hush: () => boolean = () => false; private gen = 0; private placeGen = 0; private end: (() => void) | null = null; private bars = h('div.bars', h('i'), h('i')); private skipEl = h('div.skip'); private veil = h('div.fade'); private wait_ = h('div.holdon', s('svg', { viewBox: '0 0 64 40', 'aria-hidden': 'true' }, s('path', { d: 'M4 20C12 4 52 4 60 20C50 13 14 13 4 20zM10 18L31 34M54 18L33 34', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.2, 'stroke-linejoin': 'round' }), s('circle', { cx: 32, cy: 36, r: 3, fill: 'currentColor' })), h('span', bi(l('Un momento…', 'One moment…')))); private waitT: any = 0; private fadeV = 0; private skipK = 0; private skipF: (() => void) | null = null; letter = false; private ring = s('circle', { cx: 12, cy: 12, r: 10, pathLength: 100, 'stroke-dasharray': '0 100' });
+  constructor(private c: Ctx, host: HTMLElement) { host.append(this.bars, this.veil, this.wait_, this.el, this.skipEl); }
+  show(o: CardOpt): Promise<void> { const kind = (o.kind ?? 'mission') as CardKind; const gen = this.gen, placeGen = this.placeGen;
+    // A trip or a cut can invalidate queued discoveries. Keep the other cards in order.
+    const run = this.queue.then(() => gen === this.gen && (kind !== 'place' || placeGen === this.placeGen) ? this.play(o, kind) : undefined).catch(e => console.warn('[ui] card', e)); this.queue = run; return run; }
+  private async play(o: CardOpt, kind: CardKind) {
+    if (kind === 'place' && (this.letter || this.dark || this.hush())) return; /* a scene has begun meanwhile, or the fan is open */ this.active = kind; const c = this.c, dur = o.dur ?? (kind === 'place' ? 3.600 : kind === 'chapter' ? 4.500 : kind === 'wasted' || kind === 'busted' ? 3.400 : 4), e = h('div.card.' + kind); let step: ((t: number) => void) | null = null; const T = (t: Txt, size: string) => { const m = misted(t, size); step = m.step; return m.el; };
+    if (kind === 'mission' || kind === 'activity' || kind === 'chapter') { sfx(c, kind === 'chapter' ? 'chapter' : 'card'); const f = kind === 'chapter' ? null : figure(c, o.title); if (f) e.classList.add('pic'); e.append(h('div.wedge', rays(kind === 'chapter' ? 13 : 9)), f ?? '', h('div.tx', o.sub && kind !== 'chapter' ? h('div.sup', bi(o.sub)) : null, T(o.title, long(o.title, 15) ? '9.600rem' : '13.500rem'), o.sub && kind === 'chapter' ? h('div.sup', bi(o.sub)) : null)); }
+    else if (kind === 'place') e.append(h('div.tx', h('b', bi(o.title)), o.sub ? h('span', bi(o.sub)) : null));
+    else if (kind === 'passed' || kind === 'failed') { sfx(c, kind); e.append(h('div.wedge', rays(9)), h('div.tx', T(kind === 'passed' ? l('Pasó piola', 'Smooth sailing') : l('Se malogró', 'It all went sideways'), kind === 'passed' ? '15rem' : '13rem'), h('div.sup', bi(o.title)), o.sub ? h('p', bi(o.sub)) : null, o.rows?.length ? h('div.rows', o.rows.map(r => h('div', h('span', bi(r.label)), h('b', r.value)))) : null)); }
+    else { sfx(c, kind); const night = kind === 'wasted'; e.append(h('div.wash', night ? sun() : [h('i.a'), h('i.b')]), h('div.tx', T(o.title && (typeof o.title === 'string' ? o.title : o.title.es) ? o.title : night ? NIGHT : NABBED, night ? '17rem' : '21rem'), o.sub ? h('div.sup', bi(o.sub)) : null)); }
+    (kind === 'place' ? this.low : this.el).append(e); if (e.classList.contains('pic')) fill_(e.querySelector('.misted')!); let live = true; const t0 = performance.now(); const loop = () => { if (!live) return; step?.((performance.now() - t0) / 1000 * 1.6); if (motion()) requestAnimationFrame(loop); }; loop(); const wedge = e.querySelector('.wedge'), tx = e.querySelector('.tx')!; const slab = kind !== 'place' && kind !== 'wasted' && kind !== 'busted';
+    const fig = e.querySelector('.fig'); if (fig) enter(fig); if (slab) { void anim(wedge!, [{ transform: 'translateX(-104%)' }, { transform: 'none' }], .62, { easing: 'cubic-bezier(.16,.9,.24,1)' }); void anim(tx, [{ opacity: 0, transform: 'translateX(-9rem)' }, { opacity: 1, transform: 'none' }], .6, { delay: 160 }); } else if (kind === 'place') void anim(tx, [{ opacity: 0, letterSpacing: '.12em' }, { opacity: 1, letterSpacing: '0em' }], .9); else { void anim(e.querySelector('.wash')!, [{ opacity: 0 }, { opacity: 1 }], .7, { easing: 'linear' }); void anim(tx, [{ opacity: 0, transform: 'translateY(3rem) scale(1.040)' }, { opacity: 1, transform: 'none' }], .8, { delay: 220 }); }
+    await Promise.race([wait(dur), new Promise<void>(r => { this.end = r; })]); this.end = null; if (slab) { void anim(tx, [{ opacity: 1 }, { opacity: 0, transform: 'translateX(6rem)' }], .3, { easing: 'ease-in' }); if (fig) void anim(fig, [{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(16rem)' }], .34, { easing: 'ease-in' }); await anim(wedge!, [{ transform: 'none' }, { transform: 'translateX(108%)' }], .5, { easing: 'cubic-bezier(.7,0,.8,.2)' }); } else await anim(e, [{ opacity: 1 }, { opacity: 0 }], kind === 'place' ? .6 : .9, { easing: 'linear' }); live = false; e.remove(); this.active = null;
+  }
+  // -------------------------------------------------------- film bars, skip, fade
+  letterbox(on: boolean, skip?: () => void, hint?: () => HTMLElement) { this.letter = on; if (on) this.yield(); cls(this.bars, 'on', on); this.skipF = on ? skip ?? null : null; this.skipK = 0; this.skipEl.textContent = ''; cls(this.skipEl, 'on', false); if (on && skip) { this.skipEl.append(h('span.k', hint?.() ?? null, s('svg', { viewBox: '0 0 24 24', class: 'hold' }, this.ring)), h('span', bi(l('Mantén para saltar', 'Hold to skip')))); } }
+  /** hold to skip; the hint shows up on the first key */
+  update(dt: number, held: boolean, any: boolean) { if (!this.skipF) return; if (any || held) { cls(this.skipEl, 'on', true); this.hintT = 3; } if (this.hintT > 0 && (this.hintT -= dt) <= 0) cls(this.skipEl, 'on', false); this.skipK = held ? this.skipK + dt / .9 : Math.max(0, this.skipK - dt * 4); this.ring.setAttribute('stroke-dasharray', `${(Math.min(1, this.skipK) * 100).toFixed(0)} 100`); if (this.skipK >= 1) { const f = this.skipF; this.skipF = null; cls(this.skipEl, 'on', false); f(); } } private hintT = 0;
+  fade(to: number, sec: number): Promise<void> { const from = this.veil.getAnimations().length ? +getComputedStyle(this.veil).opacity : this.fadeV; this.fadeV = to; clearTimeout(this.waitT); /* nobody should wonder whether the game has stopped */ if (to > .95) this.waitT = setTimeout(() => cls(this.wait_, 'on', this.fadeV > .95), 600 + sec * 1000); else cls(this.wait_, 'on', false); for (const a of this.veil.getAnimations()) a.cancel(); css(this.veil, 'opacity', String(to)); if (sec <= .01 || Math.abs(from - to) < .001) return Promise.resolve(); const a = this.veil.animate([{ opacity: from }, { opacity: to }], { duration: sec * 1000, easing: 'linear' }); return a.finished.then(() => { }, () => { }); }
+  get black() { return this.fadeV > .95; } /** on the way to black or back */ get dark() { return this.fadeV > .02; }
+  /** the name of a place makes room for something more important */ yield() { this.placeGen++; if (this.active === 'place') this.end?.(); }
+  /** ends the card on screen and forgets the waiting ones */
+  clear() { this.gen++; this.end?.(); }
+}
+const long = (t: Txt, n: number) => (typeof t === 'string' ? t : t.es).length > n;

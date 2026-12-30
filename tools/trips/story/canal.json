@@ -1,0 +1,23 @@
+{
+  "stories": {
+    "canal": [
+      {"who":"Mila","voice":"f_adulta","style":"tense but in control, speaking into a marine radio","es":"¿Alguien me copia? Soy Mila. Acabo de fugarme del penal naval de Isla Silbido.","en":"Does anyone read me? Mila here. I just escaped the naval prison on Whistle Island.","bed":["amb/amb_ocean_mid",15,1],"hits":[["sfx/ship_horn_1",0,19]]},
+      {"who":"Teo","voice":"teo","style":"startled but not loud, incredulous half-whisper","es":"Pucha, yo prendí la radio para escuchar el partido. ¿Dónde te recojo?","en":"Man, I just turned the radio on for the match. Where can I pick you up?","bed":["amb/amb_city_day",19,3]},
+      {"who":"Mila","voice":"f_adulta","style":"low and urgent, trying not to be overheard","es":"En Sáenz Peña. Tengo la lista de los tombos que le cobran cupo a mi viejo.","en":"Sáenz Peña. I've got the names of the cops shaking down my old man.","bed":["amb/amb_ocean_mid",15,4],"hits":[["sfx/gull_call_2",-0.5,17]]},
+      {"who":"Mila","voice":"f_adulta","style":"winded, relieved but wary","es":"¡Ya, arranca! Esa moto es de Carpio. Su firma aparece en cada recibo.","en":"Go, now! That's Carpio's bike. His signature's on every receipt.","bed":["amb/amb_city_day",17,12],"hits":[["sfx/cardoor_close_2",0,11]]},
+      {"who":"Inés","voice":"f_senora","style":"warm, experienced broadcaster, hushed and purposeful","es":"Teo, pásame la cinta. La puedo soltar al aire o guardarla para la fiscal.","en":"Teo, send me the tape. I can put it on air or hold it for the prosecutor.","bed":["amb/amb_city_day",23,5]},
+      {"who":"Inés","voice":"f_senora","style":"clear and fast, commanding the airwaves","es":"¡Atención, Callao! Si reconocen esa firma, salgan a la ventana.","en":"Callao, listen up! If you recognize that signature, get to your windows.","bed":["amb/amb_city_day",17,16]},
+      {"who":"Teo","voice":"teo","style":"dry humor, under pressure, in a moving taxi","es":"Bajito nomás, Inés. Primero llegamos. Después hacemos bulla.","en":"Keep it quiet, Inés. Let's get there first. We can make noise later.","bed":["amb/amb_city_day",16,11]},
+      {"who":"Carpio","voice":"c_sereno","style":"a corrupt older officer, menacing, almost polite, evenly spoken","es":"Papeles, maestro. O me dejas un sencillo para el lonche y acá no pasó nada.","en":"Papers, boss. Or leave me a little something for lunch and this never happened.","bed":["amb/amb_city_day",16,13],"hits":[["sfx/whistle_police_1",0,17]]},
+      {"who":"Mila","voice":"f_adulta","style":"controlled anger, questioning","es":"¿Lo grabamos, Teo? ¿O quieres darle tu última luca a este conchudo?","en":"Should we record him, Teo? Or do you want to give this jerk your last sol?","bed":["amb/amb_city_day",20,14]},
+      {"who":"Teo","voice":"teo","style":"audacious and taunting, just suppressed laughter","es":"Más cerquita al micro, jefe. Repita lo del lonche, por favor.","en":"A bit closer to the mic, chief. Could you repeat the part about lunch?","bed":["amb/amb_city_day",20,17]},
+      {"who":"Teo","voice":"teo","style":"frustrated, shakes head","es":"Toma tu sol, carajo. Con eso me iba a comprar un pan con pejerrey.","en":"Take the damn sol. There goes my fried fish sandwich.","bed":["amb/amb_city_day",18,21],"hits":[["sfx/coin_drop_2",-0.3,19]]},
+      {"who":"Inés","voice":"f_senora","style":"jubilant radio announcer, then quiet","es":"¡Mira esas luces, Mila! Son los vecinos. Todo el puerto escuchó a Carpio.","en":"Look at those lights, Mila! It's the neighbors. The whole port heard Carpio.","bed":["amb/amb_ocean_mid",14,13],"hits":[["sfx/ship_horn_1",-0.4,18]]},
+      {"who":"Mila","voice":"f_adulta","style":"relieved, laughing and crying at once","es":"Inés, mi viejo acaba de llamar a la radio. Tiene su copia. ¡Guardó todo!","en":"Inés, my dad just called the station. He's got his copy. He kept everything!","bed":["amb/amb_ocean_mid",15,15]},
+      {"who":"Mila","voice":"f_adulta","style":"calm, vindicated, a little sardonic","es":"Ahí está la fiscal. Dos pruebas, una denuncia. Y ni un sol para el lonche.","en":"There's the prosecutor. Two pieces of evidence, one complaint and no lunch money.","bed":["amb/amb_ocean_mid",15,17]},
+      {"who":"Mila","voice":"f_adulta","style":"wry, humorous and tender","es":"La fiscal se queda con la cinta. Ven, Teo. Te debo un pan con pejerrey.","en":"The prosecutor's got the tape. Come on, Teo. I owe you a fish sandwich.","bed":["amb/amb_ocean_mid",16,21]},
+      {"who":"Teo","voice":"teo","style":"casual, exhausted, amused by his own question","es":"Oye, una cosita… ¿cómo quedó el partido?","en":"Hey, one thing… What was the final score?","bed":["amb/amb_ocean_mid",15,8],"hits":[["sfx/gull_call_2",0,17]]}
+    ]
+  },
+  "tags": []
+}

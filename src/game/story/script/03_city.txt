@@ -1,0 +1,844 @@
+// Voices of the city: pace notes, passengers, customers, players, neighbours. Same grammar as 02_story.txt
+
+## pace
+[l1]
+maca (focused): Izquierda uno. | Left one.
+maca (focused): Izquierda uno, larga. | Left one, long.
+maca (focused): Izquierda uno, cierra. | Left one, tightens.
+[l2]
+maca (focused): Izquierda dos. | Left two.
+maca (focused): Izquierda dos, larga. | Left two, long.
+maca (focused): Izquierda dos, cierra. | Left two, tightens.
+[l3]
+maca (focused): Izquierda tres. | Left three.
+maca (focused): Izquierda tres, larga. | Left three, long.
+maca (focused): Izquierda tres, cierra. | Left three, tightens.
+[l4]
+maca (focused): Izquierda cuatro. | Left four.
+maca (focused): Izquierda cuatro, larga. | Left four, long.
+maca (focused): Izquierda cuatro, cierra. | Left four, tightens.
+[l5]
+maca (focused): Izquierda cinco. | Left five.
+maca (focused): Izquierda cinco, larga. | Left five, long.
+maca (focused): Izquierda cinco, cierra. | Left five, tightens.
+[r1]
+maca (focused): Derecha uno. | Right one.
+maca (focused): Derecha uno, larga. | Right one, long.
+maca (focused): Derecha uno, cierra. | Right one, tightens.
+[r2]
+maca (focused): Derecha dos. | Right two.
+maca (focused): Derecha dos, larga. | Right two, long.
+maca (focused): Derecha dos, cierra. | Right two, tightens.
+[r3]
+maca (focused): Derecha tres. | Right three.
+maca (focused): Derecha tres, larga. | Right three, long.
+maca (focused): Derecha tres, cierra. | Right three, tightens.
+[r4]
+maca (focused): Derecha cuatro. | Right four.
+maca (focused): Derecha cuatro, larga. | Right four, long.
+maca (focused): Derecha cuatro, cierra. | Right four, tightens.
+[r5]
+maca (focused): Derecha cinco. | Right five.
+maca (focused): Derecha cinco, larga. | Right five, long.
+maca (focused): Derecha cinco, cierra. | Right five, tightens.
+[hairpin]
+maca (focused): Horquilla izquierda. Frena, frena. | Hairpin left. Brake, brake.
+maca (focused): Horquilla derecha. Frena, frena. | Hairpin right. Brake, brake.
+[straight]
+maca (focused): Recta cincuenta. | Straight fifty.
+maca (focused): Recta cien, a fondo. | Straight a hundred, flat out.
+maca (focused): Recta doscientos. A fondo, sin miedo. | Straight two hundred. Flat out, no fear.
+[drop]
+maca (focused): Baja. No la sueltes. | Downhill. Hold on to it.
+[climb]
+maca (focused): Sube, pisa. | Uphill, push.
+[ouch]
+maca (dry): Eso no estaba en la hoja de ruta. | That was not in the pace notes.
+maca (annoyed): La pared no se mueve, Maca. Muévete tú. | The wall does not move, Maca. You do.
+maca (dry): Bonito. Le debo un faro a Viejito. | Lovely. I owe Viejito a headlight.
+[clean]
+maca (smiling): Limpia. Muy limpia. | Clean. Very clean.
+maca (delighted): ¡Así se baja una quebrada! | That is how you go down a ravine!
+[finish]
+maca (focused): Meta a la vista. Todo lo que tengas. | Finish in sight. Everything you have got.
+
+
+// ---------------------------------------------------------------- night taxi: everybody else. hi, ask (haggling), high, deal, no, chat, fast, crash, bye, bad
+## tx_joven
+[hi]
+p_joven (dry): Hola. Si me hablas de mi signo, me bajo. | Hi. If you bring up my star sign, I'm getting out.
+[ask]
+p_joven (dry): ¿Cuánto hasta aquí? Mira el mapa, que yo no sé explicar. | How much to here? Look at the map, I'm useless at explaining.
+[high]
+p_joven (incredulous): ¿Cuánto? ¿Y eso incluye el carro? | How much? Does that include the car?
+[deal]
+p_joven (dry): Ya. Trato hecho. Vamos antes de que me arrepienta. | Fine. Deal. Let's go before I regret it.
+[no]
+p_joven (dry): No, gracias. Camino. Necesito pensar en lo caro que está todo. | No thanks, I'll walk. I need to think about how expensive everything is.
+[chat]
+p_joven (dry): Vengo de una cita. Me mostró fotos de su moto. Cuarenta minutos. La moto no salía bien en ninguna. | I'm coming from a date. He showed me pictures of his motorbike. Forty minutes. The bike didn't look good in any of them.
+p_joven (thoughtful): ¿Sabes qué es lo peor de vivir sola? Que cuando algo se cae en la cocina, tienes que ir tú. | Know what's the worst thing about living alone? When something falls over in the kitchen, it's you who has to go and look.
+p_joven (dry): Mi jefe puso una mesa de ping-pong para que seamos felices. Yo quería un seguro. | My boss got a ping-pong table so we'd be happy. I wanted health insurance.
+[stop]
+p_joven (soft): ¿Paras un toque en esa esquina? Necesito chocolate. No es un antojo, es una medida. | Can you stop at that corner for a second? I need chocolate. It's not a craving, it's a measure.
+p_joven (relieved): Listo. Traje dos. Uno es tuyo, pero no me hables hasta que termine el mío. | Done. I got two. One's yours, but don't talk to me until I've finished mine.
+[fast]
+p_joven (nervous): Oye, quiero llegar. En una sola pieza, de preferencia. | Hey, I do want to get there. In one piece, preferably.
+[crash]
+p_joven (annoyed): Perfecto. Esto va directo a los comentarios. | Perfect. This is going straight into the review.
+[bye]
+p_joven (warm): Gracias. Cinco estrellas. No te emociones. | Thanks. Five stars. Don't get emotional.
+p_joven (dry): Llegamos. Milagro. Chau. | We made it. A miracle. Bye.
+[bad]
+p_joven (cold): Una estrella. Y porque no hay cero. | One star. And only because there's no zero.
+
+## tx_adulta
+[hi]
+p_adulta (relieved): Buenas noches. Qué alivio, una mujer al volante. | Good evening. What a relief, a woman at the wheel.
+[ask]
+p_adulta (tired): ¿Cuánto me cobra hasta acá? Estoy con bolsas. | How much to here? I've got bags.
+[high]
+p_adulta (exasperated): Señorita, por ese precio adopto un burro. | Miss, for that price I'll adopt a donkey.
+[deal]
+p_adulta (relieved): Ya, pues. Vamos, que se derrite el pollo. | All right then. Let's go, the chicken is defrosting.
+[no]
+p_adulta (tired): No, mejor espero la combi. Total, ya la perdí tres veces. | No, I'd better wait for the minibus. I've only missed it three times.
+[chat]
+p_adulta (warm): Mi jefa me corrigió una tilde en el chat. Le puse «sí» con tilde. Igual no voy a ir. | My boss corrected my spelling in the group chat. So I spelled out yes for her. I'm still not going.
+p_adulta (tired): Trabajo en dos sitios y en los dos me preguntan si estoy cansada. En mi casa, no. En mi casa preguntan qué hay de comer. | I work in two places and in both they ask me if I'm tired. Not at home. At home they ask what's for dinner.
+p_adulta (thoughtful): Cuando llegue me voy a sacar los zapatos en la puerta. Todo el día he pensado en eso. Hay gente que piensa en viajes. | When I get in I'm going to take my shoes off at the door. I've been thinking about it all day. Some people think about holidays.
+[fast]
+p_adulta (nervous): Más despacio, por favor. Nadie cobra mi seguro. | Slower, please. There's nobody to collect my insurance.
+[crash]
+p_adulta (alarmed): ¡Señorita! ¡Los huevos! | Miss! The eggs!
+[bye]
+p_adulta (warm): Dios la cuide. Y a este carrito también. | God look after you. And this little car too.
+p_adulta (tired): Gracias, hija. Ya llegué a mi segundo turno. | Thank you, dear. Here I am, at my second shift.
+[bad]
+p_adulta (firm): No. Así no se maneja. Ni en hora punta. | No. That is not how you drive. Not even at rush hour.
+
+## tx_vecina
+[hi]
+p_vecina (cheerful): Buenas. ¿Usted no es la hija de la que vivía encima de la panadería? Tiene toda la cara. | Evening. Aren't you the daughter of the one who lived above the bakery? You've got her whole face.
+[ask]
+p_vecina (knowing): Hijita, ¿cuánto hasta aquí? Y no me diga precio de turista, que soy de la cuadra dos. | Dear, how much to here? And don't give me the tourist price, I'm from block two.
+[high]
+p_vecina (outraged): ¿Cuánto? ¡Con eso me casé! | How much? I got married on less than that!
+[deal]
+p_vecina (cheerful): Bueno. Pero me lleva por donde haya luz. | Very well. But take me where the street lights work.
+[no]
+p_vecina (outraged): Ay, no. Ni que fuera limosina. | Oh no. It's hardly a limousine.
+[chat]
+p_vecina (conspiratorial): En mi edificio alguien fríe pescado a la una de la mañana. Yo sé quién es. Estoy esperando que me invite. | Somebody in my building fries fish at one in the morning. I know who it is. I'm waiting for an invitation.
+p_vecina (conspiratorial): La del tercero se separó, volvió, se separó y volvió. Con el mismo. Ya ni cuento las mudanzas. | The one on the third floor split up, got back together, split up and got back together. With the same man. I've stopped counting the removal vans.
+p_vecina (outraged): Dicen que van a vender hasta el parque. Con el malecón dijeron que no, y mire, ahora hay que pedir permiso para ver el mar. | They say they'll even sell the park. They said they wouldn't sell the seafront, and look, now you need a permit to see the ocean.
+[fast]
+p_vecina (alarmed): ¡Ay, hijita! ¡Que todavía no he hecho mi testamento! | Oh, dear! I haven't written my will yet!
+[crash]
+p_vecina (alarmed): ¡Se lo dije! Bueno, lo estaba pensando. | I told you so! Well, I was thinking it.
+[lost]
+p_vecina (relieved): ¡Mi celular! ¡Con todas mis fotos del edificio! Digo, de la familia. Tome, tome, para su gasolina. | My phone! With all my pictures of the building! I mean, of the family. Here, here, for your petrol.
+[bye]
+p_vecina (cheerful): Muy bien maneja. Lo voy a contar. Yo cuento todo. | You drive very well. I'll tell everybody. I tell everybody everything.
+p_vecina (conspiratorial): Aquí es. No mire el segundo piso, que están mirando. | This is it. Don't look at the second floor, they're looking.
+[bad]
+p_vecina (outraged): Se lo voy a decir a su mamá. Yo averiguo quién es. | I'm going to tell your mother. I'll find out who she is.
+
+## tx_abuela
+[hi]
+p_abuela (sweet): Buenas noches, hijita. Despacito, que la rodilla la traigo de adorno. | Good evening, dear. Gently now, this knee is just for decoration.
+[ask]
+p_abuela (sweet): ¿Cuánto me cobras, corazón? Vivo aquí cerquita. Bueno, antes era cerquita. | How much, sweetheart? I live just nearby. Well, it used to be nearby.
+[high]
+p_abuela (calm): Uy, no. Por ese precio me voy caminando y llego el jueves. | Oh no. For that I'll walk and get there on Thursday.
+[deal]
+p_abuela (sweet): Trato hecho. Te voy a dar un caramelo. | It's a deal. I'm going to give you a sweet.
+[no]
+p_abuela (sweet): Será otro día, mi amor. | Some other day, my love.
+[chat]
+p_abuela (nostalgic): Mi esposo manejaba igualito. Con una mano y discutiendo. Treinta y ocho años. Nunca llegamos tarde, nunca llegamos contentos. | My husband drove just like this. One hand, and arguing. Thirty-eight years. We never arrived late and we never arrived happy.
+p_abuela (warm): Yo aprendí a usar el celular para ver a mis nietos. Ahora veo a los nietos de todo el mundo. | I learned to use a phone to see my grandchildren. Now I see everybody's grandchildren.
+p_abuela (thoughtful): ¿Sientes? Huele a mar. Cuando huele así, mañana hay garúa. Nunca falla. Bueno, los martes falla. | Can you smell that? The sea. When it smells like this, there's mist tomorrow. It never fails. Well, on Tuesdays it fails.
+[fast]
+p_abuela (nervous): ¡Despacio, corazón, que el cielo no cierra! | Slowly, sweetheart, heaven doesn't close!
+[crash]
+p_abuela (alarmed): ¡Jesús, María y José! Y el otro señor. | Jesus, Mary and Joseph! And the other gentleman.
+[bye]
+p_abuela (sweet): Toma tu caramelo. Es de limón. Tiene pelusita, pero es de limón. | Here's your sweet. It's lemon. It has a bit of fluff on it, but it's lemon.
+p_abuela (warm): Gracias, mi amor. Que llegues a mi edad. Pero más despacio. | Thank you, my love. May you get to my age. Only more slowly.
+[bad]
+p_abuela (calm): Voy a rezar por ti. Y por los que van atrás. | I'm going to pray for you. And for the ones in the back.
+
+## tx_pata
+[hi]
+p_pata (friendly): Habla, causa. Perdón, señorita. Habla, señorita causa. | What's up, bro. Sorry, miss. What's up, miss bro.
+[ask]
+p_pata (hurried): ¿Cuánto me dejas hasta aquí, causa? Barato, que estoy misio. | How much to here, buddy? Go easy, I'm broke.
+[high]
+p_pata (incredulous): Uy, no, no, no. ¿Me viste cara de dólar? | Oh no, no, no. Do I look like a dollar bill?
+[deal]
+p_pata (excited): Ya fue. Vamos, vamos, vamos. | Done. Go, go, go.
+[no]
+p_pata (friendly): Naa, fuga. Me voy trotando. | Nah, I'm off. I'll jog it.
+[chat]
+p_pata (excited): Mi primo tiene una app para pasear perros. Le fue tan bien que ahora un perro lo pasea a él. | My cousin's got an app for walking dogs. It went so well that now a dog walks him.
+p_pata (hopeful): Yo quiero poner un negocio. Todavía no sé de qué, pero ya tengo el nombre: Los Hermanos. Soy hijo único. | I want to start a business. Don't know what yet, but I've got the name: The Brothers. I'm an only child.
+p_pata (excited): ¿Este es el taxi que salió en la radio? ¿No? Qué lástima. Igual lo voy a contar así. | Is this the cab that was on the radio? No? Pity. I'm going to tell it like that anyway.
+[run]
+p_pata (hurried): Uy, mi billetera está arriba. Ahorita bajo. ¡Ahorita! | Oh, my wallet's upstairs. I'll be right down. Right down!
+maca (dry): Ahorita. La hora más larga del Perú. | “Ahorita.” The longest hour in Peru.
+[caught]
+p_pata (breathless): Ya, ya, ya. Toma. Era una prueba. Pasaste. | Okay, okay, okay. Here. It was a test. You passed.
+[fast]
+p_pata (excited): ¡Asu! ¿Esto corre o se está cayendo? | Whoa! Is this thing fast or is it falling?
+[crash]
+p_pata (excited): ¡Golazo! Digo, ¿estás bien? | Goal! I mean, are you okay?
+[bye]
+p_pata (friendly): Bacán, causa. Te debo la vida y seis soles. Los soles te los pago. | Great, buddy. I owe you my life and six soles. The soles I'll pay.
+p_pata (cheerful): Aquí nomás. Un placer, como dicen los que tienen plata. | Right here. A pleasure, as people with money say.
+[bad]
+p_pata (doubtful): No, causa. Así me mata el taxi antes que la deuda. | No, buddy. At this rate the taxi kills me before the debt does.
+
+## tx_oficina
+[hi]
+p_oficina (embarrassed): Buenas. Disculpe el saco, disculpe la hora, disculpe todo. | Evening. Sorry about the jacket, sorry about the hour, sorry about everything.
+[ask]
+p_oficina (tired): ¿Cuánto hasta aquí? Con boleta, si se puede. Si no se puede, también. | How much to here? With a receipt, if possible. If not, also fine.
+[high]
+p_oficina (firm): Mi empresa no aprueba eso. Yo tampoco. | My company won't approve that. Neither will I.
+[deal]
+p_oficina (relieved): Perfecto. Lo pongo como almuerzo. | Perfect. I'll put it down as lunch.
+[no]
+p_oficina (resigned): Gracias. Espero el corredor, que nunca llega pero sale a cuenta. | Thanks. I'll wait for the bus. It never comes, but it's cheap.
+[chat]
+p_oficina (tired): Hoy tuve una reunión para organizar una reunión. Quedamos en reunirnos. | Today I had a meeting to plan a meeting. We agreed to meet.
+p_oficina (dry): Mi esposa me dibujó en una servilleta. Un celular con piernas. Le quedó igualito. | My wife drew me on a napkin. A phone with legs. It's a perfect likeness.
+p_oficina (thoughtful): ¿Usted elige sus horarios? Qué envidia. Yo elegí un café esta mañana y se equivocaron. | You choose your own hours? I envy you. This morning I chose a coffee and they got it wrong.
+[rush]
+p_oficina (hurried): Si llegamos antes de que cierren, le pago el doble. Es una firma. Es mi firma, de hecho. | If we get there before they close, I'll pay double. It's for a signature. Mine, actually.
+[rush_ok]
+p_oficina (glad): ¡Llegamos! El doble, como le dije. No se lo cuente a contabilidad. | We made it! Double, as I said. Don't tell accounting.
+[rush_late]
+p_oficina (resigned): Ya cerraron. No es su culpa. Es de toda mi vida. | They've closed. It's not your fault. It's my whole life's.
+[fast]
+p_oficina (nervous): Voy tarde, pero no tan tarde. | I'm late, but not that late.
+[crash]
+p_oficina (pained): ¡Mi laptop! Ah, no. Fue mi espalda. | My laptop! Oh, no. That was my back.
+[bye]
+p_oficina (warm): Gracias. Ha sido lo único puntual de mi día. | Thank you. That was the only punctual thing in my day.
+p_oficina (tired): Aquí está. Bajo, sonrío y empiezo de nuevo. | Here we are. I get out, I smile and I start again.
+[bad]
+p_oficina (cold): Voy a escribir un reclamo. Soy muy bueno escribiendo reclamos. | I'm going to write a complaint. I'm very good at writing complaints.
+
+## tx_senor
+[hi]
+p_senor (gruff): Buenas. No ponga música. No abra la ventana. Buenas. | Evening. No music. No open windows. Evening.
+[ask]
+p_senor (gruff): ¿Cuánto? Y no me redondee. | How much? And no rounding up.
+[high]
+p_senor (outraged): En mis tiempos, con eso compraba el taxi. | In my day that would have bought the taxi.
+[deal]
+p_senor (gruff): Caro. Pero me duelen los pies. | Expensive. But my feet hurt.
+[no]
+p_senor (gruff): No. Prefiero seguir molesto y a pie. | No. I'd rather stay angry and on foot.
+[chat]
+p_senor (gruff): Esto era una calle de casas. Ahora salen edificios como hongos. Y el vecino nuevo del piso ocho ve lo que como. | This was a street of houses. Now buildings come up like mushrooms. And the new neighbour on the eighth floor can see what I eat.
+p_senor (annoyed): Me operaron de la vesícula y el médico era un chiquillo. Me pidió que lo califique con estrellas. | I had my gall bladder out and the doctor looked fresh out of med school. He asked me to rate him with stars.
+p_senor (dry): Mi mujer dice que reclamo dormido. Le dije que no es reclamo, es una observación. | My wife says I complain in my sleep. I told her it isn't a complaint, it's an observation.
+[fast]
+p_senor (annoyed): Señorita, esto es una avenida, no una venganza. | Miss, this is an avenue, not a vendetta.
+[crash]
+p_senor (dry): Ajá. Eso. Justo eso estaba esperando. | Aha. That. That's exactly what I was waiting for.
+[bye]
+p_senor (gruff): Maneja bien. No le diga a nadie que se lo dije. | You drive well. Don't tell anyone I said so.
+p_senor (gruff): Aquí. No. Un metro más. Ahí. Gracias. | Here. No. One more metre. There. Thank you.
+[bad]
+p_senor (dry): Pésimo. Al fin algo que confirma lo que pienso. | Dreadful. At last something that confirms what I think.
+
+## tx_abuelo
+[hi]
+p_abuelo (warm): Buenas noches. ¿Me permite ir mirando? Ya no salgo mucho. | Good evening. Do you mind if I just look out of the window? I don't go out much any more.
+[ask]
+p_abuelo (calm): ¿Cuánto me cobra, señorita? Voy sin apuro. El apuro se me acabó en el noventa y nueve. | How much, miss? I'm in no hurry. I ran out of hurry in ninety-nine.
+[high]
+p_abuelo (surprised): Caramba. ¿Y si me lleva solo la mitad y camino el resto? | Goodness. What if you take me half way and I walk the rest?
+[deal]
+p_abuelo (warm): Muy amable. Lléveme por donde se vea algo bonito, si no es molestia. | Very kind. Take me past something pretty, if it's no trouble.
+[no]
+p_abuelo (soft): Entonces la miro pasar. También es bonito. | Then I'll watch you go by. That's nice too.
+[chat]
+p_abuelo (nostalgic): Por aquí tiré mi primera cometa. Se la llevó el viento hasta el agua. Mi papá dijo: déjala, ya consiguió trabajo. | This is where I flew my first kite. The wind took it out over the water. My father said: let it go, it's found a job.
+p_abuelo (soft): Todas las noches le cuento a mi mujer qué vi en la calle. Ella ya no está, pero es buena costumbre. | Every night I tell my wife what I saw in the street. She's not around any more, but it's a good habit.
+p_abuelo (amused): ¿Ve ese árbol? Es más joven que yo, y mírelo, nadie le dice que use bastón. | See that tree? It's younger than me, and look at it, nobody tells it to use a cane.
+[fast]
+p_abuelo (calm): No corra, señorita. Lo bonito pasa despacio. | No need to rush, miss. The pretty things go by slowly.
+[crash]
+p_abuelo (calm): No se preocupe. A mi edad uno ya viene golpeado. | Don't worry. At my age one comes pre-dented.
+[lost]
+p_abuelo (moved): Mi bastón. Y yo que pensaba que me había curado. Gracias, señorita. Tome, y no discuta. | My cane. And here I was thinking I'd been cured. Thank you, miss. Take this, and don't argue.
+[bye]
+p_abuelo (warm): Gracias por el paseo. Esta noche tengo qué contar. | Thank you for the ride. Tonight I'll have something to tell.
+p_abuelo (amused): Aquí me bajo. Con calma, que la vereda es nueva y yo no. | I'll get out here. Easy now, the pavement is new and I'm not.
+[bad]
+p_abuelo (calm): Perdone que le diga: a mí la muerte me va a esperar en casa, no en un taxi. | Forgive me for saying so, but death is going to wait for me at home, not in a taxi.
+
+## tx_surfo
+[hi]
+p_surfo (drunk): Buenaaas. Amiga. Amiga. Qué lindo taxi. Amarillo. | Heyyy. Friend. Friend. What a beautiful taxi. Yellow.
+[ask]
+p_surfo (drunk): ¿Cuánto a mi cama? O cerca de mi cama. | How much to my bed? Or near my bed.
+[high]
+p_surfo (drunk): Amiga. No. Eso es un montón de soles. Son un montón. | Friend. No. That's a lot of soles. That's so many.
+[deal]
+p_surfo (drunk): ¡Ya! Eres la mejor. Eres mi mejor amiga. | Yes! You're the best. You're my best friend.
+[no]
+p_surfo (drunk): Todo bien. Duermo en la arena. La arena me conoce. | It's all good. I'll sleep on the sand. The sand knows me.
+[chat]
+p_surfo (drunk): ¿Tú has visto el mar de noche? Yo tampoco. No se ve. Pero está. Eso es confianza. | Have you ever seen the sea at night? Me neither. You can't. But it's there. That's trust.
+p_surfo (drunk): Le escribí a mi ex. Le puse: hola. Y después le mandé la foto de un perro. No es mi perro. | I texted my ex. I wrote: hi. And then I sent a picture of a dog. It's not my dog.
+p_surfo (drunk): Estoy bien, ah. Estoy súper bien. Una consulta: ¿la calle siempre se mueve? | I'm fine, eh. I'm super fine. Quick question: does the street always move?
+[sick]
+p_surfo (queasy): Amiga. Las curvas. Con cariño. Por favor. | Friend. The corners. With love. Please.
+[puke]
+p_surfo (ashamed): Perdón. Perdón. Perdón, taxi. | Sorry. Sorry. Sorry, taxi.
+maca (resigned): Ventana, amigo. La próxima, ventana. | Window, my friend. Next time, window.
+[fast]
+p_surfo (queasy): Uuuh. La ola. La ola viene por dentro. | Oooh. The wave. The wave's coming from inside.
+[crash]
+p_surfo (drunk): ¿Ya llegamos? | Are we there yet?
+[bye]
+p_surfo (drunk): Te quiero, amiga. No me acuerdo de tu nombre. Te quiero. | I love you, friend. I can't remember your name. I love you.
+p_surfo (drunk): ¡Mi casa! Esa no. La de al lado. ¡Mi casa! | My house! Not that one. The one next to it. My house!
+[bad]
+p_surfo (queasy): Me bajo. El piso. Quiero el piso. | I'm getting out. The ground. I want the ground.
+
+## tx_gringa
+[hi]
+p_gringa (cheerful): Buenas noches. Yo quiero ir aquí. ¿Es aquí? Aquí. | Good evening. I want to go here. Is it here? Here.
+[ask]
+p_gringa (polite): Perdón, ¿cuánto cuesta para ir aquí? | Excuse me, how much it costs to go here?
+[high]
+p_gringa (firm): Mi guía dice que la mitad. Mi guía es muy estricta. | My guidebook says half. My guidebook is very strict.
+[deal]
+p_gringa (cheerful): De acuerdo. Mi guía está contenta. | Agreed. My guidebook is happy.
+[no]
+p_gringa (cheerful): No, gracias. Voy a caminar y perderme. También está en la guía. | No, thank you. I will walk and get lost. That is also in the book.
+[chat]
+p_gringa (amazed): Ayer comí un pescado que estaba crudo, picante y frío. Lloré. Pedí otro. | Yesterday I ate a fish that was raw, spicy and cold. I cried. I ordered another.
+p_gringa (confused): Me dijeron que en Lima nunca llueve. Entonces, ¿qué es esto que moja mi cara desde el lunes? | They told me in Lima it never rains. Then what is this thing that wets my face since Monday?
+p_gringa (confused): ¿Por qué todos tocan la bocina? ¿Es para saludar? | Why does everybody honk? Is it to say hello?
+[sea]
+p_gringa (hopeful): ¿Podemos ir por el mar, por favor? Quiero ver a los hombres que vuelan. | Can we go along the sea, please? I want to see the men who fly.
+p_gringa (awed): Oh. Es enorme. ¿Y ustedes viven al lado de esto y miran el teléfono? | Oh. It's enormous. And you people live next to this and look at your phones?
+[fast]
+p_gringa (nervous): En mi país esto es ilegal. ¡Pero es interesante! | In my country this is illegal. But it is interesting!
+[crash]
+p_gringa (doubtful): ¿Eso fue normal? | Was that normal?
+[bye]
+p_gringa (cheerful): Gracias. Voy a escribir sobre usted en mi diario. Voy a escribir: sobreviví. | Thank you. I will write about you in my diary. I will write: I survived.
+p_gringa (warm): Muchas gracias. Le doy una propina y un chocolate. | Many thanks. I give you a tip and a chocolate.
+[bad]
+p_gringa (firm): No, gracias. No más. Gracias. No. | No, thank you. No more. Thank you. No.
+
+## tx_maca
+[aha]
+maca (dry): Le creo. En este trabajo uno cree de todo. | I believe you. In this job you believe anything.
+maca (warm): Viejito está de acuerdo. Cuando suena así es que está de acuerdo. | Viejito agrees. When he makes that noise it means he agrees.
+maca (dry): Algún día escribo un libro. Nadie me lo va a creer. | Some day I'll write a book. Nobody will believe it.
+maca (teasing): Yo solo manejo. Pero opino lo mismo. | I just drive. But I think the same.
+maca (soft): Uno carga con cada cosa. | The things people carry around.
+maca (dry): Mire usted. | You don't say.
+[garua]
+maca (amused): Garúa. No es lluvia. Es Lima respirándole encima. | Garúa. It isn't rain. It's Lima breathing on you.
+[horn]
+maca (dry): También. | Also.
+[idle]
+maca (tired): La hora en que la gente dice la verdad o canta. | The hour when people tell the truth or sing.
+maca (warm): Vamos, Viejito. Una más y dormimos. Es mentira, pero vamos. | Come on, Viejito. One more and we sleep. It's a lie, but come on.
+maca (dry): Si nadie levanta la mano, la levanto yo. | If nobody raises a hand, I'll raise mine.
+maca (thoughtful): Cien soles. Con cien soles desayuna bien hasta el carro. | A hundred soles. With a hundred soles even the car gets a decent breakfast.
+maca (soft): Los semáforos también se aburren. | Traffic lights get bored too.
+[five]
+maca (smiling): Cinco estrellas. Ni en el colegio. | Five stars. Not even at school.
+[one]
+maca (dry): Una estrella. Alumbra igual. | One star. It still shines.
+
+// ---------------------------------------------------------------- night taxi: the ones who come back. <name>_<episode>: in, way, out, late …
+## tr_meche
+[complain]
+meche (alarmed): ¡La olla, hijita, la olla! | The pot, dear, the pot!
+meche (annoyed): Si corre así, llegamos con puré. | If you drive like that we'll arrive with mash.
+[1_in]
+meche (cheerful): Al mercado, hijita, que el maíz no espera. Y suavecito, que la olla va llena. | To the market, dear, corn waits for nobody. And gently, the pot is full.
+[1_way]
+meche (warm): Treinta años haciendo tamales. ¿Sabes a qué hora se levanta un tamal? A la una. El tamal duerme menos que un presidente. | Thirty years making tamales. Do you know what time a tamal gets up? At one. A tamal sleeps less than a president.
+maca (amused): ¿Y usted cuándo duerme? | And when do you sleep?
+meche (calm): Los domingos. A veces. | On Sundays. Sometimes.
+meche (exasperated): Mi hijo quiere venderlos por el celular. Tamal deconstruido, dice. ¡Deconstruido! Treinta años armándolos y él me los quiere desarmar. | My son wants to sell them through the phone. Deconstructed tamal, he says. Deconstructed! Thirty years putting them together and he wants to take them apart.
+[1_out]
+meche (warm): Aquí nomás. Toma, de pollo. Y no me digas que no, que me ofendo en dos idiomas. | Right here. Take this, chicken. And don't say no, I can be offended in two languages.
+[2_in]
+meche (dry): ¿Te acuerdas de mi hijo? Abrió. En una cochera. Con focos colgando, como si no alcanzara para pantallas. | Remember my son? He opened. In a garage. With bare bulbs hanging down, as if he couldn't afford lampshades.
+[2_way]
+meche (incredulous): Me senté en una jaba de cerveza. Y me trajo el tamal en una pizarra. ¡En una pizarra! Como en el colegio. | I sat on a beer crate. And he brought me the tamal on a slate. On a slate! Like at school.
+maca (amused): ¿Y? | And?
+meche (annoyed): Estaba bueno. Estaba buenazo. Eso es lo que me molesta. | It was good. It was really good. That's what bothers me.
+maca (soft): ¿Se lo dijo? | Did you tell him?
+meche (outraged): ¿Estás loca? Le dije que le faltaba ají. | Are you crazy? I told him it needed more chilli.
+[2_out]
+meche (thoughtful): Le faltaba ají, ¿no? Dime que sí, aunque no hayas probado. | It did need more chilli, right? Say yes, even if you haven't tried it.
+maca (warm): Le faltaba ají. | It needed more chilli.
+[3_in]
+meche (proud): Hoy vamos los dos. Yo pongo la masa, él pone los focos. | Today it's the two of us. I bring the dough, he brings the bulbs.
+[3_way]
+meche (moved): En el letrero dice: Meche e hijo. Primero yo. Le quedó torcido. Ni se te ocurra decírselo. | The sign says: Meche and son. Me first. He hung it crooked. Don't you dare tell him.
+maca (warm): Torcido se ve mejor. Parece que se ríe. | It looks better crooked. As if it were laughing.
+meche (amused): Eso le voy a decir. Que se ríe. | That's what I'll tell him. That it's laughing.
+[3_out]
+meche (warm): Tú entras por la puerta de atrás, a la hora que sea. Las que me han traído de noche no pagan. | You come in by the back door, whatever the hour. The ones who drove me at night don't pay.
+
+## tr_ulises
+[1_in]
+ulises (quiet): Buenas noches. No voy a ningún sitio. ¿Eso cuánto cuesta? | Good evening. I'm not going anywhere. How much is that?
+maca (dry): Depende. ¿Ida y vuelta? | Depends. Return ticket?
+ulises (calm): Por el malecón. Donde se vea el agua. Despacio. | Along the seafront. Where you can see the water. Slowly.
+[1_way]
+ulises (quiet): Desde que se fue Carla, la cama hace ruido. No es la cama. Es que antes no la escuchaba. | Since Carla left, the bed makes a noise. It isn't the bed. I just never used to hear it.
+ulises (thoughtful): Cuento olas. Voy por once mil. | I count waves. I'm at eleven thousand.
+maca (soft): ¿Y funciona? | Does it work?
+ulises (dry): No. Pero ya sé cuántas son. | No. But now I know how many there are.
+[1_back]
+ulises (calm): Ya. Con eso me alcanza. Lléveme de vuelta, por favor. Adonde me recogió. | There. That'll do me. Take me back, please. Where you picked me up.
+[1_out]
+ulises (warm): Gracias. Ha sido el mejor ningún sitio de la semana. | Thank you. That was the best nowhere of the week.
+[2_in]
+ulises (hopeful): Otra vez usted. Qué suerte. Iba a pedir ningún sitio, pero hoy tengo uno. | You again. What luck. I was going to ask for nowhere, but today I've got a somewhere.
+[2_way]
+ulises (quiet): Hay una señora en una banca, por el faro. Tampoco duerme. Llevamos tres noches sin dormir juntos. | There's a lady on a bench, by the lighthouse. She doesn't sleep either. We've spent three nights not sleeping together.
+ulises (embarrassed): Quiero decir, en la misma banca. Cada uno en su punta. | I mean, on the same bench. Each at our own end.
+maca (amused): ¿Cómo se llama? | What's her name?
+ulises (nervous): No le he preguntado. Da miedo que se acabe. | I haven't asked. I'm afraid it would end.
+maca (warm): Pregúntele. | Ask her.
+[2_out]
+ulises (nervous): ¿Y si se llama Carla? | What if her name is Carla?
+maca (soft): Entonces se ríen los dos, y listo. | Then you both laugh, and that's that.
+[3_in]
+ulises (whispering): Buenas noches. Ella es Ofelia. | Good evening. This is Ofelia.
+ofelia (sleepy): A ningún sitio, por favor. Nos han hablado muy bien. | To nowhere, please. We've heard wonderful things about it.
+[3_asleep]
+maca (whispering): Se durmieron. Los dos. Viejito, ni una tos. | They're asleep. Both of them. Viejito, not one cough.
+maca (whispering): Una hora sin dormir y ya te sientes viuda. Estos llevan un año. Despacito. | One bad night and you feel like a widow. These two have had a year of them. Nice and slow.
+maca (whispering): Todo Lima tocando bocina y ustedes nada. Así, así. | All of Lima honking and not a peep from you two. That's it.
+[3_wake]
+ulises (sleepy): ¿Qué? No, no. Estaba contando. | What? No, no. I was counting.
+ofelia (sleepy): Un bache. Sigue, sigue. | A pothole. Go on, go on.
+[3_out]
+maca (whispering): Señor Ulises. Señora Ofelia. Llegamos a ningún sitio. | Mister Ulises. Miss Ofelia. We've arrived nowhere.
+ulises (sleepy): ¿Me dormí? | Did I fall asleep?
+maca (warm): Como un tronco. | Like a log.
+ulises (moved): Me dormí. ¡Ofelia, me dormí! | I slept. Ofelia, I slept!
+ofelia (warm): Yo también. Y roncas. Qué alivio, pensé que era el taxi. | Me too. And you snore. What a relief, I thought it was the taxi.
+[3_awake]
+ulises (calm): Casi. Esta vez casi. Ofelia ya cerraba un ojo. | Almost. This time, almost. Ofelia already had one eye closed.
+ofelia (amused): El otro lo tenía en el camino, señorita. | The other one was on the road, miss.
+
+## tr_julia
+[complain]
+julia (shouting): ¡Eso no era un bache, eso era un quirófano! | That wasn't a pothole, that was an operating theatre!
+julia (hurried): ¡Más rápido no significa contra el poste! | Faster doesn't mean into the lamp post!
+[1_in]
+julia (hurried): Rápido, por favor. Tercer piso, sin ascensor. Un señor se cayó cargando un piano. | Quick, please. Third floor, no lift. A man fell carrying a piano.
+[1_way]
+julia (hurried): ¿Alguna vez ha llevado un piano en taxi? | Have you ever taken a piano in a taxi?
+maca (alarmed): En este, ninguno. | In this one, none.
+julia (dry): Todavía. | Not yet.
+[1_out]
+julia (glad): ¡Justo! El señor me va a preguntar quién me trajo. ¿Cómo se llama? | Just in time! He's going to ask who brought me. What's your name?
+maca (proud): Macarena. | Macarena.
+julia (doubtful): Como la canción. Le voy a pedir que la toque. | Like the song. I'll ask him to play it.
+[1_late]
+julia (calm): Llegué tarde. Ya se lo llevaron. Al señor, digo. Al piano no lo mueve nadie. | I'm late. They've already taken him away. The man, I mean. Nobody's moving that piano.
+[2_in]
+julia (tired): A mi casa. Catorce horas. Seis fracturas y un camillero que se desmayó. | Home. Fourteen hours. Six fractures and a stretcher bearer who fainted.
+[2_way]
+julia (tired): Y justo era el que nos ayudaba a levantar a los demás. | And he was the one helping us lift everybody else.
+julia (warm): ¿Se acuerda del tercer piso? El pianista quiere dedicarle un concierto. | Remember the third floor? The pianist wants to dedicate a concert to you.
+maca (moved): ¿Me está tomando el pelo? | Are you pulling my leg?
+julia (warm): Le falta una mano sana. Con la otra ya toca la bocina como usted. | He's got one good hand. He can already honk a horn just like you.
+[2_out]
+julia (sleepy): Si me duermo en la escalera, no me despierte. | If I fall asleep on the stairs, don't wake me.
+[3_in]
+julia (straining): A la clínica. Rápido. Ahora sí soy yo. | To the clinic. Fast. This time it is me.
+maca (panicked): ¿Cómo que usted? | What do you mean, you?
+julia (straining): ¡El tobillo! Me resbalé bajando las escaleras de guardia. ¡Arranque! | My ankle! I slipped on the stairs on shift. Drive!
+[3_way]
+julia (straining): Tranquila. Yo sé cómo es esto. Yo sé perfectamente cómo es esto. | It's all right. I know how this works. I know exactly how this works.
+julia (shouting): ¡No sabía nada! | I knew nothing!
+maca (alarmed): ¡Respire! | Breathe!
+julia (shouting): ¡Eso lo digo yo! | That's my line!
+[3_out]
+maca (shouting): ¡Una camilla! ¡Acá, rápido! | A stretcher! Over here, quick!
+julia (straining): Dígales que me caí en una emergencia. No en la cola del café. | Tell them it happened on a call. Not in the queue for coffee.
+[3_late]
+julia (breathless): Pare aquí. Ahí viene la ambulancia. Ponga las luces. He hecho este cambio mil veces. | Stop here. There's the ambulance. Put your hazards on. I've done this transfer a thousand times.
+maca (panicked): ¡Yo no! | I haven't!
+julia (laughing): El camillero ya está de pie. ¡Por fin nos toca al revés! | The stretcher bearer's back on his feet. Finally, it's my turn to lie down!
+
+## tr_abel
+[complain]
+abel (panicked): ¡Eso era una nota! ¡Le saltó una nota! | That was a note! A note just came loose!
+abel (nervous): Sin brusquedad. Es de mil novecientos doce. | No sudden movements. It's from nineteen twelve.
+[1_in]
+abel (nervous): Buenas. El maletín va conmigo. No lo mire. No frene fuerte. Buenas. | Evening. The case stays with me. Don't look at it. Don't brake hard. Evening.
+[1_way]
+maca (uneasy): Señor. Su maletín hace tic tac. | Sir. Your case is ticking.
+abel (nervous): Ya sé. | I know.
+maca (uneasy): ¿Y cuándo deja de hacer tic tac? | And when does it stop ticking?
+abel (nervous): Cuando se malogra. O a las en punto. | When it breaks. Or on the hour.
+[1_cuckoo]
+maca (shouting): ¡Santo cielo! | Good heavens!
+abel (relieved): ¡Cantó! ¡Cantó solo! Es un cucú alemán. Llevaba once años mudo. Soy relojero, señorita. ¿Usted qué pensó? | It sang! It sang by itself! It's a German cuckoo clock. It had been silent for eleven years. I'm a clockmaker, miss. What did you think?
+maca (dry): Nada. Que era relojero. | Nothing. That you were a clockmaker.
+[1_out]
+abel (warm): Entero. Maneja usted como relojera. | In one piece. You drive like a clockmaker.
+[2_in]
+abel (cheerful): Hoy es un carillón. De viuda. Digo, de una viuda. La señora Amparo. | Today it's a chiming clock. A widow's. I mean, it belongs to a widow. Señora Amparo.
+[2_way]
+abel (confused): Se lo arreglé en marzo. En abril. En mayo. Se malogra cada vez que lo arreglo. | I fixed it in March. In April. In May. It breaks every time I fix it.
+maca (teasing): ¿No será que ella lo malogra? | Could it be that she breaks it?
+abel (confused): ¿Y para qué haría eso? | And why would she do that?
+maca (teasing): Señor Abel. | Mister Abel.
+abel (realizing): Ah. | Oh.
+[2_out]
+abel (panicked): Dé otra vuelta, por favor. No. No. Ya. Me bajo. Me estoy bajando. | Go around again, please. No. No. Okay. I'm getting out. I'm getting out now.
+[3_in]
+abel (nervous): Hoy no llevo herramientas. Por primera vez en doce años. Siento que voy desnudo. | No tools today. For the first time in twelve years. I feel naked.
+[3_way]
+maca (warm): ¿Y si se malogra el reloj? | What if the clock breaks?
+abel (calm): Que se malogre. Está parado en la hora en que la conocí. Resulta que lo hace a propósito. El reloj, no. Ella. | Let it break. It's stopped at the time I met her. Turns out it's on purpose. Not the clock. Her.
+abel (nervous): ¿Se ve bien la corbata? | Does the tie look all right?
+maca (soft): Se ve puntual. | It looks punctual.
+[3_out]
+abel (charming): Quédese con el vuelto. Quédese con la hora, también. Hoy no la necesito. | Keep the change. Keep the time, too. I don't need it today.
+
+## tr_baltazar
+[1_in]
+baltazar (dignified): Buenas noches, señorita. Al cine Marabú. Función de trasnoche. Mi esposa me espera en la boletería. | Good evening, miss. To the Marabú cinema. The midnight show. My wife is waiting for me at the box office.
+[1_way]
+baltazar (nostalgic): Antes por acá pasaba el tranvía. Uno le hacía adiós y el tranvía le contestaba. | The tram used to come through here. You waved at it, and the tram waved back.
+baltazar (warm): Ella lleva abrigo azul. Siempre llega antes. Dice que es para verme llegar. | She wears a blue coat. She's always early. She says it's so she can see me arrive.
+maca (careful): Señor. El cine Marabú es una farmacia. | Sir. The Marabú cinema is a pharmacy.
+baltazar (calm): Hoy sí. Mañana quién sabe. | Today it is. Tomorrow, who knows.
+[1_out]
+maca (uneasy): Llegamos, señor. ¿Señor? | Here we are, sir. Sir?
+maca (shaken): Un billete de mil intis. Del ochenta y seis. Ya, Maca. Duerme más. | A thousand-inti note. From eighty-six. Right, Maca. Get more sleep.
+[2_in]
+carmen (worried): Buenas noches. Estoy buscando a mi papá. Setenta y ocho años, sombrero, muy educado. Se nos escapa. | Good evening. I'm looking for my father. Seventy-eight, hat, very polite. He keeps getting away from us.
+[2_way]
+maca (alarmed): ¿Toma taxis? | Does he take taxis?
+carmen (tired): Todos. Y se baja en los semáforos. Tiene unas piernas ese señor. | All of them. And he gets out at traffic lights. The legs that man has on him.
+maca (relieved): Yo pensé que era un fantasma. | I thought he was a ghost.
+carmen (soft): Él también. Algunos días. | So does he. Some days.
+carmen (nostalgic): Mi mamá vendía entradas en ese cine. Azul el abrigo, azul la taquilla. Murió hace nueve años y él sigue llegando a la hora. | My mother sold tickets at that cinema. Blue coat, blue booth. She died nine years ago and he still gets there on time.
+[2_out]
+baltazar (glad): ¡Carmencita! ¿Tú también vienes a la trasnoche? | Carmencita! Are you here for the midnight show too?
+carmen (moved): Sí, papá. Pero ya está todo vendido. Mejor mañana. | Yes, dad. But it's sold out. Better tomorrow.
+baltazar (calm): Entonces era buena. | Then it must be a good one.
+[3_in]
+baltazar (dignified): Al cine, señorita. | To the cinema, miss.
+carmen (warm): Al cine, papá. | To the cinema, dad.
+[3_way]
+maca (warm): ¿Y qué dan? | What's on?
+carmen (soft): La misma de su primera cita. Encontré la copia en un sótano. Me costó la refrigeradora. | The same one as on their first date. I found a print in a basement. It cost me my fridge.
+baltazar (doubtful): ¿Y Elena? | And Elena?
+carmen (soft): Ya entró, papá. Nos está guardando sitio. | She's already inside, dad. She's saving our seats.
+baltazar (moved): Siempre llega antes. | She's always early.
+[3_out]
+baltazar (warm): ¿No viene, señorita? Sobra una entrada. | Aren't you coming, miss? There's a ticket to spare.
+maca (moved): La próxima, don Baltazar. | Next time, Don Baltazar.
+baltazar (dignified): Con próxima o sin próxima, hijita, llegue temprano. | Next time or no next time, dear, get there early.
+
+## tr_fefa
+[complain]
+fefa (alarmed): ¡O sea, hola! ¡Hay una persona atrás! | Like, hello! There is a person back here!
+fefa (outraged): Mi masajista tiene más cuidado, y eso que me odia. | My masseuse is more careful, and she hates me.
+[1_in]
+fefa (doubtful): Hola. ¿Tú eres el taxi? O sea, ¿tú eres? | Hi. Are you the taxi? I mean, are you it?
+maca (dry): Yo manejo. El taxi es él. | I drive. He's the taxi.
+fefa (upset): Mi chofer renunció. Por carta. ¿Quién escribe cartas? | My driver quit. By letter. Who writes letters?
+[1_way]
+fefa (confused): ¿Y el agua? En los otros autos hay agua. Y mentitas. | Where's the water? Other cars have water. And little mints.
+maca (dry): Hay una ventana. | There's a window.
+fefa (thoughtful): Qué vintage. | How vintage.
+fefa (amazed): ¿Siempre vibra así? Es como un masaje. En mi spa cobran doscientos soles por esto. | Does it always vibrate like this? It's like a massage. My spa charges two hundred soles for this.
+[1_out]
+fefa (surprised): ¿Se paga? Ah, se paga. Claro. Nunca lo había visto hacer. | One pays? Oh, one pays. Of course. I'd never seen it done.
+[2_in]
+fefa (tired): Hola. Sí, soy yo. Estas bolsas son todas mis carteras. Las estoy vendiendo. | Hi. Yes, it's me. These bags are all my handbags. I'm selling them.
+[2_way]
+fefa (upset): A mi esposo lo están investigando. Trabajaba con Renzo Balarezo. O para. Nunca entendí la preposición. | My husband is under investigation. He worked with Renzo Balarezo. Or for. I never understood the preposition.
+fefa (amazed): ¿Sabes qué descubrí? Que la luz se paga. Todos los meses. | You know what I found out? You have to pay for electricity. Every month.
+maca (dry): Es una costumbre fea. | It's a nasty habit.
+fefa (sincere): ¿Cuánto se gana en esto? En serio te pregunto. | How much do you make doing this? I'm asking seriously.
+maca (sincere): Poco. Pero nadie te renuncia por carta. | Not much. But nobody quits on you by letter.
+[2_out]
+fefa (thoughtful): Tengo un carro parado y no sé hacer nada. ¿Con eso alcanza? | I've got a car standing idle and I don't know how to do anything. Is that enough?
+maca (warm): Con eso empecé yo. | That's what I started with.
+[3_in]
+fefa (cheerful): ¡Colega! Se me murió la batería. Cuatro punto nueve estrellas, ¿tú? | Colleague! My battery died. Four point nine stars, you?
+maca (dry): Yo tengo paciencia. | I've got patience.
+[3_way]
+fefa (proud): Es que yo doy agua. Y mentitas. | It's because I give them water. And mints.
+fefa (moved): El otro día subió mi chofer. El de la carta. Me dio cinco estrellas. Lloré en plena Larco. | The other day my driver got in. The one with the letter. He gave me five stars. I cried right there on Larco.
+fefa (sincere): ¿Sabes qué extraño de antes? Pensé que mucho. Extraño el sofá. | Know what I miss from before? I thought it'd be a lot. I miss the sofa.
+[3_out]
+fefa (warm): Toma. Mentitas. Entre colegas no se cobra, pero igual te pago, que ya sé hacerlo. | Here. Mints. Colleagues don't charge each other, but I'm paying anyway, now that I know how.
+
+## tr_dani
+[complain]
+dani (annoyed): ¿Podemos pelear sin morirnos, por favor? | Can we fight without dying, please?
+[1_in]
+dani (furious): Yo voy a mi casa. Él que se baje donde quiera. | I'm going home. He can get out wherever he likes.
+joaco (hurt): Dani, no seas así. | Dani, don't be like that.
+[1_way]
+dani (cold): Señorita, dígale que no le estoy hablando. | Miss, tell him I'm not talking to him.
+maca (deadpan): Dice que no te está hablando. | She says she's not talking to you.
+joaco (defensive): Dígale que fue un like. ¡Un like! | Tell her it was a like. One like!
+maca (deadpan): Dice que fue un like. | He says it was a like.
+dani (outraged): ¡A las tres de la mañana! ¿Quién da like a las tres de la mañana? | At three in the morning! Who hits like at three in the morning?
+joaco (broken): Ya. Pare, por favor. Me bajo acá. | Fine. Stop, please. I'll get out here.
+[1_stay]
+maca (firm): Acá no se puede parar. Así que tienen hasta la próxima cuadra para decirse algo útil. | I can't stop here. So you've got one block to say something useful to each other.
+joaco (sincere): Me quedé mirando tu foto. La otra me apareció después. Se me fue el dedo. Yo estaba en tu foto. | I was looking at your picture. The other one popped up after. My thumb slipped. I was on your picture.
+dani (hurt): ¿Cuál foto? | Which picture?
+joaco (shy): La del ceviche. Donde te ríes con la boca llena. | The one with the ceviche. Where you're laughing with your mouth full.
+dani (soft): Borra esa foto. | Delete that picture.
+joaco (warm): Nunca. | Never.
+[1_go]
+dani (sad): ¿Se está yendo? | Is he walking away?
+maca (soft): Está parado ahí. No sabe para qué lado queda su casa. | He's just standing there. He doesn't know which way home is.
+dani (sad): Siga. Siga nomás. | Go on. Just go on.
+[1_out]
+dani (shy): Gracias. Perdón por la función. | Thanks. Sorry about the show.
+maca (dry): Las he visto peores. En el cine cobran. | I've seen worse. At the cinema they charge you.
+[2_in]
+dani (happy): ¡Es ella! ¡Le dije que era ella! ¿Se acuerda? | It's her! I told you it was her! Do you remember us?
+joaco (cheerful): El like. | The like.
+[2_way]
+dani (hopeful): Vamos a ver un departamento. Con vista a algo. | We're going to look at a flat. With a view of something.
+joaco (realizing): La foto dice vista parcial al mar. Parcial es que te subes a la cocina. | The ad says partial sea view. Partial means you climb on the cooker.
+dani (worried): ¿No seremos muy jóvenes? | Aren't we too young?
+maca (dry): Para el alquiler, sí. Para lo otro, uno nunca sabe. | For the rent, yes. For the other thing, you never know.
+[2_beach_in]
+dani (worried): A la playa, por favor. Se fue a correr olas. A esta hora. ¿Quién corre olas a esta hora? | To the beach, please. He's gone surfing. At this hour. Who goes surfing at this hour?
+maca (soft): El que se arrepiente. | Somebody who's sorry.
+[2_beach_way]
+dani (soft): Vi su historial. Fue un segundo, el like ese. Antes de eso, cuarenta minutos en mi perfil. | I saw his history. That like was one second. Before that, forty minutes on my profile.
+dani (nervous): ¿Qué le digo? | What do I tell him?
+maca (warm): Que salga del agua. Lo demás viene solo. | To get out of the water. The rest comes by itself.
+[2_out]
+dani (happy): Si nos lo dan, está invitada. Va a haber una silla. Una. | If we get it, you're invited. There'll be a chair. One.
+[2_beach_out]
+dani (glad): ¡Ahí está! ¡Joaquín! ¡Sal del agua, idiota! | There he is! Joaquín! Get out of the water, you idiot!
+
+## tr_pirulin
+[complain]
+pirulin (gruff): Señorita. Los globos. | Miss. The balloons.
+[1_in]
+pirulin (gruff): Buenas. Si alguien se ríe, me bajo. | Evening. If anybody laughs, I'm getting out.
+maca (deadpan): Nadie se ríe. | Nobody's laughing.
+[1_way]
+pirulin (weary): Vengo de un cumpleaños. El abuelo me pateó la canilla. Ochenta años. Buena técnica. | I'm coming from a birthday party. Grandpa kicked me in the shin. Eighty years old. Good technique.
+pirulin (gruff): ¿Sabe lo que es tener voz de sicario y vivir de inflar globos? | Do you know what it's like to have a hit man's voice and blow up balloons for a living?
+maca (soft): ¿Y por qué payaso? | So why a clown?
+pirulin (tender): Mi hermanito no se reía. Ahora es contador. Tampoco se ríe. Pero ya había empezado. | My little brother never laughed. He's an accountant now. He still doesn't. But I'd already started.
+[1_out]
+pirulin (gruff): Tome. Es un perro. Yo quería hacer un caballo. Todo me sale perro. | Here. It's a dog. I was going for a horse. Everything I make comes out a dog.
+[2_in]
+pirulin (solemn): A la iglesia. A un velorio. | To the church. To a wake.
+maca (doubtful): ¿Vestido así? | Dressed like that?
+[2_way]
+pirulin (tender): El difunto lo pidió. Don Cucho. Una vez me equivoqué de piso y le hice el show a él. Noventa años. Solo, en pijama. | The deceased asked for it. Don Cucho. Once I got the wrong floor and did the whole show for him. Ninety years old. Alone, in his pyjamas.
+pirulin (tender): Se rió tanto que me pidió fecha para la próxima. | He laughed so much that he asked me for a date for the next one.
+maca (soft): ¿Qué fecha? | What date?
+pirulin (quiet): Esta. | This one.
+[2_out]
+pirulin (solemn): ¿Estoy bien? | Do I look all right?
+maca (soft): Tiene la nariz chueca. | Your nose is crooked.
+pirulin (tender): Así la tenía él. | So was his.
+
+## tr_nancy
+[1_in]
+nancy (tired): A Surquillo. Vengo de limpiar quince pisos, así que si me duermo no es confianza, es física. | To Surquillo. I've just cleaned fifteen floors, so if I fall asleep it isn't trust, it's physics.
+[1_way]
+nancy (dry): En el quince no botan papel. Lo pican. Y después me piden que barra la nieve. | On fifteen they don't throw paper away. They shred it. And then they ask me to sweep up the snow.
+maca (careful): ¿Quién pica papel? | Who shreds paper?
+nancy (dry): El señor de la vista al mar. Muy educado. En seis años nunca me ha mirado. | The gentleman with the sea view. Very polite. In six years he has never looked at me.
+nancy (firm): ¿Sabe qué le digo al vidrio cuando lo limpio? Que no es suyo. Que el mar tampoco. | Know what I tell the window when I clean it? That it isn't his. And neither is the sea.
+[1_out]
+nancy (warm): Aquí, donde está la luz prendida. Esa es mi hija, que estudia. Yo limpio pisos para que ella no tenga que mirar al suelo. | Here, where the light's on. That's my daughter, studying. I clean floors so she won't have to look at the ground.
+[2_in]
+nancy (cheerful): ¿Se acuerda de mí? Quince pisos. Ahora son tres. Limpio en la radio. | Remember me? Fifteen floors. Now it's three. I clean at the radio station.
+[2_way]
+nancy (amused): A don Hernando le canto los errores mientras barro. Hoy dijo «haiga». Lo miré con la escoba. | I sing out Don Hernando's mistakes while I sweep. Today his grammar slipped. I gave him a look, with the broom.
+nancy (soft): La noche que hablaron del cerro, apagué la aspiradora. En todo el edificio se escuchaba esa voz. Me senté en la escalera y no terminé el segundo piso. | The night they talked about the cliff, I switched off the vacuum. You could hear that voice all over the building. I sat down on the stairs and never finished the second floor.
+nancy (proud): Es el único piso sucio del que estoy orgullosa. | It's the only dirty floor I'm proud of.
+[2_out]
+nancy (warm): Mi hija ingresó. Ingeniería. Dice que va a revisar cerros. | My daughter got into university. Engineering. She says she's going to inspect cliffs.
+
+## tr_ismael
+[1_in]
+ismael (precise): Buenas noches, coma, a Santa Cruz, punto. | Good evening, comma, to Santa Cruz, full stop.
+[1_way]
+ismael (weary): Treinta y cuatro años corrigiendo La Neblina. He visto «haber» por «a ver». En portada. | Thirty-four years correcting La Neblina. I have seen “your” for “you are”. On the front page.
+maca (careful): A ver. | You're joking.
+ismael (moved): Con a. Separado. No sabe lo que significa para mí. | With an apostrophe. You have no idea what that means to me.
+ismael (conspiratorial): En esa esquina hay un letrero que dice «Se bende». Con be larga. Yo no puedo dormir. Pare un minuto. Llevo un plumón. | On that corner there's a sign that says “For Sail”. As in boats. I can't sleep. Stop for a minute. I'm carrying a marker.
+[1_sign]
+maca (nervous): Apúrese, que viene el sereno. | Hurry up, there's a watchman coming.
+ismael (delighted): Ya está. Con uve. Mire qué bonita se ve la calle. | Done. Spelled right. Look how pretty the street is now.
+[1_out]
+ismael (precise): Gracias, señorita. Punto final. No, punto y aparte. | Thank you, miss. The end. No: new paragraph.
+[2_in]
+ismael (sad): Me jubilan. Dicen que ahora la máquina corrige sola. | They're retiring me. They say the machine does the correcting by itself now.
+[2_way]
+ismael (bitter): La máquina cambió «el papa bendijo a los fieles» por «la papa bendijo a los fieles». Salió así. Vendimos el doble. | The machine changed “the Pope blessed the faithful” to “the potato blessed the faithful”. It was printed like that. We sold twice as many.
+maca (laughing): Yo guardé esa portada. | I kept that front page.
+ismael (thoughtful): Una coma es un respiro, señorita. Las máquinas no respiran. Por eso no saben dónde va. | A comma is a breath, miss. Machines don't breathe. That's why they never know where it goes.
+[2_out]
+ismael (dignified): Tenga. El plumón. Usted anda toda la noche por la calle. Corrija lo que pueda. | Here. The marker. You're out on the streets all night. Correct whatever you can.
+
+## tr_luciana
+[1_in]
+luciana (excited): ¡Por fin me dieron el título! | I finally got my degree!
+abuelina (tired): A la casa, por favor. Y si ve un cajero, me avisa. La foto de la graduación me costó un ojo de la cara. | Home, please. Let me know if you see a cash machine. That graduation photo cost a fortune.
+[1_way]
+luciana (amused): ¿Por qué tu taxi suena así? | Why does your taxi sound like that?
+maca (warm): Está tarareando. | It's humming.
+luciana (amused): ¿Y el fotógrafo cómo llega? | How's the photographer getting there?
+abuelina (dry): Con este tráfico, viene a pie. | With this traffic, he comes on foot.
+luciana (worried): ¿Y si no encuentra mi casa? | What if he can't find my house?
+maca (sincere): Yo le doy la dirección. Lo llevo siempre. Se sienta ahí, donde estás tú. | I'll give him the address. I drive him all the time. He sits right there, where you are.
+luciana (awed): ¿Aquí? | Here?
+[1_pay]
+abuelina (embarrassed): Ay, señorita. Me faltan cuatro soles. Compré dos copias más. | Oh, miss. I'm four soles short. I bought two extra prints.
+[1_free]
+maca (warm): Hoy invita la casa. Felicitaciones, doctora. | This one's on the house. Congratulations, doctor.
+[1_charge]
+abuelina (dignified): Tome. Es todo lo que tengo. | Here. That's all I have.
+[1_out]
+luciana (whispering): Gracias. Si te duele una muela, la consulta va por mi cuenta. | Thanks. If you ever get a toothache, the consultation's on me.
+
+## tr_jhon
+[1_in]
+jhon (broken): Siete, causa. Siete goles. No me hables. | Seven, buddy. Seven goals. Don't talk to me.
+[1_way]
+jhon (sad): El séptimo me lo metí yo. | I scored the seventh one myself.
+jhon (doubtful): ¿Tú crees que la pelota me tiene cólera? | Do you think the ball hates me?
+maca (dry): La pelota no. El delantero, un poco. | Not the ball. The striker, a bit.
+jhon (thoughtful): Mi viejo era arquero. Decía que el arquero es el único que puede mirar todo el partido. Yo hoy lo vi completo. Siete veces. | My old man was a goalkeeper. He used to say the keeper's the only one who gets to watch the whole game. Today I saw all of it. Seven times.
+[1_out]
+jhon (sad): Gracias, causa. Mañana entreno. O vendo los guantes. | Thanks, buddy. Tomorrow I train. Or I sell the gloves.
+[2_in]
+jhon (excited): ¡Atajé uno! ¡Hoy atajé uno! Con la cara, pero vale. | I saved one! I saved one today! With my face, but it counts.
+[2_way]
+jhon (excited): Perdimos seis a cero. ¡Seis! ¡Uno menos! | We lost six nil. Six! One fewer!
+jhon (conspiratorial): Te digo un secreto de arquero. No miramos la pelota. Miramos tu pie de apoyo. Adonde apunta, ahí vamos. | I'll tell you a goalkeeper's secret. We don't watch the ball. We watch your standing foot. Wherever it points, that's where we go.
+maca (amused): ¿Y si apunta para otro lado? | And if it points the other way?
+jhon (uneasy): Eso no se lo digas a nadie. | Don't tell anybody that.
+[2_out]
+jhon (proud): Si pasas por la canchita, pregunta por el Gato. Soy yo. El apodo me lo puse hoy. | If you come by the pitch, ask for The Cat. That's me. I gave myself the nickname today.
+
+## tr_contador
+[complain]
+contador (dry): Eso va en la columna de pérdidas. | That goes in the losses column.
+[1_in]
+contador (precise): Al Óvalo, por favor. ¿Cuánto demora? | To the Óvalo, please. How long does it take?
+maca (dry): Doce minutos. | Twelve minutes.
+contador (calm): Yo lo hago en cuatro. | I do it in four.
+[1_way]
+contador (calm): Llevo la contabilidad de la noche. Quién corre, quién paga, quién llora. | I keep the night's books. Who races, who pays, who cries.
+maca (suspicious): ¿Y usted qué hace? | And what do you do?
+contador (precise): Cuadro. Hay cinco circuitos. Yo tengo el tiempo de los cinco. Y la factura del mecánico. | I balance them. There are five circuits. I hold the record on all five. And the mechanic's bill.
+[1_out]
+contador (calm): Cuando quiera, está invitada. Traiga algo más joven que esto. | You're invited, any time. Bring something younger than this.
+maca (firm): Se llama Viejito. | His name is Viejito.
+contador (dry): Se nota. | It shows.
+[2_in]
+contador (calm): Otra vez Viejito. Me han hablado de usted. Los números, quiero decir. | Viejito again. I've been hearing about you. From the numbers, I mean.
+[2_way]
+contador (thoughtful): De día hago declaraciones de impuestos. Trescientas al año. Todos me dicen: lo mínimo. Nadie me ha pedido nunca lo máximo. | By day I do tax returns. Three hundred a year. Everybody tells me: the minimum. Nobody has ever asked me for the maximum.
+contador (quiet): Por eso corro. | That's why I race.
+[2_out]
+contador (warm): Quédese con esto. Es el trazado de la Vía Expresa. Lo dibujé en una boleta. Es deducible. | Keep this. It's the line for the Vía Expresa. I drew it on a receipt. It's deductible.
+
+// ---------------------------------------------------------------- Vuela Vuela: people behind counters and doors
+## dv
+[mozo]
+s_mozo (hurried): Está calentito. No lo inclines, no lo agites y no lo huelas, que te pierdes. | It's hot. Don't tilt it, don't shake it and don't smell it, or we'll lose you.
+s_mozo (friendly): Este va con vela. No la prendas tú. | This one comes with a candle. You're not the one who lights it.
+[cocinero]
+s_cocinero (gruff): Sopa. Si llega la mitad, es que corriste. Si llega entera, es que no existes. | Soup. If half of it gets there, you rushed. If all of it does, you don't exist.
+s_cocinero (firm): Dile que el ají va aparte. Aparte. Que no nos hacemos responsables. | Tell them the chilli is separate. Separate. We take no responsibility.
+[cajera]
+s_cajera (bored): Vuela Vuela. Firma aquí, aquí y aquí. La última no sirve para nada, pero firma. | Vuela Vuela. Sign here, here and here. The last one's useless, but sign it.
+s_cajera (alarmed): Cuidado, que ya va una hoy. Una se cayó en la puerta y todavía la extrañamos. | Careful, we've lost one today. It fell at the door and we still miss it.
+[farma]
+s_farma (serious): Es urgente. Pero no tanto como para pasarse la luz roja. | It's urgent. But not urgent enough to run a red light.
+s_farma (dry): Que no lo mezcle con cerveza. Tú tampoco, por si acaso. | They shouldn't mix it with beer. Nor should you, just in case.
+[joven_ok]
+p_joven (surprised): Gracias. Está hasta caliente. ¿Quién eres? | Thanks. It's actually hot. Who are you?
+[joven_perfect]
+p_joven (amazed): Llegó antes que mi hambre. Respeto. | It got here before my hunger did. Respect.
+[joven_late]
+p_joven (dry): Pedí almuerzo. Esto ya es cena. | I ordered lunch. This is dinner.
+[joven_spilled]
+p_joven (dry): ¿Esto es la sopa o es el empaque? | Is this the soup or the packaging?
+[adulta_ok]
+p_adulta (relieved): Ay, gracias. Hoy no puedo cocinar ni agua. | Oh, thank you. Today I couldn't even cook water.
+[adulta_perfect]
+p_adulta (delighted): ¡Enterito! Voy a decir que lo hice yo. | In one piece! I'm going to say I made it.
+[adulta_late]
+p_adulta (tired): Los chicos ya cenaron pan con pan. | The guys already had bread with bread.
+[adulta_spilled]
+p_adulta (resigned): Bueno. Lo servimos en plato hondo. | Oh well. We'll serve it in a deep dish.
+[vecina_ok]
+p_vecina (conspiratorial): Gracias. ¿Quién más del edificio pidió de ahí? No, no, dime. ¿La del cuarto? | Thank you. Who else in the building ordered from there? No, no, tell me. Fourth floor?
+[vecina_perfect]
+p_vecina (cheerful): ¡Qué rapidez! El de ayer se demoró tanto que le hicimos misa. | So quick! Yesterday's took so long we held a mass for him.
+[vecina_late]
+p_vecina (dry): Pensé que lo estaban pescando. | I thought they were still catching it.
+[vecina_spilled]
+p_vecina (outraged): Mira cómo viene. Parece que lo trajiste rodando. | Look at the state of it. Did you roll it here?
+[abuela_ok]
+p_abuela (sweet): Gracias, corazón. ¿Y tú ya comiste? | Thank you, sweetheart. And have you eaten?
+[abuela_perfect]
+p_abuela (warm): Mira qué derechito viene. Como yo antes. | Look how straight it is. Like me, once.
+[abuela_late]
+p_abuela (calm): No importa, mi amor. A mi edad uno ya sabe esperar. | Never mind, my love. At my age one knows how to wait.
+[abuela_spilled]
+p_abuela (sweet): No te preocupes. Al gato le va a encantar. | Don't worry. The cat will love it.
+[oficina_ok]
+p_oficina (hurried): Un minuto, estoy en llamada. Gracias. ¿Aló? Sí, sigo aquí. | One minute, I'm on a call. Thanks. Hello? Yes, still here.
+[oficina_perfect]
+p_oficina (moved): Esto es lo mejor que va a pasar hoy en esta oficina. | This is the best thing that will happen in this office today.
+[oficina_late]
+p_oficina (resigned): La reunión terminó. El contrato también. | The meeting is over. So is the contract.
+[oficina_spilled]
+p_oficina (dry): Lo paso como gasto de imprenta. | I'll put it down as printing costs.
+[senor_ok]
+p_senor (gruff): ¿Y las cremas? Ah. Ahí están. Bueno. | And the sauces? Ah. There they are. Fine.
+[senor_perfect]
+p_senor (confused): No tengo nada que reclamar. Qué sensación tan rara. | I have nothing to complain about. What a strange feeling.
+[senor_late]
+p_senor (gruff): Cuarenta minutos, decía. ¿De qué reloj? | Forty minutes, it said. By which clock?
+[senor_spilled]
+p_senor (dry): Yo pedí arroz con pollo. Esto es pollo con tragedia. | I ordered rice with chicken. This is chicken with tragedy.
+[pata_ok]
+p_pata (excited): ¡Habla, causa! Justo a tiempo. Bueno, casi. | Hey, buddy! Just in time. Well, almost.
+[pata_perfect]
+p_pata (delighted): Eres el mejor ser humano de esta cuadra. | You're the best human being on this block.
+[pata_late]
+p_pata (broken): Causa, ya me comí las servilletas. | Buddy, I've already eaten the napkins.
+[pata_spilled]
+p_pata (friendly): Tranqui. Igual lo iba a mezclar. | It's cool. I was going to mix it anyway.

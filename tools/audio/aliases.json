@@ -1,0 +1,10 @@
+{
+ "pistol_shot": "gun_pistol", "smg_shot": "gun_smg", "shotgun_shot": "gun_shotgun", "dry_fire": "gun_empty", "casing_drop": "casing",
+ "body_impact": "body_fall", "cloth_move": "cloth", "stun_gun": "stun_gun_loop", "siren": "siren_police", "megaphone": "intercom_buzz",
+ "splash": "splash_small", "engine_start": "starter_i4", "shutter": "camera_shutter", "coin": "coin_drop", "cash_register": "till",
+ "ui_ok": "ui_confirm", "ui_map": "ui_map_open", "ui_pin": "ui_waypoint", "ui_toast": "ui_notify", "ui_phone_open": "ui_open", "ui_key": "phone_tap", "ui_deny": "ui_error", "ui_tick": "ui_wheel_tick",
+ "ui_tide_up": "ui_wanted_up", "ui_tide_down": "ui_wanted_down", "race_count": "ui_count", "race_go": "ui_go", "phone_send": "ui_message_out", "phone_receive": "ui_message_in",
+ "mission_passed": "stinger_passed", "mission_failed": "stinger_failed", "mission_start": "stinger_start", "ui_passed": "stinger_passed", "ui_failed": "stinger_failed",
+ "jump_start": "jump_effort", "jump_run": "jump_effort", "land_hard": "land_concrete", "land_soft": "land_grass", "bird_wings": "bird_takeoff", "horn": "horn_sedan", "crash": "crash_medium", "glass": "glass_break", "explosion": "explosion_near", "rain": "amb_rain", "ocean": "amb_ocean_mid", "door": "door_open", "heli": "heli_loop", "dove": "dove_cuculi",
+ "busker_guitar": "busker_vals", "water_hose": "water_jet_loop", "vario": "vario_climb"
+}

@@ -1,0 +1,66 @@
+/* Lima playbills use the same two inks and cut-paper art as mission posters. */
+#ui .pause .fly:has(.fi:nth-of-type(10)) .fi { padding-block: min(.55rem,.48vh); }
+#ui .pause .fly:has(.fi:nth-of-type(10)) .fi b { font-size: min(calc(4rem * var(--ts)),4.37vh); }
+#ui .playbill { --bill-type:clamp(12px,min(calc(2.25rem * var(--ts)),2.72vh),34px); background:#081719; isolation:isolate; color:var(--sand); }
+.bill-bg { position:absolute; z-index:-1; inset:0; background:linear-gradient(111deg,#132e30 0,#0f2628 38%,transparent 38%),radial-gradient(ellipse at 96% 33%,#203d3c,transparent 67%); }
+.bill-head,.bill-body { position:absolute; left:max(4vw,env(safe-area-inset-left));right:max(4vw,env(safe-area-inset-right));display:flex;align-items:center;gap:3vw; }
+.bill-head { top:4vh;height:13vh; }
+.bill-head > div { margin-right:auto; }
+.bill-head h1 { font:normal min(9rem,8vh)/1 var(--poster);letter-spacing:.012em;text-transform:uppercase; }
+.bill-head small,.bill-hero small {font:bold max(10px,min(1.65rem,1.85vh))/1 var(--text);letter-spacing:.23em;text-transform:uppercase;color:var(--aji);}
+.bill-body { align-items:stretch;top:20vh;bottom:11.8vh; }
+.bill-body aside { display:flex;flex-direction:column;width:34%;min-width:0; }
+#ui .playbill button { font-size:var(--bill-type);font-weight:700;font-stretch:77%;line-height:1.1;text-align:left;color:inherit; }
+#ui .playbill :is(.bill-exit,.bill-return,.bill-studio) { border:1px solid var(--sand3); padding:1.25vh 2.6rem; }
+#ui .bill-exit { display:grid;gap:.6vh; }
+.bill-exit span { font-size:80%; font-weight:500; }
+.bill-list,.bill-rows { overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--sand3) transparent;min-height:0; }
+.bill-list { flex:1; display:flex;flex-flow:column; }
+#ui :is(.bill-series,.bill-chapter) { display:flex;align-items:center;gap:1.28vw;flex:1 0 auto;width:100%;min-height:max(27px,5.48vh);padding:.6vh 1.4vw;border-bottom:1px solid var(--line); }
+.bill-series b,.bill-chapter b { flex:1; }
+.bill-series small,.bill-series span,.bill-chapter small,.bill-chapter i { font-size:80%;font-weight:600;opacity:.78; }
+.bill-chapter i { font-family:var(--press); }
+.bill-series b { font-size:1.28em; }
+#ui .playbill button[aria-pressed=true] { background:var(--sand);color:#102123; }
+#ui .bill-pace { margin-top:2.6vh;display:flex;align-items:center;justify-content:space-between;gap:1vw;padding:1.7vh 1.4vw;border-left:.42rem solid var(--aji);background:#0a191b; }
+#ui .bill-pace b { white-space:nowrap; }
+.bill-detail { min-width:0;flex:1;display:flex;flex-direction:column;gap:1.5vh;background:rgb(0 0 0 / 18%);border-top:.55rem solid var(--aji); }
+.bill-hero { display:flex;align-items:center;gap:2vw;height:17vh;flex-shrink:0;background:#10272a;padding-right:1.7vw; }
+.bill-print { width:30%;height:100%;overflow:hidden;clip-path:polygon(0 0,100% 0,calc(100% - 4vh) 100%,0 100%); }
+.bill-print svg { width:100%;height:100%;object-fit:cover;transform:scale(1.23); }
+.bill-hero h2 { font:normal min(4.55rem,4.68vh)/1.04 var(--poster);text-transform:uppercase;margin-top:.75vh; }
+.bill-hero>div:last-child { flex:1; }
+.bill-rows { margin:0 1.6vw; }
+#ui .bill-chapter { min-height:max(28px,6vh); }
+.bill-detail-copy {padding:0 1.6vw 1.6vh;min-height:0;overflow-y:auto;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:1.12vh; }
+.bill-copy { font:500 min(calc(2.3rem * var(--ts)),2.66vh)/1.22 var(--text);font-stretch:84%; }
+.bill-copy small { display:block;color:var(--aji);margin-top:.6vh; }
+.bill-actions { display:flex;align-items:stretch;gap:1vw; }
+#ui .bill-actions button { padding:1.4vh 1.37vw; }
+#ui .bill-actions .bill-start { background:var(--aji);color:rgb(var(--ink));min-width:46%;display:flex;justify-content:space-between; }
+#ui .bill-start:disabled { opacity:.46;cursor:default; }
+#ui .bill-actions .bill-pin { border:1px solid var(--sand3); }
+#ui .playbill button.foc:not(:disabled) { background:var(--aji);color:rgb(var(--ink));box-shadow:inset .55rem 0 var(--coral); }
+#ui .playbill button.bill-start.foc,#ui .playbill button.bill-start:hover { background:var(--sand); }
+@media (max-aspect-ratio: 6/5) {
+ .bill-head,.bill-body {left:3vw;right:3vw;gap:2vw;}
+ .bill-body { flex-direction:column;top:16vh;bottom:10vh; }
+ .bill-body aside { width:100%; }
+ .bill-head { top:2.2vh;height:11vh; }
+ .bill-head h1 { font-size:min(7vw,7vh); }
+ .bill-list { display:flex;flex-flow:row;overflow:auto;scrollbar-width:thin; }
+ #ui .bill-series { min-width:36vw;white-space:nowrap; }
+ #ui .bill-pace { margin-top:.8vh;padding:.95vh 1.4vw; }
+ .bill-hero {height:11vh;}
+ .bill-hero h2 {font-size:min(5.8vw,4vh);}
+ .bill-copy {font-size:max(12px,min(3.6vw,2.15vh));}
+ #ui .bill-chapter { min-height:max(27px,4.7vh); }
+ .bill-detail { gap:1vh; }
+}
+@media (max-height:500px) and (min-aspect-ratio:6/5) {
+ .bill-hero {height:12vh;}
+ .bill-head small {display:none;}
+ .bill-rows {max-height:25vh;}
+ .bill-copy {font-size:12px;}
+ .bill-detail-copy { flex:1 0 22vh; }
+}

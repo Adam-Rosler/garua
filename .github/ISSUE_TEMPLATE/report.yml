@@ -1,0 +1,41 @@
+name: "Algo falló / Bug report"
+description: "Ayúdame a repetir el problema. Help me reproduce it."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Para seguridad usa el [reporte privado](https://github.com/Adam-Rosler/garua/blob/main/SECURITY.md). See SECURITY.md before reporting a security issue."
+  - type: input
+    id: environment
+    attributes:
+      label: "Dispositivo, navegador y versión / Device, browser and version"
+      placeholder: "iPhone, Safari, iOS …"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "¿Dónde pasó? / Where?"
+      options:
+        - "Ciudad / Desktop city"
+        - "Celular / Lighter edition"
+        - "Rutas / Road trips"
+        - "En línea / Multiplayer"
+        - "Instalación / Build"
+        - "Otro / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "¿Qué hiciste? / Steps"
+      description: "Usa lugares públicos. Omit room codes, tokens, private details and save files."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "¿Qué esperabas y qué pasó? / Expected and actual result"
+    validations:
+      required: true
+

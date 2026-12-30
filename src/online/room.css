@@ -1,0 +1,108 @@
+/* The ticket uses pixels: the phone and desktop UIs run different root scales. */
+#sala, .sala-info {
+  --ink:#092125; --card:#123436; --paper:#fff1d2; --yellow:#ffbd38; --muted:#b5cbc2; --foam:#82e3ce;
+  box-sizing:border-box;color:var(--paper);font:560 16px/1.32 'Garua Text',system-ui,sans-serif;
+  text-align:left;pointer-events:auto;text-transform:none;letter-spacing:0;touch-action:manipulation
+}
+#sala::backdrop{background:#020e13ae}
+#sala{
+  background:var(--ink);max-width:none;padding:0;position:fixed;inset:0;margin:auto;width:min(548px,calc(100vw - 20px));
+  max-height:calc(100dvh - max(26px,env(safe-area-inset-bottom) + env(safe-area-inset-top) + 10px));
+  border:1px solid #78c7b454;border-radius:14px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;box-shadow:0 28px 90px #02171aad;
+  color-scheme:dark;scrollbar-color:#669994 #112b2e;scrollbar-width:thin;user-select:none;-webkit-user-select:none
+}
+#sala *{box-sizing:border-box;text-shadow:none;letter-spacing:inherit;text-transform:none;max-width:100%}
+#sala :is(h2,h3,p){margin:0;padding:0;text-wrap:pretty}
+#sala h2{font:920 clamp(25px,5.6vw,34px)/1.02 'Garua Text',system-ui,sans-serif;letter-spacing:-.045em}
+#sala h3{font:760 18px/1.16 'Garua Text',system-ui,sans-serif;letter-spacing:-.02em}
+#sala small,.sala-info small{color:var(--muted);font:560 14px/1.25 'Garua Text',system-ui,sans-serif}
+#sala .rs-bar,#sala .rs-actions,#sala .rs-row,#sala .rs-tabs,#sala .rs-code,#sala .rs-card{display:flex;align-items:center;gap:9px}
+#sala .rs-bar{padding:18px 21px 16px;background:var(--yellow);color:var(--ink);justify-content:space-between;position:sticky;top:0;z-index:1}
+#sala .rs-bar .rs-close{height:42px;width:42px;min-width:42px;flex:none;border-radius:50%;background:#112b30;color:var(--paper);font:400 27px/1 sans-serif;padding:0}
+#sala .rs-sup,.sala-info .rs-sup{font:830 11px/1.18 'Garua Text',sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 4px}
+#sala .rs-body{padding:18px 21px 19px;display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+#sala :is(button,input),.sala-info button{
+ appearance:none;-webkit-appearance:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+ font:750 15px/1.19 'Garua Text',system-ui,sans-serif;min-height:44px;border-radius:7px;padding:11px 14px;text-align:center;
+ border:1px solid #8bbfb333;color:var(--paper);background:#194448;white-space:normal;touch-action:manipulation;pointer-events:auto;flex:1 1 auto;
+}
+#sala input{cursor:text;width:0;min-width:0;flex:1 1 130px;font:750 17px/1.23 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;background:#112f34;user-select:text;-webkit-user-select:text}
+#sala .rs-code button{flex:0 0 auto}
+#sala button.rs-hot,#sala button[aria-pressed=true]{background:var(--yellow);color:var(--ink)}
+#sala button.rs-alt{background:var(--foam);color:var(--ink)}
+#sala button.rs-quit{color:#ffac8d;border-color:#ff996026;background:#793f3526}
+#sala button:disabled{opacity:.5;cursor:default}
+#sala :is(button,input).foc,#sala :is(input,button):focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+#sala button:active{transform:translateY(1px)}
+@media(hover:hover){#sala button:not(:disabled):hover{filter:brightness(1.13)}}
+#sala .rs-actions{flex-wrap:wrap}
+#sala .rs-tabs{border-bottom:1px solid #a5dbbe28;padding-bottom:12px}
+#sala .rs-tabs button{padding:9px 6px;min-height:40px}
+#sala .rs-row,#sala .rs-card{flex-wrap:wrap;gap:8px;min-height:38px}
+#sala .rs-card{border-left:4px solid var(--foam);background:var(--card);padding:14px;border-radius:6px;gap:10px}
+#sala .rs-card>div{flex:1 1 158px}
+#sala .rs-row>div{flex:1 1 110px;display:grid;gap:2px}
+#sala .rs-row>button{flex:0 0 auto;padding:9px;min-height:40px}
+#sala .rs-score{font:740 16px/1.3 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--yellow)}
+#sala .rs-line{display:flex;align-items:center;gap:8px}
+#sala .rs-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:currentColor;box-shadow:0 0 11px currentColor}
+#sala .rs-private{display:block;color:var(--muted);font-size:14px;line-height:1.36;max-width:53ch}
+#sala .rs-warn{background:#ff9c7820;color:#ffc0a0;padding:10px;border-radius:6px;font-size:15px}
+#sala .rs-cloud{color:var(--foam);font-size:15px;display:none}
+#sala .rs-cloud:not(:empty){display:block}
+#sala .rs-cloud input{display:block;box-sizing:border-box;width:100%;text-transform:none;letter-spacing:0;font-size:16px}
+.sala-info{position:fixed;top:max(15px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:180;pointer-events:none;
+ display:flex;flex-direction:column;align-items:center;gap:7px;width:min(480px,86vw);text-align:center}
+.sala-info>div,.sala-info button{border-radius:6px;background:#082328ec;padding:8px 12px;box-shadow:0 2px 9px #10202449;max-width:100%;
+ font-weight:750;line-height:1.23;font-size:15px;overflow-wrap:anywhere}
+.sala-info>div:empty,.sala-info[hidden],.sala-info [hidden]{display:none}
+.sala-info button{pointer-events:none;min-height:28px;font-size:13px;padding:6px 10px;color:var(--foam);border:1px solid #8bbfb32a}
+.sala-info .rs-clock{font-variant-numeric:tabular-nums;color:var(--yellow)}
+.sala-info .rs-count{font:920 40px/1 'Garua Text',sans-serif;color:var(--ink);background:var(--yellow);padding:14px 18px;margin-top:12vh}
+/* Keep desktop driving hints below the visible room rows. The countdown
+   gets the centre to itself and a closed room leaves the HUD unchanged. */
+body:has(>.sala-info:not(.touch,[hidden])) .hud .coach{
+  margin-top:calc(44px + var(--room-time,0px) + var(--room-line,0px))
+}
+body:has(>.sala-info:not(.touch,[hidden])>.rs-clock:not([hidden],:empty)) .hud .coach{--room-time:42px}
+body:has(>.sala-info:not(.touch,[hidden])>[role=status]:not(:empty)) .hud .coach{--room-line:42px}
+body:has(>.sala-info:not(.touch,[hidden])>.rs-count:not([hidden],:empty)) .hud .coach{visibility:hidden}
+.sala-info.touch{top:max(env(safe-area-inset-top),7px);gap:4px;width:59vw}
+.sala-info.touch button{pointer-events:auto;min-height:36px;background:#09272ada}
+.sala-info.touch>div:not(.rs-count){font-size:13px;padding:6px 9px}
+@media(max-width:430px),(max-height:480px){
+ #sala .rs-bar{padding:11px 14px}#sala .rs-body{padding:12px 14px;gap:10px}
+ #sala h2{font-size:24px}#sala .rs-sup{font-size:10px}#sala .rs-card{padding:10px}
+ #sala .rs-row>div{flex:1 1 88px}#sala .rs-row{font-size:15px}#sala .rs-row>button{font-size:14px}
+ #sala .rs-actions{gap:7px}#sala button{padding:10px 11px}
+}
+
+/* The phone keeps its own map, health, pause and objective controls at the top.
+   Anchor room controls just below them and keep the countdown in the scene. */
+html.ph .sala-info.touch{
+  top:calc(max(12px,env(safe-area-inset-top,0px) + 6px) + 52px);
+  left:auto;right:max(14px,env(safe-area-inset-right,0px) + 8px);
+  transform:none;align-items:flex-end;width:min(294px,50vw)
+}
+/* The story help button ends 116px from the same edge in landscape.
+   Reserve the right column below the camera and pause buttons. */
+html.ph .sala-info.touch button{
+  width:108px;min-height:44px;padding:4px;font-size:12px;white-space:pre-line
+}
+@media (orientation:portrait) and (max-width:359px){
+  html.ph:has(.sala-info.touch:not([hidden])) .mh-play .mh-ahora{font-size:13px;padding-inline:8px;gap:5px}
+}
+body:has(>.sala-info:not(.touch,[hidden])) .cards:has(.card.place)~.hud .coach{visibility:hidden}
+html.ph .sala-info.touch .rs-count{
+  position:fixed;left:50%;top:41%;margin:0;transform:translate(-50%,-50%)
+}
+@media(max-width:655px) and (orientation:portrait){
+  html.ph .sala-info.touch{
+    top:calc(max(12px,env(safe-area-inset-top,0px) + 6px) + clamp(90px,26vmin,124px) + 68px);
+    width:min(280px,82vw)
+  }
+}
+html.ph:has(.mh-play[hidden],.mh-root[hidden]) .sala-info.touch{display:none}
+html.ph .sala-info.touch:has(.rs-count:not([hidden]):not(:empty))>[role=status]{display:none}
+/* Keep a disconnect notice below the phone's help button when the room button disappears. */
+html.ph .sala-info.touch:has(>button[hidden])>[role=status]{margin-top:48px}

@@ -1,0 +1,9 @@
+// Rules of the shops that every LOD, the shader and the service must agree on. Pure.
+import { businessHours, venue } from '../../collection/site';
+import { whash } from './look';
+/** roller shutter in front of this shop at night? One decision per shop, the same in every LOD */
+export const hasShutter = (seed: number, shop: number, style: string) => style === 'shop_roll' || (whash(seed >>> 0, shop, 5) >>> 8 & 3) > 1;
+/** furniture of the fake shop behind the glass, 3 bits: 0 shelves 1 clothes rails 2 café 3 counter 4 bar 5 showroom 6 produce 7 salon */
+export function shopType(cat: string): number { if (/clothes|shoes|sports|tailor|laundry/.test(cat)) return 1; if (/cafe|restaurant|ceviche|chifa|pollo|criollo|grill|italian|burger|nikkei|sandwich|mexican|veggie|world|regional|breakfast|bakery|juice|icecream|food/.test(cat)) return 2; if (/bank|exchange|travel|realestate|notary|office|post|clinic|dentist|vet|copyshop|telecom|lan|bookmaker|atm|hotel|hostel/.test(cat)) return 3; if (/bar|club|casino|cinema/.test(cat)) return 4; if (/jewel|gallery|furniture|homeware|electronics|optician|car|moto|gifts/.test(cat)) return 5; if (/greengrocer|butcher|market|florist/.test(cat)) return 6; if (/salon|spa|gym|barber/.test(cat)) return 7; return 0; }
+/** open at this hour? t = hours 0…24, day 0 = Monday. open = [from, to]; to > 24 runs past midnight, [0, 24] never closes, [0, 0] vacant; closed = digits of the closed days */
+export function openAt(s: { name?: string; cat?: string; open?: number[]; closed?: string } | undefined, t: number, day: number): boolean { if (!s || s.cat === 'vacant' || !s.open) return false; const [a, b] = s.name===venue ? businessHours(day) : s.open; if (b <= a) return false; const off = (d: number) => !!s.closed && s.closed.includes(String((d + 7) % 7)); if (b - a >= 24) return !off(day); if (t >= a && t < b && !off(day)) return true; return b > 24 && t + 24 < b && !off(day - 1); }

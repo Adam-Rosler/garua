@@ -1,0 +1,19 @@
+# Credits for the 29 December edition
+
+The following files use the same source materials as the rest of the game. This list supplements the accompanying [map credits](DATA.md), [graphics and software notices](GRAPHICS.md) and [performances](PERFORMANCES.md). It grants no additional rights. The list uses paths from the installed game. Some map paths occur only in the full survey edition.
+
+| Files or changes | Contributions and applicable terms |
+| --- | --- |
+| Mission dialogue in `audio/barrio/` and `mobile/audio/barrio/` | GARÚA scripts, synthetic voice performances generated with VoxCPM2 and compressed phone copies. Keep the AI voice disclosure. CC BY-NC-SA 4.0 for the rights held by GARÚA. |
+| `mobile/models/own/`, phone cast and lead portraits | Player models and rendered portraits use the same adapted adult cast. Retain [Microsoft Rocketbox's MIT notice](performances/Rocketbox-LICENSE.md) and the GARÚA credit (CC BY-NC-SA 4.0). |
+| `mobile/models/arms.gbin` | GARÚA equipment and phone conversion, Poly Haven's CC0 baseball bat and clips derived from the human animation set. Keep the [motion credits](PERFORMANCES.md) and Microsoft notice. |
+| `models/first/`, `tex/init-v1/*-first.gbin` | Lower detail and early-loading copies of the vegetation, vehicles, props and materials. GARÚA original work is under CC BY-NC-SA 4.0. The [art inventory](components/ART.md) identifies the source assets, including Poly Haven and ambientCG downloads under CC0. |
+| Club models under `models/landmarks/`, `data/stream/lm/`, new landmark detail levels and `farground-near.gbin` | GARÚA modelling and geometry work. The [map terms](DATA.md) apply to their source geography. No permission is granted here for the municipal survey layer. |
+| Coastal repairs, gardens, city parts, phone place cells under `mobile/world/places/` and corresponding tables | GARÚA edits to the map and derived meshes. Retain ODbL attribution and the separate municipal CC BY 4.0 credit for the donated records. Other survey material has unconfirmed terms. The project grants exclude the full `maps/municipal/` layer. |
+| Compressed GBNF streams, refreshed textures and re-packed city and phone assets | Storage, model and texture changes retain the source terms of each family linked above. |
+| README captures, character editor and mission scenes | Frames rendered by the game. Keep the art, map, type and character credits with them. Names, logos and likenesses carry no separate permission here. |
+| Lucero taxi: `models/vehicles/taxi_lucero.*`, `mobile/models/lucero.gbin` | GARÚA vehicle model with an invented make and name. It is built from the game's own city car and uses the game's existing materials, signs and type. No downloaded vehicle model. CC BY-NC-SA 4.0 for the rights held by GARÚA. |
+| Opened bridges and tunnel mouth on the Vía Expresa: ground tiles, decks, walking routes and `mobile/world/places/{borde,pasarela,paseo}_*` | GARÚA corrections of the city map, checked against the municipal aerial photograph. They stay in `maps/municipal/` with the survey and are outside the project grant. |
+| Hedges and bougainvillea: `models/veg/hedge.gmdl`, `tex/veg/hedge*`, `tex/veg/bougainvillea*`, `tex/init-v1/veg.gbin` | New GARÚA renders of the plants already in the game, made with the plant tools and the leaf sources in the [art inventory](components/ART.md). Blossom colours were set after photographs of plants in Lima. Those photographs are not in the textures or in this repository. CC BY-NC-SA 4.0 for the rights held by GARÚA. |
+| `mobile/models/barrio.gbin` | Refreshed phone copy of the street props. The sources are those of the desktop props in the [art inventory](components/ART.md). |
+| Browser checks in `tools/qa/` | GARÚA test code under AGPL-3.0. Playwright and its Chromium download are optional development tools installed separately. |

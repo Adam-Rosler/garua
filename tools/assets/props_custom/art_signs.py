@@ -1,0 +1,28 @@
+from artkit import *
+A='a_signs'
+def I(k,w,h,s,**kw): item(A,k,w,h,s,**kw)
+RED='#b5121b'; WH='#f2f1ec'; BK='#141414'; YL='#f2b400'; BL='#12509b'; GN='#0d6b3e'; OV='Overpass'
+def octa(cx,cy,r): return [(cx+r*math.cos(math.radians(22.5+45*i)),cy+r*math.sin(math.radians(22.5+45*i))) for i in range(8)]
+I('pare',300,300,R(0,0,300,300,WH)+PG(octa(150,150,153),RED)+PG(octa(150,150,143),'none',f"stroke='{WH}' stroke-width='7'")+T('PARE',150,196,118,WH,OV,800,L=228),rough=.35)
+I('ceda',280,250,R(0,0,280,250,RED)+PG([(38,30),(242,30),(140,205)],WH)+T('CEDA',140,82,42,BK,OV,800,L=104)+T('EL PASO',140,114,25,BK,OV,800,L=78),rough=.35)
+def ring(cx,cy,r,w): return C(cx,cy,r,'none',f"stroke='{RED}' stroke-width='{w}'")
+def plate(w,h): return R(0,0,w,h,WH)+R(5,5,w-10,h-10,'none',9,f"stroke='{BK}' stroke-width='4'")
+I('noparking',190,260,plate(190,260)+T('E',95,137,112,BK,OV,800)+ring(95,97,66,15)+LN(50,51,140,143,RED,14)+T('NO',95,198,30,BK,OV,800)+T('ESTACIONAR',95,232,30,BK,OV,800,L=156),rough=.35)
+for v in(30,40,60): I(f'speed{v}',170,230,plate(170,230)+ring(85,88,62,14)+T(v,85,116,80,BK,OV,800,L=78)+T('VELOCIDAD',85,184,25,BK,OV,800,L=134)+T('MÁXIMA km/h',85,210,21,BK,OV,700,L=130),rough=.35)
+I('oneway',280,92,R(0,0,280,92,BK)+R(4,4,272,84,'none',6,f"stroke='{WH}' stroke-width='3'")+PG([(20,34),(196,34),(196,14),(262,46),(196,78),(196,58),(20,58)],WH)+T('TRÁNSITO',104,54,19,BK,OV,800,L=126),rough=.35)
+def kid(x,y,s,f): return MAN(x,y,s,f)
+I('school',240,240,R(0,0,240,240,YL)+GR(R(-82,-82,164,164,'none',8,f"stroke='{BK}' stroke-width='5'"),'translate(120,120) rotate(45)')+kid(98,122,98,BK)+kid(148,128,82,BK)+R(152,112,15,18,BK,3),rough=.35)
+I('ciclovia',170,230,R(0,0,170,230,BL)+R(5,5,160,220,'none',9,f"stroke='{WH}' stroke-width='4'")+BIKE(85,86,122,WH)+T('CICLOVÍA',85,166,35,WH,OV,800,L=132)+T('Solo bicicletas',85,196,19,WH,OV,600,L=122),rough=.35)
+I('busstop',180,280,R(0,0,180,280,BL)+R(5,5,170,270,'none',9,f"stroke='{WH}' stroke-width='4'")+BUS(90,66,120,WH,BL)+T('PARADERO',90,134,33,WH,OV,800,L=148)+R(14,148,152,116,WH,4)+''.join(R(20,154+i*21,30,17,c,3)+T(n,35,167+i*21,13,'#fff',OV,800)+T(d,56,167+i*21,11.5,BK,OV,600,'start') for i,(n,d,c) in enumerate((('C1','Malecón – Centro','#c33b2a'),('C4','Surquillo – Pardo','#2c7f4c'),('M7','Larco – Barranco','#d08a12'),('M9','Sta. Cruz – Óvalo','#4a4fa3'),('N2','Nocturno','#222')))),rough=.35)
+I('street',320,96,R(0,0,320,96,'#0c5a45')+R(4,4,312,88,'none',7,"stroke='#f2f1ec' stroke-width='3'")+R(4,4,58,88,'#083f31',7)+PELICAN(34,44,46,WH)+T('DISTRITO',33,82,10,WH,OV,700,L=44),rough=.35)
+I('street_plain',160,48,R(0,0,160,48,'#0c5a45'),rough=.35)
+def stripes(w,h,a,b,s=40): return R(0,0,w,h,a)+''.join(PG([(x,h),(x+s,h),(x+s+h,0),(x+h,0)],b) for x in range(-h-2*s,w+s,2*s))
+I('hazard',320,64,stripes(320,64,'#e9b000','#171717')); I('redwhite',320,64,stripes(320,64,'#e8e6df','#b81c1c')); I('orangewhite',320,56,stripes(320,56,'#ecebe6','#d9541e'))
+I('bandwhite',64,24,R(0,0,64,24,'#d9dad6')+''.join(R(i*4,0,1,24,'#c6c8c4') for i in range(16)),rough=.3)
+I('polecode',110,120,R(0,0,110,120,'#a9a59b')+T('4-1187',55,40,34,'#1b1b1b','Black Ops One',400,L=92)+T('MT 10kV',55,74,24,'#1b1b1b','Black Ops One',400,L=86)+T('9/200/120',55,104,18,'#333','Black Ops One',400,L=88),rough=.85)
+I('peatonal',170,230,plate(170,230)+C(85,86,62,GN)+MAN(85,88,92,WH)+T('ZONA',85,180,25,BK,OV,800)+T('PEATONAL',85,208,26,BK,OV,800,L=130),rough=.35)
+I('mascotas',150,200,R(0,0,150,200,'#1e7a4c')+R(5,5,140,190,'none',7,f"stroke='{WH}' stroke-width='3'")+GR(P('M-40,20 L-40,-6 L-30,-14 L16,-14 L24,-34 L30,-28 L44,-26 L46,-16 L30,-8 L26,8 L26,30 L18,30 L16,10 L-22,10 L-26,30 L-34,30Z',WH)+P('M24,-22 C0,-50 -20,-60 -40,-56','none',f"stroke='{WH}' stroke-width='3'"),'translate(74,76)')+T('Mascotas siempre',75,132,17,WH,OV,700,L=124)+T('con correa',75,152,17,WH,OV,700)+T('Recoge sus desechos',75,178,12,WH,OV,600,L=120),rough=.4)
+I('basura',150,110,R(0,0,150,110,WH)+R(4,4,142,102,'none',5,f"stroke='{GN}' stroke-width='4'")+T('PROHIBIDO',75,36,24,RED,OV,800,L=124)+T('ARROJAR BASURA',75,60,18,BK,OV,800,L=128)+T('Ord. 214 · Multa 1 UIT',75,86,12,BK,OV,600,L=122),rough=.4)
+I('trafcontrol',120,170,R(0,0,120,170,'#c9cac4')+T('CONTROLADOR',60,28,15,'#222',OV,700,L=98)+T('SEMAFÓRICO',60,46,15,'#222',OV,700,L=98)+PG([(60,62),(92,116),(28,116)],YL,"stroke='#111' stroke-width='4' stroke-linejoin='round'")+P('M62,74 L50,96 L60,96 L56,110 L72,88 L62,88Z',BK)+T('J-0214',60,146,22,'#222','Overpass Mono',700),rough=.5)
+I('playa',200,130,R(0,0,200,130,'#0b5f8c')+T('PLAYA',100,42,34,WH,OV,800)+WAVE(20,62,160,5,3,'#8fd0e6',4)+WAVE(20,74,160,5,3,'#fff',3)+T('Zona de surf · Corriente fuerte',100,100,13,WH,OV,600,L=170)+T('Báñese frente al salvavidas',100,118,11,WH,OV,600,L=150),rough=.4)
+I('flags',120,180,R(0,0,120,180,WH)+R(12,14,40,28,'#1c8a45')+R(12,52,40,28,'#f0b400')+R(12,90,40,28,'#c2201b')+R(12,128,40,28,'#111')+''.join(T(t,60,33+38*i,12,BK,OV,700,'start') for i,t in enumerate(('Mar calmo','Precaución','Prohibido','Contamin.'))),rough=.4)

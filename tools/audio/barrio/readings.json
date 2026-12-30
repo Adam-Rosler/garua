@@ -1,0 +1,422 @@
+{
+ "blindado_radio_0": {
+  "style": "solemn radio announcer, ironic"
+ },
+ "origen_maca_cinta_2": {
+  "style": "calm, silky, dictating"
+ },
+ "jose_aire_2": {
+  "style": "solemn radio announcer"
+ },
+ "jose_venganza_0": {
+  "style": "unhurried, quiet, silky, on the phone"
+ },
+ "origen_teo_warn_1": {
+  "speed": 0.9
+ },
+ "jose_entrada_3": {
+  "speed": 1.087
+ },
+ "deuda_fin_queda_teo_0": {
+  "level": -19.5
+ },
+ "theft_llanta_grito_0_fabian": {
+  "tts": "¡Oe! ¡Mi llanta! ¡Suelten mi llanta, conchudos!"
+ },
+ "theft_llanta_grito_0_charo": {
+  "tts": "¡Oe! ¡Mi llanta! ¡Suelten mi llanta, conchudos!"
+ },
+ "theft_yesenia_grito_yesenia": {
+  "tts": "¡Mi celular! ¡Me lo arrancharon! ¡Ahí está la voz de mi abuela!"
+ },
+ "bocina_argue_0": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_argue_1": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_argue_2": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_argue_3": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_intervene_ramiro_snap": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_defuse_armed_defuse_fail": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_brawl_shove": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_brawl_braulio_hit": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_blade_draw": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_handgun_draw": {
+  "style": "shouting furiously at another driver in the street, very loud"
+ },
+ "bocina_defuse_player_start_maca": {
+  "style": "Peruvian Spanish, loud, firm, commanding"
+ },
+ "bocina_defuse_player_start_teo": {
+  "style": "loud, firm, commanding"
+ },
+ "bocina_intervene_player_challenge_maca": {
+  "style": "Peruvian Spanish, loud, firm, commanding"
+ },
+ "bocina_intervene_player_challenge_teo": {
+  "style": "loud, firm, commanding"
+ },
+ "bocina_brawl_witness_gasp": {
+  "style": "screaming a warning, terrified, loud"
+ },
+ "bocina_blade_react": {
+  "style": "screaming a warning, terrified, loud"
+ },
+ "bocina_handgun_react": {
+  "style": "screaming a warning, terrified, loud"
+ },
+ "bocina_resolve_ramiro_flee": {
+  "style": "shouting over the shoulder, hurried, mocking"
+ },
+ "sabor_nico_counter_2": {
+  "speed": 0.8
+ },
+ "sabor_nico_yapa_yes_0": {
+  "speed": 0.9
+ },
+ "sabor_nico_cry_0": {
+  "speed": 0.92
+ },
+ "sabor_nico_late_0": {
+  "speed": 0.92
+ },
+ "sabor_yum_ceviche_2_cliente_a": {
+  "speed": 0.92
+ },
+ "sabor_brasa_open_2_0": {
+  "speed": 0.81
+ },
+ "sabor_brasa_bad_1_0": {
+  "speed": 0.8
+ },
+ "sabor_brasa_ask_1_cliente_a": {
+  "style": "polite, clear, unhurried"
+ },
+ "sabor_brasa_yes_1_cliente_a": {
+  "speed": 0.92
+ },
+ "sabor_brasa_no_1_cliente_a": {
+  "speed": 0.9
+ },
+ "esquina_flores_2_florista_m": {
+  "speed": 0.89
+ },
+ "rock_final_tarde": {
+  "speed": 0.8
+ },
+ "theft_moto_grito_1_milagros": {
+  "tts": "¡Óe, mi celu! ¡Los de la moto!"
+ },
+ "theft_moto_grito_1_fabian": {
+  "tts": "¡Óe, mi celu! ¡Los de la moto!"
+ },
+ "sabor_brasa_meh_0_cliente_a": {
+  "style": "unimpressed, shrugging, dry"
+ },
+ "origen_teo_twice_0": {
+  "level": -18.7
+ },
+ "bocina_defuse_ramiro_pushback": {
+  "speed": 0.88
+ },
+ "esquina_sencillo_2_sencillo_m": {
+  "speed": 0.89
+ },
+ "esquina_noche_0_arequipa_a": {
+  "speed": 0.91
+ },
+ "perdido_hail_0_yordy": {
+  "style": "shouting to a stranger across the street, friendly, desperate, loud"
+ },
+ "perdido_hail_1_yordy": {
+  "style": "shouting to a stranger across the street, friendly, desperate, loud",
+  "take": 3
+ },
+ "perdido_hail_2_yordy": {
+  "style": "worried, fast, bewildered",
+  "take": 3
+ },
+ "perdido_lost_0_yordy": {
+  "style": "embarrassed, fast, half laughing",
+  "tts": "Me perdí, causa. El ge pe ese me mandó por acá."
+ },
+ "perdido_lost_1_yordy": {
+  "style": "embarrassed, fast, half laughing",
+  "tts": "Ya sé, ya sé. Otra vez yo. Ahora le puse: San Juan, por favor. Y el ge pe ese se rio."
+ },
+ "perdido_lost_2_yordy": {
+  "style": "embarrassed, swearing it is true, fast",
+  "tts": "Te juro que esta vez me guié por el sol, causa. Estaba nublado.",
+  "take": 7
+ },
+ "perdido_taken_yordy": {
+  "style": "running after somebody, shouting, desperate, loud",
+  "take": 0
+ },
+ "perdido_fast_yordy": {
+  "style": "panicked, shouting, fast",
+  "tts": "¡Causa, la lona no es érbag!",
+  "take": 3
+ },
+ "perdido_fly_yordy": {
+  "style": "screaming in real panic, terrified, at the top of the voice",
+  "tts": "¡Estamos volando, conchasumare! ¡Mi suspensión!",
+  "take": 5
+ },
+ "perdido_ride_3_yordy": {
+  "style": "deadpan, dry joke",
+  "tts": "Abajo le pintaron: si lees esto, ya fue. Si alguien lo lee, mala señal."
+ },
+ "perdido_patrol_0_sereno": {
+  "style": "bored, dry, polite, flat official announcement",
+  "tts": "Buenas. Al de la mototaxi: esto es Miraflores. ¿Se perdió, o es una perfórmans?"
+ },
+ "perdido_patrol_1_sereno": {
+  "style": "bored, dry, polite, flat official announcement"
+ },
+ "perdido_patrol_2_sereno": {
+  "style": "bored, dry, polite, flat official announcement"
+ },
+ "perdido_patrol_3_sereno": {
+  "style": "dry, deadpan, reporting by radio"
+ },
+ "perdido_patrol_fast_sereno": {
+  "style": "bored, dry, polite, flat official announcement, a little louder"
+ },
+ "perdido_patrol_tip_sereno": {
+  "style": "deadpan, dry, amused",
+  "tts": "Tres yantas y ni así. Que nadie grabe. Bueno, yo ya grabé."
+ },
+ "perdido_patrol_lost_sereno": {
+  "style": "dry, deadpan, reporting by radio, resigned"
+ },
+ "perdido_patrol_bye_sereno": {
+  "style": "bored, dry, polite, flat official announcement, a hint of warmth",
+  "tts": "Hasta acá llega Miraflores. Fue un honor. La próxima, ponga: San Juan, completo."
+ },
+ "perdido_i_drive_yordy": {
+  "take": 6
+ },
+ "perdido_no_yordy": {
+  "take": 2
+ },
+ "perdido_tip_yordy": {
+  "take": 1
+ },
+ "perdido_ride_2_yordy": {
+  "take": 1
+ },
+ "perdido_ride_1_yordy": {
+  "take": 5
+ },
+ "perdido_combi_yordy": {
+  "take": 1
+ },
+ "perdido_why_yordy": {
+  "take": 4
+ },
+ "sabor_julia_hello_0": {
+  "style": "warm, unhurried, teasing"
+ },
+ "sabor_julia_hello_1": {
+  "style": "warm, proud, unhurried"
+ },
+ "sabor_julia_hello_2": {
+  "style": "warm, pleased"
+ },
+ "sabor_julia_serve_0": {
+  "style": "warm, motherly"
+ },
+ "sabor_julia_serve_1": {
+  "style": "warm, teasing"
+ },
+ "sabor_beto_hello_0": {
+  "style": "proud, cheerful street vendor"
+ },
+ "sabor_beto_hello_1": {
+  "style": "proud, dry, unhurried"
+ },
+ "sabor_beto_hello_2": {
+  "style": "friendly, proud"
+ },
+ "sabor_beto_serve_0": {
+  "style": "proud, smiling"
+ },
+ "sabor_beto_serve_1": {
+  "style": "friendly, teasing"
+ },
+ "sabor_veneno_hello_0": {
+  "style": "dry, ironic, low night voice"
+ },
+ "sabor_veneno_hello_2": {
+  "style": "dry, amused"
+ },
+ "sabor_veneno_serve_0": {
+  "style": "dry, kind underneath"
+ },
+ "sabor_veneno_serve_1": {
+  "style": "dry, strict, ironic"
+ },
+ "sabor_fermin_cry_0": {
+  "style": "loud street vendor through a loudspeaker, shouting, indignant, wounded dignity, comic"
+ },
+ "sabor_fermin_cry_1": {
+  "style": "loud official announcement through a loudspeaker, solemn, indignant, comic"
+ },
+ "sabor_fermin_cry_3": {
+  "style": "loud announcement, solemn and bitter, comic"
+ },
+ "sabor_fermin_joke_shout_0": {
+  "style": "loud street vendor through a loudspeaker, shouting, indignant, wounded dignity, comic, outraged",
+  "tts": "¡Atención, vereda! ¡Acá hay uno que no entiende!"
+ },
+ "sabor_fermin_joke_shout_1": {
+  "style": "shouting at the top of his voice, outraged, every word separate, comic",
+  "tts": "¡Por las huevas! ¡No estoy friendo!"
+ },
+ "sabor_fermin_joke_sold": {
+  "style": "loud, triumphant, then outraged",
+  "tts": "¡Se vendió uno! ¡Pero no estoy friendo!"
+ },
+ "sabor_fermin_hello_0": {
+  "style": "dry, deadpan, tired"
+ },
+ "sabor_fermin_hello_1": {
+  "style": "dry, deadpan, tired"
+ },
+ "sabor_fermin_hello_2": {
+  "style": "dry, resigned"
+ },
+ "sabor_fermin_joke_one": {
+  "style": "dry, very slow, every word separate"
+ },
+ "sabor_fermin_joke_two_0": {
+  "style": "dry, pedantic, explaining patiently"
+ },
+ "sabor_fermin_joke_two_1": {
+  "style": "dry, dignified"
+ },
+ "sabor_fermin_joke_three_1": {
+  "style": "exasperated, tired"
+ },
+ "sabor_fermin_joke_again": {
+  "style": "dry, satisfied"
+ },
+ "sabor_fermin_serve_0": {
+  "style": "dry, deadpan"
+ },
+ "sabor_fermin_bye_0": {
+  "style": "dry, deadpan"
+ },
+ "sabor_fermin_broke_0": {
+  "style": "dry, stubborn"
+ },
+ "jose_casa_dato_0": {
+  "style": "serious, quiet"
+ },
+ "jose_casa_dato_1": {
+  "style": "focused, precise, calm"
+ },
+ "jose_casa_dato_2": {
+  "style": "dry, deadpan, ironic"
+ },
+ "jose_casa_dato_m_0": {
+  "style": "dry, deadpan, ironic"
+ },
+ "jose_casa_dato_t_0": {
+  "style": "relaxed, joking, talking to himself"
+ },
+ "jose_casa_puerta_0": {
+  "style": "firm, deep, polite doorman"
+ },
+ "jose_casa_puerta_m_0": {
+  "style": "dry, deadpan, calm"
+ },
+ "jose_casa_puerta_t_0": {
+  "style": "dry, deadpan, ironic"
+ },
+ "jose_casa_maquina_0": {
+  "style": "nervous, low voice"
+ },
+ "jose_casa_maquina_1": {
+  "style": "dry, low voice, contemptuous"
+ },
+ "jose_casa_maquina_2": {
+  "style": "careful, quiet, asking"
+ },
+ "jose_casa_maquina_3": {
+  "style": "calm, low voice"
+ },
+ "jose_casa_galeria_0": {
+  "style": "warm, amused"
+ },
+ "jose_casa_galeria_1": {
+  "style": "nervous, humble, quiet"
+ },
+ "jose_casa_galeria_2": {
+  "style": "calm, unhurried"
+ },
+ "jose_casa_galeria_3": {
+  "style": "small frightened voice, quiet"
+ },
+ "jose_casa_galeria_4": {
+  "style": "amused"
+ },
+ "jose_casa_galeria_5": {
+  "style": "low voice, gruff, matter-of-fact"
+ },
+ "jose_casa_galeria_6": {
+  "style": "cold, quiet, controlled"
+ },
+ "jose_casa_foto_m_0": {
+  "style": "whispering"
+ },
+ "jose_casa_foto_t_0": {
+  "style": "whispering"
+ },
+ "jose_casa_baja_0": {
+  "style": "teasing, playful"
+ },
+ "jose_casa_ficha_0": {
+  "style": "calm, unhurried"
+ },
+ "jose_casa_ficha_1": {
+  "style": "cold, still smiling, quiet"
+ },
+ "jose_casa_corre_0": {
+  "style": "shouting loudly, alarmed"
+ },
+ "jose_casa_fin_ficha_0": {
+  "style": "focused, precise, calm"
+ },
+ "jose_casa_fin_corre_0": {
+  "style": "satisfied, half smiling"
+ },
+ "jose_casa_fin_corre_m_0": {
+  "style": "breathless, panting"
+ },
+ "jose_casa_fin_corre_t_0": {
+  "style": "breathless, panting"
+ },
+ "jose_casa_fin_0": {
+  "style": "serious, quiet"
+ },
+ "jose_casa_suerte_0": {
+  "style": "unhurried, quiet, amused, half smiling, friendly at the end"
+ }
+}

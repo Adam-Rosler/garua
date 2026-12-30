@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.jpg binary
+*.webp binary
+*.bin binary
+*.wasm binary
+*.png binary
+*.ogg binary
+*.zip binary
+*.csv -text
+*.txt -text
+docs/open/** -text
+assets/** -text
+maps/** -text

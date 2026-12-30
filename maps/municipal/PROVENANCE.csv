@@ -1,0 +1,3282 @@
+layer,import_row,retained_fields
+tg_area_rec,1,cod_ocupacion area
+tg_area_rec,2,area
+tg_area_rec,3,geometry area
+tg_area_rec,4,cod_ocupacion area
+tg_area_rec,5,cod_ocupacion area
+tg_area_rec,6,area
+tg_area_rec,7,geometry tipo_material cod_ocupacion area
+tg_area_rec,8,cod_ocupacion area
+tg_area_rec,9,geometry tipo_material cod_ocupacion area
+tg_area_rec,10,area
+tg_area_rec,11,area
+tg_area_rec,12,geometry cod_ocupacion area
+tg_area_rec,13,area
+tg_area_rec,14,area
+tg_area_rec,15,area
+tg_area_rec,16,area
+tg_area_rec,17,area
+tg_area_rec,18,area
+tg_area_rec,19,geometry cod_ocupacion area
+tg_area_rec,20,area
+tg_area_rec,21,area
+tg_area_rec,22,area
+tg_area_rec,23,cod_ocupacion area
+tg_area_rec,24,area
+tg_area_rec,25,area
+tg_area_rec,26,area
+tg_area_rec,27,area
+tg_area_rec,28,area
+tg_area_rec,29,area
+tg_area_rec,30,area
+tg_area_rec,31,area
+tg_area_rec,32,area
+tg_area_rec,33,area
+tg_area_rec,34,area
+tg_area_rec,35,area
+tg_area_rec,36,cod_ocupacion area
+tg_area_rec,37,area
+tg_area_rec,38,cod_ocupacion area
+tg_area_rec,39,cod_ocupacion area
+tg_area_rec,40,cod_ocupacion area
+tg_area_rec,41,area
+tg_area_rec,42,cod_ocupacion area
+tg_area_rec,43,cod_ocupacion area
+tg_area_rec,44,cod_ocupacion area
+tg_area_rec,45,cod_ocupacion area
+tg_area_rec,46,cod_ocupacion area
+tg_area_rec,47,area
+tg_area_rec,48,cod_ocupacion area
+tg_area_rec,49,geometry cod_ocupacion area
+tg_area_rec,50,cod_ocupacion area
+tg_area_rec,51,cod_ocupacion area
+tg_area_rec,52,geometry cod_ocupacion area
+tg_area_rec,53,tipo_ocupacion area
+tg_area_rec,54,tipo_ocupacion area
+tg_area_rec,55,cod_ocupacion area
+tg_area_rec,56,geometry cod_ocupacion area
+tg_area_rec,57,cod_ocupacion area
+tg_area_rec,58,cod_ocupacion area
+tg_area_rec,59,cod_ocupacion area
+tg_area_rec,60,cod_ocupacion area
+tg_area_rec,61,area
+tg_area_rec,62,cod_ocupacion area
+tg_area_rec,63,cod_ocupacion area
+tg_area_rec,64,area
+tg_area_rec,65,area
+tg_area_rec,66,geometry cod_ocupacion area
+tg_area_rec,67,cod_ocupacion area
+tg_area_rec,68,cod_ocupacion area
+tg_area_rec,69,geometry tipo_ocupacion area
+tg_area_rec,70,cod_ocupacion area
+tg_area_rec,71,area
+tg_area_rec,72,cod_ocupacion area
+tg_area_rec,73,cod_ocupacion area
+tg_area_rec,74,cod_ocupacion area
+tg_area_rec,75,cod_ocupacion area
+tg_area_rec,76,cod_ocupacion area
+tg_area_rec,77,cod_ocupacion area
+tg_area_rec,78,cod_ocupacion area
+tg_area_rec,79,cod_ocupacion area
+tg_area_rec,80,cod_ocupacion area
+tg_area_rec,81,cod_ocupacion area
+tg_area_rec,82,cod_ocupacion area
+tg_area_rec,83,cod_ocupacion area
+tg_area_rec,84,cod_ocupacion area
+tg_area_rec,85,cod_ocupacion area
+tg_area_rec,86,cod_ocupacion area
+tg_area_rec,87,cod_ocupacion area
+tg_area_rec,88,cod_ocupacion area
+tg_area_rec,89,geometry cod_ocupacion area
+tg_area_rec,90,cod_ocupacion area
+tg_area_rec,91,cod_ocupacion area
+tg_area_rec,92,cod_ocupacion area
+tg_area_rec,93,cod_ocupacion area
+tg_area_rec,94,cod_ocupacion area
+tg_area_rec,95,cod_ocupacion area
+tg_area_rec,96,cod_ocupacion area
+tg_area_rec,97,geometry cod_ocupacion area
+tg_area_rec,98,cod_ocupacion area
+tg_area_rec,99,cod_ocupacion area
+tg_area_rec,100,cod_ocupacion area
+tg_area_rec,101,cod_ocupacion area
+tg_area_rec,102,cod_ocupacion area
+tg_area_rec,103,cod_ocupacion area
+tg_area_rec,104,cod_ocupacion area
+tg_area_rec,105,geometry tipo_ocupacion area
+tg_area_rec,106,cod_ocupacion area
+tg_area_rec,107,geometry cod_ocupacion area
+tg_area_rec,108,cod_ocupacion area
+tg_area_rec,109,cod_ocupacion area
+tg_area_rec,110,cod_ocupacion area
+tg_area_rec,111,cod_ocupacion area
+tg_area_rec,112,cod_ocupacion area
+tg_area_rec,113,cod_ocupacion area
+tg_area_rec,114,cod_ocupacion area
+tg_area_rec,115,cod_ocupacion area
+tg_area_rec,116,cod_ocupacion area
+tg_area_rec,117,cod_ocupacion area
+tg_area_rec,118,cod_ocupacion area
+tg_area_rec,119,geometry area
+tg_area_rec,120,tipo_material cod_ocupacion area
+tg_area_rec,121,cod_ocupacion area
+tg_area_rec,122,cod_ocupacion area
+tg_area_rec,123,geometry cod_ocupacion area
+tg_area_rec,124,cod_ocupacion area
+tg_area_rec,125,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,126,cod_ocupacion area
+tg_area_rec,127,cod_ocupacion area
+tg_area_rec,128,cod_ocupacion area
+tg_area_rec,129,cod_ocupacion area
+tg_area_rec,130,cod_ocupacion area
+tg_area_rec,131,area
+tg_area_rec,132,cod_ocupacion area
+tg_area_rec,133,cod_ocupacion area
+tg_area_rec,134,cod_ocupacion area
+tg_area_rec,135,geometry area
+tg_area_rec,136,cod_ocupacion area
+tg_area_rec,137,cod_ocupacion area
+tg_area_rec,138,area
+tg_area_rec,139,cod_ocupacion area
+tg_area_rec,140,cod_ocupacion area
+tg_area_rec,141,cod_ocupacion area
+tg_area_rec,142,tipo_material cod_ocupacion area
+tg_area_rec,143,cod_ocupacion area
+tg_area_rec,144,cod_ocupacion area
+tg_area_rec,145,geometry cod_ocupacion area
+tg_area_rec,146,cod_ocupacion area
+tg_area_rec,147,cod_ocupacion area
+tg_area_rec,148,cod_ocupacion area
+tg_area_rec,149,cod_ocupacion area
+tg_area_rec,150,geometry area
+tg_area_rec,151,geometry area
+tg_area_rec,152,cod_ocupacion area
+tg_area_rec,153,cod_ocupacion area
+tg_area_rec,154,area
+tg_area_rec,155,cod_ocupacion area
+tg_area_rec,156,cod_ocupacion area
+tg_area_rec,157,cod_ocupacion area
+tg_area_rec,158,cod_ocupacion area
+tg_area_rec,159,tipo_material cod_ocupacion area
+tg_area_rec,160,cod_ocupacion area
+tg_area_rec,161,cod_ocupacion area
+tg_area_rec,162,geometry cod_ocupacion area
+tg_area_rec,163,area
+tg_area_rec,164,cod_ocupacion area
+tg_area_rec,165,cod_ocupacion area
+tg_area_rec,166,cod_ocupacion area
+tg_area_rec,167,cod_ocupacion area
+tg_area_rec,168,geometry tipo_material cod_ocupacion area
+tg_area_rec,169,cod_ocupacion area
+tg_area_rec,170,cod_ocupacion area
+tg_area_rec,171,cod_ocupacion area
+tg_area_rec,172,cod_ocupacion area
+tg_area_rec,173,cod_ocupacion area
+tg_area_rec,174,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,175,area
+tg_area_rec,176,area
+tg_area_rec,177,area
+tg_area_rec,178,tipo_ocupacion area
+tg_area_rec,179,cod_ocupacion area
+tg_area_rec,180,geometry cod_ocupacion area
+tg_area_rec,181,geometry cod_ocupacion area
+tg_area_rec,182,cod_ocupacion area
+tg_area_rec,183,cod_ocupacion area
+tg_area_rec,184,cod_ocupacion area
+tg_area_rec,185,cod_ocupacion area
+tg_area_rec,186,cod_ocupacion area
+tg_area_rec,187,cod_ocupacion area
+tg_area_rec,188,geometry tipo_material cod_ocupacion tipo_ocupacion area
+tg_area_rec,189,cod_ocupacion area
+tg_area_rec,190,cod_ocupacion area
+tg_area_rec,191,cod_ocupacion area
+tg_area_rec,192,cod_ocupacion area
+tg_area_rec,193,cod_ocupacion area
+tg_area_rec,194,cod_ocupacion area
+tg_area_rec,195,geometry cod_sector tipo_area tipo_uso cod_ocupacion denominacion area_limite area
+tg_area_rec,196,geometry tipo_ocupacion area
+tg_area_rec,197,cod_ocupacion area
+tg_area_rec,198,cod_ocupacion area
+tg_area_rec,199,cod_ocupacion area
+tg_area_rec,200,cod_ocupacion area
+tg_area_rec,201,cod_ocupacion area
+tg_area_rec,202,cod_ocupacion area
+tg_area_rec,203,cod_ocupacion area
+tg_area_rec,204,cod_ocupacion area
+tg_area_rec,205,cod_ocupacion area
+tg_area_rec,206,cod_ocupacion area
+tg_area_rec,207,cod_ocupacion area
+tg_area_rec,208,cod_ocupacion area
+tg_area_rec,209,cod_ocupacion area
+tg_area_rec,210,cod_ocupacion area
+tg_area_rec,211,cod_ocupacion area
+tg_area_rec,212,geometry tipo_ocupacion area
+tg_area_rec,213,cod_ocupacion area
+tg_area_rec,214,cod_ocupacion area
+tg_area_rec,215,geometry cod_ocupacion area
+tg_area_rec,216,geometry tipo_material cod_ocupacion area
+tg_area_rec,217,geometry tipo_material cod_ocupacion area
+tg_area_rec,218,cod_ocupacion area
+tg_area_rec,219,cod_ocupacion area
+tg_area_rec,220,cod_ocupacion area
+tg_area_rec,221,geometry cod_ocupacion area
+tg_area_rec,222,geometry cod_ocupacion area
+tg_area_rec,223,cod_ocupacion area
+tg_area_rec,224,geometry cod_ocupacion area
+tg_area_rec,225,geometry cod_ocupacion area
+tg_area_rec,226,cod_ocupacion area
+tg_area_rec,227,cod_ocupacion area
+tg_area_rec,228,geometry cod_ocupacion area
+tg_area_rec,229,geometry cod_ocupacion area
+tg_area_rec,230,cod_ocupacion area
+tg_area_rec,231,geometry cod_ocupacion area
+tg_area_rec,232,geometry cod_ocupacion area
+tg_area_rec,233,geometry cod_ocupacion area
+tg_area_rec,234,cod_ocupacion area
+tg_area_rec,235,cod_ocupacion area
+tg_area_rec,236,cod_ocupacion area
+tg_area_rec,237,cod_ocupacion area
+tg_area_rec,238,cod_ocupacion area
+tg_area_rec,239,tipo_material cod_ocupacion area
+tg_area_rec,240,cod_ocupacion area
+tg_area_rec,241,cod_ocupacion area
+tg_area_rec,242,cod_ocupacion area
+tg_area_rec,243,cod_ocupacion area
+tg_area_rec,244,geometry area
+tg_area_rec,245,geometry cod_sector tipo_area tipo_uso cod_ocupacion denominacion area_limite area
+tg_area_rec,246,cod_ocupacion area
+tg_area_rec,247,cod_ocupacion area
+tg_area_rec,248,cod_ocupacion area
+tg_area_rec,249,geometry cod_ocupacion area
+tg_area_rec,250,cod_ocupacion area
+tg_area_rec,251,cod_ocupacion area
+tg_area_rec,252,cod_ocupacion tipo_ocupacion area
+tg_area_rec,253,geometry cod_ocupacion area
+tg_area_rec,254,cod_ocupacion area
+tg_area_rec,255,geometry cod_ocupacion area
+tg_area_rec,256,geometry cod_ocupacion area
+tg_area_rec,257,geometry cod_ocupacion area
+tg_area_rec,258,geometry cod_ocupacion area
+tg_area_rec,259,cod_ocupacion area
+tg_area_rec,260,cod_ocupacion tipo_ocupacion area
+tg_area_rec,261,cod_ocupacion tipo_ocupacion area
+tg_area_rec,262,cod_ocupacion area
+tg_area_rec,263,cod_ocupacion area
+tg_area_rec,264,cod_ocupacion area
+tg_area_rec,265,geometry tipo_material cod_ocupacion tipo_ocupacion area
+tg_area_rec,266,geometry cod_ocupacion area
+tg_area_rec,267,geometry cod_ocupacion area
+tg_area_rec,268,geometry tipo_ocupacion area
+tg_area_rec,269,cod_ocupacion area
+tg_area_rec,270,cod_ocupacion area
+tg_area_rec,271,cod_ocupacion tipo_ocupacion area
+tg_area_rec,272,cod_ocupacion area
+tg_area_rec,273,geometry cod_ocupacion area
+tg_area_rec,274,geometry cod_ocupacion area
+tg_area_rec,275,geometry cod_ocupacion area
+tg_area_rec,276,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,277,geometry cod_ocupacion area
+tg_area_rec,278,geometry cod_ocupacion area
+tg_area_rec,279,cod_ocupacion area
+tg_area_rec,280,cod_ocupacion area
+tg_area_rec,281,tipo_ocupacion area
+tg_area_rec,282,cod_ocupacion area
+tg_area_rec,283,cod_ocupacion tipo_ocupacion area
+tg_area_rec,284,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,285,cod_ocupacion area
+tg_area_rec,286,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,287,cod_ocupacion area
+tg_area_rec,288,geometry tipo_material cod_ocupacion tipo_ocupacion area
+tg_area_rec,289,geometry tipo_ocupacion area
+tg_area_rec,290,area
+tg_area_rec,291,geometry cod_ocupacion area
+tg_area_rec,292,geometry tipo_material cod_ocupacion tipo_ocupacion area
+tg_area_rec,293,cod_ocupacion area
+tg_area_rec,294,geometry area
+tg_area_rec,295,geometry tipo_material cod_ocupacion area
+tg_area_rec,296,cod_ocupacion area
+tg_area_rec,297,geometry area
+tg_area_rec,298,cod_ocupacion area
+tg_area_rec,299,cod_ocupacion area
+tg_area_rec,300,cod_ocupacion area
+tg_area_rec,301,geometry cod_ocupacion area
+tg_area_rec,302,cod_ocupacion area
+tg_area_rec,303,cod_ocupacion area
+tg_area_rec,304,area
+tg_area_rec,305,cod_ocupacion area
+tg_area_rec,306,cod_ocupacion area
+tg_area_rec,307,cod_ocupacion area
+tg_area_rec,308,cod_ocupacion area
+tg_area_rec,309,cod_ocupacion area
+tg_area_rec,310,geometry cod_ocupacion area
+tg_area_rec,311,cod_ocupacion area
+tg_area_rec,312,cod_ocupacion area
+tg_area_rec,313,cod_ocupacion area
+tg_area_rec,314,geometry cod_ocupacion area
+tg_area_rec,315,geometry cod_ocupacion area
+tg_area_rec,316,cod_ocupacion tipo_ocupacion area
+tg_area_rec,317,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,318,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,319,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,320,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,321,cod_ocupacion tipo_ocupacion area
+tg_area_rec,322,cod_ocupacion tipo_ocupacion area
+tg_area_rec,323,cod_ocupacion tipo_ocupacion area
+tg_area_rec,324,cod_ocupacion tipo_ocupacion area
+tg_area_rec,325,geometry cod_ocupacion tipo_ocupacion area
+tg_area_rec,326,cod_ocupacion tipo_ocupacion area
+tg_area_rec,327,geometry tipo_material cod_ocupacion tipo_ocupacion area
+tg_area_rec,328,cod_ocupacion area
+tg_area_rec,329,geometry area
+tg_area_rec,330,geometry area
+tg_area_rec,331,geometry cod_ocupacion area
+tg_area_rec,332,geometry tipo_ocupacion area
+tg_area_rec,333,cod_ocupacion area
+tg_area_rec,334,geometry cod_ocupacion area
+tg_area_rec,335,geometry cod_ocupacion area
+tg_area_rec,336,tipo_ocupacion area
+tg_area_rec,337,tipo_ocupacion area
+tg_area_rec,338,tipo_ocupacion area
+tg_area_rec,339,geometry tipo_ocupacion area
+tg_area_rec,340,tipo_ocupacion area
+tg_area_rec,341,tipo_ocupacion area
+tg_area_rec,342,tipo_ocupacion area
+tg_area_rec,343,geometry tipo_ocupacion area
+tg_area_rec,344,tipo_ocupacion area
+tg_area_rec,345,tipo_ocupacion area
+tg_area_rec,346,geometry tipo_ocupacion area
+tg_area_rec,347,tipo_ocupacion area
+tg_area_rec,348,cod_ocupacion area
+tg_area_rec,349,geometry area
+tg_area_rec,350,cod_ocupacion area
+tg_area_rec,351,geometry cod_ocupacion area
+tg_area_rec,352,cod_ocupacion area
+tg_area_rec,353,cod_ocupacion area
+tg_area_rec,354,cod_ocupacion area
+tg_area_rec,355,geometry cod_ocupacion area
+tg_area_rec,356,cod_ocupacion area
+tg_area_rec,357,geometry area
+tg_area_rec,358,geometry area
+tg_area_rec,359,geometry area
+tg_area_rec,360,geometry area
+tg_area_rec,361,cod_ocupacion area
+tg_lotes,17,geometry
+tg_lotes,29,geometry
+tg_lotes,33,geometry
+tg_lotes,36,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,41,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,42,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,43,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,44,geometry cod_catastral cod_lote cuc1
+tg_lotes,47,geometry
+tg_lotes,48,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,51,geometry
+tg_lotes,52,geometry
+tg_lotes,53,geometry
+tg_lotes,54,geometry
+tg_lotes,64,geometry
+tg_lotes,70,geometry
+tg_lotes,94,geometry
+tg_lotes,96,geometry
+tg_lotes,109,geometry
+tg_lotes,112,geometry
+tg_lotes,127,geometry
+tg_lotes,140,geometry
+tg_lotes,147,geometry
+tg_lotes,153,geometry
+tg_lotes,192,geometry
+tg_lotes,193,geometry
+tg_lotes,195,geometry
+tg_lotes,196,geometry
+tg_lotes,200,geometry
+tg_lotes,203,geometry
+tg_lotes,217,geometry
+tg_lotes,230,geometry
+tg_lotes,232,geometry
+tg_lotes,235,geometry
+tg_lotes,237,geometry
+tg_lotes,238,geometry
+tg_lotes,239,geometry
+tg_lotes,240,geometry
+tg_lotes,241,geometry
+tg_lotes,242,geometry
+tg_lotes,243,geometry
+tg_lotes,244,geometry
+tg_lotes,380,geometry
+tg_lotes,393,geometry
+tg_lotes,541,geometry
+tg_lotes,543,geometry
+tg_lotes,569,geometry
+tg_lotes,570,geometry
+tg_lotes,574,geometry cod_catastral cod_lote
+tg_lotes,580,geometry
+tg_lotes,648,geometry
+tg_lotes,653,geometry
+tg_lotes,654,geometry
+tg_lotes,655,geometry sector cod_catastral cod_manzana cod_lote tipo_lote cuc1 delimitado zon_vec
+tg_lotes,800,geometry
+tg_lotes,895,geometry
+tg_lotes,953,geometry
+tg_lotes,1489,geometry
+tg_lotes,1491,geometry
+tg_lotes,1533,geometry
+tg_lotes,2028,geometry
+tg_lotes,2128,geometry
+tg_lotes,2354,geometry
+tg_lotes,2476,geometry
+tg_lotes,2543,geometry
+tg_lotes,2619,geometry
+tg_lotes,2735,geometry
+tg_lotes,2737,geometry
+tg_lotes,2738,geometry
+tg_lotes,2744,geometry
+tg_lotes,2961,geometry
+tg_lotes,3027,geometry
+tg_lotes,3090,geometry
+tg_lotes,3165,geometry
+tg_lotes,3236,geometry
+tg_lotes,3302,geometry
+tg_lotes,3340,cod_catastral cod_manzana
+tg_lotes,3351,geometry
+tg_lotes,3452,geometry
+tg_lotes,3616,geometry cod_catastral cod_lote
+tg_lotes,3771,geometry
+tg_lotes,3800,geometry
+tg_lotes,3911,geometry
+tg_lotes,4076,geometry
+tg_lotes,4093,geometry
+tg_lotes,4139,geometry
+tg_lotes,4208,geometry cod_catastral cod_lote cuc1
+tg_lotes,4270,geometry
+tg_lotes,4273,geometry
+tg_lotes,4572,geometry
+tg_lotes,4809,geometry
+tg_lotes,4843,geometry
+tg_lotes,4850,geometry
+tg_lotes,4893,geometry
+tg_lotes,4989,geometry
+tg_lotes,5062,geometry
+tg_lotes,5096,geometry
+tg_lotes,5130,geometry
+tg_lotes,5191,geometry
+tg_lotes,5197,geometry
+tg_lotes,5248,geometry
+tg_lotes,5282,geometry
+tg_lotes,5287,geometry
+tg_lotes,5288,geometry
+tg_lotes,5305,geometry
+tg_lotes,5359,geometry
+tg_lotes,5426,geometry
+tg_lotes,5480,geometry
+tg_lotes,5713,geometry cod_catastral cod_lote cuc1
+tg_lotes,5821,geometry
+tg_lotes,5901,geometry
+tg_lotes,5998,geometry
+tg_lotes,6150,geometry
+tg_lotes,6178,geometry
+tg_lotes,6326,geometry
+tg_lotes,6369,geometry
+tg_lotes,6379,geometry
+tg_lotes,6639,geometry cod_catastral cod_lote cuc1
+tg_lotes,6640,geometry
+tg_lotes,6673,geometry
+tg_lotes,6755,geometry
+tg_lotes,6786,geometry
+tg_lotes,6787,geometry
+tg_lotes,6788,geometry
+tg_lotes,6912,geometry
+tg_lotes,7028,geometry cod_catastral cod_lote cuc1
+tg_lotes,7341,geometry
+tg_lotes,7493,geometry
+tg_lotes,7494,geometry
+tg_lotes,7527,geometry
+tg_lotes,7687,geometry
+tg_lotes,7814,geometry
+tg_lotes,7825,geometry
+tg_lotes,7883,geometry
+tg_lotes,7931,geometry
+tg_lotes,8030,geometry
+tg_lotes,8031,geometry
+tg_lotes,8152,geometry
+tg_lotes,8204,geometry
+tg_lotes,8347,geometry
+tg_lotes,8432,geometry
+tg_lotes,8433,geometry
+tg_lotes,8502,geometry
+tg_lotes,8571,geometry
+tg_lotes,8617,geometry
+tg_lotes,8642,geometry
+tg_lotes,8825,geometry
+tg_lotes,8892,geometry
+tg_lotes,9029,geometry
+tg_lotes,9077,geometry
+tg_lotes,9078,geometry
+tg_lotes,9079,geometry
+tg_lotes,9080,geometry
+tg_lotes,9108,geometry
+tg_lotes,9137,geometry cod_catastral cod_lote cuc1
+tg_lotes,9208,geometry
+tg_lotes,9228,geometry
+tg_lotes,9373,geometry cod_catastral cod_lote cuc1
+tg_lotes,9416,geometry
+tg_lotes,9491,geometry
+tg_lotes,9581,geometry
+tg_lotes,9707,geometry
+tg_lotes,9709,geometry
+tg_lotes,9924,geometry
+tg_lotes,9925,geometry
+tg_lotes,9926,geometry
+tg_lotes,10010,geometry
+tg_lotes,10028,geometry
+tg_lotes,10133,geometry cod_catastral cod_lote cuc1
+tg_lotes,10241,geometry
+tg_lotes,10294,geometry
+tg_lotes,10333,geometry
+tg_lotes,10334,geometry
+tg_lotes,10361,geometry
+tg_lotes,10388,geometry
+tg_lotes,10389,geometry
+tg_lotes,10392,geometry
+tg_manzanas,17,geometry
+tg_manzanas,21,geometry
+tg_manzanas,29,geometry
+tg_manzanas,33,geometry
+tg_manzanas,34,geometry
+tg_manzanas,38,geometry
+tg_manzanas,39,geometry
+tg_manzanas,97,geometry
+tg_manzanas,98,geometry
+tg_manzanas,108,geometry
+tg_manzanas,165,geometry
+tg_manzanas,181,geometry
+tg_manzanas,196,geometry
+tg_manzanas,249,geometry
+tg_manzanas,294,geometry
+tg_manzanas,310,geometry
+tg_manzanas,348,geometry
+tg_manzanas,366,geometry
+tg_manzanas,381,geometry
+tg_manzanas,466,geometry
+tg_manzanas,474,geometry
+tg_manzanas,661,geometry
+tg_manzanas,672,geometry
+tg_manzanas,695,geometry
+tg_manzanas,770,geometry
+tg_manzanas,777,geometry
+tg_manzanas,778,geometry
+tg_manzanas,779,geometry
+tg_manzanas,780,geometry
+tg_manzanas,782,geometry
+tg_manzanas,783,geometry
+tg_numeracion,25589,geometry
+tg_numeracion,33955,geometry
+tg_numeracion,33956,nro_puerta
+tg_numeracion,33957,geometry cod_manzana cod_lote cod_via nro_puerta estado
+tg_vias,1,observac tipo_abreviatura clasificacion observacion
+tg_vias,2,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,3,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,4,observac tipo_abreviatura clasificacion observacion
+tg_vias,5,num_cuadra tipo_abreviatura observacion
+tg_vias,6,observac tipo_abreviatura clasificacion observacion
+tg_vias,7,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,8,observac tipo_abreviatura clasificacion observacion
+tg_vias,9,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,10,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,11,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,12,observac tipo_abreviatura clasificacion observacion
+tg_vias,13,observac tipo_abreviatura clasificacion observacion
+tg_vias,14,observac tipo_abreviatura clasificacion observacion
+tg_vias,15,num_cuadra tipo_abreviatura observacion
+tg_vias,16,observac tipo_abreviatura observacion
+tg_vias,17,observac tipo_abreviatura observacion
+tg_vias,18,num_cuadra tipo_abreviatura observacion
+tg_vias,19,num_cuadra tipo_abreviatura observacion
+tg_vias,20,observac tipo_abreviatura observacion
+tg_vias,21,num_cuadra tipo_abreviatura observacion
+tg_vias,22,num_cuadra tipo_abreviatura observacion
+tg_vias,23,num_cuadra tipo_abreviatura observacion
+tg_vias,24,num_cuadra tipo_abreviatura observacion
+tg_vias,25,tipo_abreviatura observacion
+tg_vias,26,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,27,num_cuadra tipo_abreviatura observacion
+tg_vias,28,tipo_abreviatura clasificacion observacion
+tg_vias,29,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,30,tipo_abreviatura observacion
+tg_vias,31,tipo_abreviatura observacion
+tg_vias,32,num_cuadra tipo_abreviatura observacion
+tg_vias,33,observac tipo_abreviatura observacion
+tg_vias,34,num_cuadra tipo_abreviatura observacion
+tg_vias,35,num_cuadra tipo_abreviatura observacion
+tg_vias,36,num_cuadra tipo_abreviatura observacion
+tg_vias,37,tipo_abreviatura observacion
+tg_vias,38,observac tipo_abreviatura observacion
+tg_vias,39,observac tipo_abreviatura observacion
+tg_vias,40,num_cuadra tipo_abreviatura observacion
+tg_vias,41,observac tipo_abreviatura observacion
+tg_vias,42,num_cuadra tipo_abreviatura observacion
+tg_vias,43,observac tipo_abreviatura observacion
+tg_vias,44,observac tipo_abreviatura observacion
+tg_vias,45,num_cuadra tipo_abreviatura observacion
+tg_vias,46,num_cuadra tipo_abreviatura observacion
+tg_vias,47,observac tipo_abreviatura observacion
+tg_vias,48,num_cuadra tipo_abreviatura observacion
+tg_vias,49,num_cuadra tipo_abreviatura observacion
+tg_vias,50,tipo_abreviatura observacion
+tg_vias,51,num_cuadra tipo_abreviatura observacion
+tg_vias,52,num_cuadra tipo_abreviatura observacion
+tg_vias,53,num_cuadra tipo_abreviatura observacion
+tg_vias,54,num_cuadra tipo_abreviatura observacion
+tg_vias,55,num_cuadra tipo_abreviatura observacion
+tg_vias,56,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,57,num_cuadra tipo_abreviatura observacion
+tg_vias,58,observac tipo_abreviatura observacion
+tg_vias,59,observac tipo_abreviatura observacion
+tg_vias,60,observac tipo_abreviatura observacion
+tg_vias,61,observac tipo_abreviatura observacion
+tg_vias,62,observac tipo_abreviatura observacion
+tg_vias,63,observac tipo_abreviatura observacion
+tg_vias,64,observac tipo_abreviatura observacion
+tg_vias,65,observac tipo_abreviatura observacion
+tg_vias,66,num_cuadra tipo_abreviatura observacion
+tg_vias,67,observac tipo_abreviatura observacion
+tg_vias,68,num_cuadra tipo_abreviatura observacion
+tg_vias,69,observac tipo_abreviatura observacion
+tg_vias,70,num_cuadra tipo_abreviatura observacion
+tg_vias,71,num_cuadra tipo_abreviatura observacion
+tg_vias,72,num_cuadra tipo_abreviatura observacion
+tg_vias,73,tipo_abreviatura observacion
+tg_vias,74,observac tipo_abreviatura observacion
+tg_vias,75,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,76,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,77,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,78,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,79,num_cuadra clasificacion observacion
+tg_vias,80,num_cuadra tipo_abreviatura observacion
+tg_vias,81,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,82,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,83,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,84,num_cuadra tipo_abreviatura observacion
+tg_vias,85,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,86,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,87,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,88,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,89,observac tipo_abreviatura observacion
+tg_vias,90,num_cuadra tipo_abreviatura observacion
+tg_vias,91,num_cuadra tipo_abreviatura observacion
+tg_vias,92,tipo_abreviatura observacion
+tg_vias,93,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,94,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,95,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,96,num_cuadra tipo_abreviatura observacion
+tg_vias,97,num_cuadra tipo_abreviatura observacion
+tg_vias,98,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,99,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,100,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,101,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,102,observac tipo_abreviatura observacion
+tg_vias,103,num_cuadra tipo_abreviatura observacion
+tg_vias,104,observac tipo_abreviatura observacion
+tg_vias,105,num_cuadra tipo_abreviatura observacion
+tg_vias,106,num_cuadra tipo_abreviatura observacion
+tg_vias,107,num_cuadra tipo_abreviatura observacion
+tg_vias,108,observac tipo_abreviatura observacion
+tg_vias,109,tipo_abreviatura clasificacion observacion
+tg_vias,110,tipo_abreviatura clasificacion observacion
+tg_vias,111,tipo_abreviatura clasificacion observacion
+tg_vias,112,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,113,geometry codigo observac cod_via
+tg_vias,114,tipo_abreviatura clasificacion observacion
+tg_vias,115,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,116,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,117,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,118,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,119,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,120,num_cuadra tipo_abreviatura observacion
+tg_vias,121,observac tipo_abreviatura clasificacion observacion
+tg_vias,122,num_cuadra tipo_abreviatura observacion
+tg_vias,123,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,124,num_cuadra tipo_abreviatura observacion
+tg_vias,125,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,126,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,127,tipo_abreviatura observacion
+tg_vias,128,num_cuadra tipo_abreviatura observacion
+tg_vias,129,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,130,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,131,num_cuadra tipo_abreviatura observacion
+tg_vias,132,num_cuadra tipo_abreviatura observacion
+tg_vias,133,observac tipo_abreviatura observacion
+tg_vias,134,tipo_abreviatura observacion
+tg_vias,135,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,136,num_cuadra tipo_abreviatura observacion
+tg_vias,137,num_cuadra tipo_abreviatura observacion
+tg_vias,138,num_cuadra tipo_abreviatura observacion
+tg_vias,139,num_cuadra tipo_abreviatura observacion
+tg_vias,140,num_cuadra tipo_abreviatura observacion
+tg_vias,141,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,142,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,143,num_cuadra tipo_abreviatura observacion
+tg_vias,144,tipo_abreviatura observacion
+tg_vias,145,num_cuadra tipo_abreviatura observacion
+tg_vias,146,num_cuadra tipo_abreviatura observacion
+tg_vias,147,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,148,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,149,num_cuadra tipo_abreviatura observacion
+tg_vias,150,num_cuadra tipo_abreviatura observacion
+tg_vias,151,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,152,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,153,num_cuadra tipo_abreviatura observacion
+tg_vias,154,observac tipo_abreviatura observacion
+tg_vias,155,num_cuadra tipo_abreviatura observacion
+tg_vias,156,num_cuadra tipo_abreviatura observacion
+tg_vias,157,num_cuadra tipo_abreviatura observacion
+tg_vias,158,tipo_abreviatura observacion
+tg_vias,159,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,160,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,161,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,162,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,163,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,164,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,165,observac tipo_abreviatura clasificacion observacion
+tg_vias,166,observac tipo_abreviatura clasificacion observacion
+tg_vias,167,observac tipo_abreviatura clasificacion observacion
+tg_vias,168,geometry codigo observac cod_via
+tg_vias,169,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,170,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,171,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,172,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,173,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,174,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,175,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,176,num_cuadra tipo_abreviatura observacion
+tg_vias,177,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,178,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,179,num_cuadra tipo_abreviatura observacion
+tg_vias,180,tipo_abreviatura observacion
+tg_vias,181,tipo_abreviatura observacion
+tg_vias,182,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,183,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,184,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,185,observac tipo_abreviatura clasificacion observacion
+tg_vias,186,num_cuadra tipo_abreviatura observacion
+tg_vias,187,num_cuadra tipo_abreviatura observacion
+tg_vias,188,tipo_abreviatura observacion
+tg_vias,189,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,190,num_cuadra tipo_abreviatura observacion
+tg_vias,191,num_cuadra tipo_abreviatura observacion
+tg_vias,192,num_cuadra tipo_abreviatura observacion
+tg_vias,193,num_cuadra tipo_abreviatura observacion
+tg_vias,194,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,195,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,196,num_cuadra tipo_abreviatura observacion
+tg_vias,197,num_cuadra tipo_abreviatura observacion
+tg_vias,198,num_cuadra tipo_abreviatura observacion
+tg_vias,199,num_cuadra tipo_abreviatura observacion
+tg_vias,200,num_cuadra tipo_abreviatura observacion
+tg_vias,201,num_cuadra tipo_abreviatura observacion
+tg_vias,202,num_cuadra tipo_abreviatura observacion
+tg_vias,203,num_cuadra tipo_abreviatura observacion
+tg_vias,204,num_cuadra tipo_abreviatura observacion
+tg_vias,205,num_cuadra tipo_abreviatura observacion
+tg_vias,206,num_cuadra tipo_abreviatura observacion
+tg_vias,207,observac nomenclatura tipo_abreviatura observacion
+tg_vias,208,num_cuadra tipo_abreviatura observacion
+tg_vias,209,observac nomenclatura tipo_abreviatura observacion
+tg_vias,210,tipo_abreviatura observacion
+tg_vias,211,observac num_cuadra tipo_abreviatura observacion
+tg_vias,212,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,213,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,214,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,215,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,216,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,217,num_cuadra tipo_abreviatura observacion
+tg_vias,218,observac tipo_abreviatura observacion
+tg_vias,219,observac tipo_abreviatura clasificacion observacion
+tg_vias,220,num_cuadra tipo_abreviatura observacion
+tg_vias,221,tipo_abreviatura observacion
+tg_vias,222,observac tipo_abreviatura clasificacion observacion
+tg_vias,223,num_cuadra tipo_abreviatura observacion
+tg_vias,224,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,225,observac tipo_abreviatura observacion
+tg_vias,226,num_cuadra tipo_abreviatura observacion
+tg_vias,227,num_cuadra tipo_abreviatura observacion
+tg_vias,228,observac tipo_abreviatura observacion
+tg_vias,229,num_cuadra tipo_abreviatura observacion
+tg_vias,230,observac num_cuadra tipo_abreviatura observacion
+tg_vias,231,num_cuadra tipo_abreviatura observacion
+tg_vias,232,num_cuadra tipo_abreviatura observacion
+tg_vias,233,tipo_abreviatura clasificacion observacion
+tg_vias,234,observac tipo_abreviatura clasificacion observacion
+tg_vias,235,num_cuadra tipo_abreviatura observacion
+tg_vias,236,num_cuadra tipo_abreviatura observacion
+tg_vias,237,num_cuadra tipo_abreviatura observacion
+tg_vias,238,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,239,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,240,observac num_cuadra tipo_abreviatura observacion
+tg_vias,241,num_cuadra tipo_abreviatura observacion
+tg_vias,242,observac nomenclatura tipo_abreviatura observacion
+tg_vias,243,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,244,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,245,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,246,observac nomenclatura tipo_abreviatura observacion
+tg_vias,247,observac nomenclatura tipo_abreviatura observacion
+tg_vias,248,num_cuadra tipo_abreviatura observacion
+tg_vias,249,observac tipo_abreviatura observacion
+tg_vias,250,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,251,geometry codigo observac cod_via
+tg_vias,252,num_cuadra tipo_abreviatura observacion
+tg_vias,253,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,254,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,255,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,256,observac tipo_abreviatura clasificacion observacion
+tg_vias,257,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,258,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,259,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,260,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,261,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,262,observac nomenclatura tipo_abreviatura observacion
+tg_vias,263,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,264,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,265,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,266,observac num_cuadra tipo_abreviatura observacion
+tg_vias,267,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,268,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,269,observac num_cuadra tipo_abreviatura observacion
+tg_vias,270,observac num_cuadra tipo_abreviatura observacion
+tg_vias,271,observac tipo_abreviatura clasificacion observacion
+tg_vias,272,observac tipo_abreviatura clasificacion observacion
+tg_vias,273,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,274,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,275,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,276,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,277,observac num_cuadra tipo_abreviatura observacion
+tg_vias,278,geometry codigo observac cod_via
+tg_vias,279,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,280,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,281,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,282,observac tipo_abreviatura clasificacion observacion
+tg_vias,283,geometry codigo observac cod_via
+tg_vias,284,observac nomenclatura tipo_abreviatura observacion
+tg_vias,285,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,286,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,287,num_cuadra tipo_abreviatura observacion
+tg_vias,288,num_cuadra tipo_abreviatura observacion
+tg_vias,289,num_cuadra tipo_abreviatura observacion
+tg_vias,290,num_cuadra tipo_abreviatura observacion
+tg_vias,291,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,292,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,293,num_cuadra tipo_abreviatura observacion
+tg_vias,294,observac tipo_abreviatura observacion
+tg_vias,295,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,296,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,297,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,298,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,299,observac num_cuadra tipo_abreviatura observacion
+tg_vias,300,observac tipo_abreviatura clasificacion observacion
+tg_vias,301,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,302,num_cuadra tipo_abreviatura observacion
+tg_vias,303,geometry codigo observac cod_via
+tg_vias,304,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,305,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,306,observac num_cuadra tipo_abreviatura observacion
+tg_vias,307,observac num_cuadra tipo_abreviatura observacion
+tg_vias,308,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,309,num_cuadra tipo_abreviatura observacion
+tg_vias,310,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,311,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,312,observac nomenclatura tipo_abreviatura observacion
+tg_vias,313,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,314,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,315,tipo_abreviatura observacion
+tg_vias,316,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,317,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,318,num_cuadra tipo_abreviatura observacion
+tg_vias,319,observac tipo_abreviatura observacion
+tg_vias,320,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,321,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,322,observac tipo_abreviatura observacion
+tg_vias,323,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,324,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,325,observac num_cuadra tipo_abreviatura observacion
+tg_vias,326,num_cuadra tipo_abreviatura observacion
+tg_vias,327,num_cuadra tipo_abreviatura observacion
+tg_vias,328,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,329,observac nomenclatura tipo_abreviatura observacion
+tg_vias,330,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,331,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,332,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,333,num_cuadra tipo_abreviatura observacion
+tg_vias,334,num_cuadra tipo_abreviatura observacion
+tg_vias,335,num_cuadra tipo_abreviatura observacion
+tg_vias,336,geometry codigo observac cod_via
+tg_vias,337,num_cuadra tipo_abreviatura observacion
+tg_vias,338,num_cuadra tipo_abreviatura observacion
+tg_vias,339,num_cuadra tipo_abreviatura observacion
+tg_vias,340,num_cuadra tipo_abreviatura observacion
+tg_vias,341,num_cuadra tipo_abreviatura observacion
+tg_vias,342,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,343,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,344,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,345,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,346,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,347,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,348,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,349,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,350,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,351,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,352,num_cuadra tipo_abreviatura observacion
+tg_vias,353,num_cuadra tipo_abreviatura observacion
+tg_vias,354,num_cuadra tipo_abreviatura observacion
+tg_vias,355,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,356,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,357,observac num_cuadra tipo_abreviatura observacion
+tg_vias,358,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,359,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,360,observac tipo_abreviatura clasificacion observacion
+tg_vias,361,num_cuadra tipo_abreviatura observacion
+tg_vias,362,observac tipo_abreviatura observacion
+tg_vias,363,num_cuadra tipo_abreviatura observacion
+tg_vias,364,num_cuadra tipo_abreviatura observacion
+tg_vias,365,observac tipo_abreviatura observacion
+tg_vias,366,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,367,observac nomenclatura tipo_abreviatura observacion
+tg_vias,368,observac nomenclatura tipo_abreviatura observacion
+tg_vias,369,tipo_abreviatura observacion
+tg_vias,370,observac nomenclatura tipo_abreviatura observacion
+tg_vias,371,observac nomenclatura tipo_abreviatura observacion
+tg_vias,372,observac nomenclatura tipo_abreviatura observacion
+tg_vias,373,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,374,observac nomenclatura tipo_abreviatura observacion
+tg_vias,375,observac num_cuadra tipo_abreviatura observacion
+tg_vias,376,observac num_cuadra tipo_abreviatura observacion
+tg_vias,377,observac tipo_abreviatura observacion
+tg_vias,378,num_cuadra tipo_abreviatura observacion
+tg_vias,379,observac num_cuadra tipo_abreviatura observacion
+tg_vias,380,observac tipo_abreviatura observacion
+tg_vias,381,observac tipo_abreviatura observacion
+tg_vias,382,observac nomenclatura tipo_abreviatura observacion
+tg_vias,383,num_cuadra nomenclatura tipo_abreviatura observacion
+tg_vias,384,num_cuadra tipo_abreviatura observacion
+tg_vias,385,observac nomenclatura tipo_abreviatura observacion
+tg_vias,386,tipo_abreviatura observacion
+tg_vias,387,tipo_abreviatura observacion
+tg_vias,388,tipo_abreviatura observacion
+tg_vias,389,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,390,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,391,observac tipo_abreviatura clasificacion observacion
+tg_vias,392,observac num_cuadra tipo_abreviatura observacion
+tg_vias,393,observac num_cuadra tipo_abreviatura observacion
+tg_vias,394,observac num_cuadra tipo_abreviatura observacion
+tg_vias,395,observac num_cuadra tipo_abreviatura observacion
+tg_vias,396,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,397,observac tipo_abreviatura clasificacion observacion
+tg_vias,398,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,399,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,400,tipo_abreviatura observacion
+tg_vias,401,num_cuadra tipo_abreviatura observacion
+tg_vias,402,num_cuadra tipo_abreviatura observacion
+tg_vias,403,num_cuadra tipo_abreviatura observacion
+tg_vias,404,num_cuadra tipo_abreviatura observacion
+tg_vias,405,observac num_cuadra tipo_abreviatura observacion
+tg_vias,406,observac num_cuadra tipo_abreviatura observacion
+tg_vias,407,observac num_cuadra tipo_abreviatura observacion
+tg_vias,408,observac num_cuadra tipo_abreviatura observacion
+tg_vias,409,observac tipo_abreviatura observacion
+tg_vias,410,num_cuadra tipo_abreviatura observacion
+tg_vias,411,observac tipo_abreviatura clasificacion observacion
+tg_vias,412,tipo_abreviatura observacion
+tg_vias,413,tipo_abreviatura observacion
+tg_vias,414,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,415,tipo_abreviatura observacion
+tg_vias,416,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,417,num_cuadra tipo_abreviatura observacion
+tg_vias,418,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,419,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,420,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,421,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,422,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,423,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,424,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,425,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,426,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,427,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,428,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,429,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,430,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,431,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,432,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,433,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,434,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,435,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,436,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,437,observac tipo_abreviatura clasificacion observacion
+tg_vias,438,tipo_abreviatura clasificacion observacion
+tg_vias,439,observac tipo_abreviatura clasificacion observacion
+tg_vias,440,observac tipo_abreviatura clasificacion observacion
+tg_vias,441,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,442,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,443,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,444,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,445,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,446,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,447,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,448,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,449,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,450,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,451,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,452,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,453,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,454,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,455,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,456,geometry codigo observac cod_via
+tg_vias,457,observac num_cuadra tipo_abreviatura observacion
+tg_vias,458,observac num_cuadra tipo_abreviatura observacion
+tg_vias,459,observac num_cuadra tipo_abreviatura observacion
+tg_vias,460,observac num_cuadra tipo_abreviatura observacion
+tg_vias,461,observac num_cuadra tipo_abreviatura observacion
+tg_vias,462,observac num_cuadra tipo_abreviatura observacion
+tg_vias,463,observac num_cuadra tipo_abreviatura observacion
+tg_vias,464,observac num_cuadra tipo_abreviatura observacion
+tg_vias,465,num_cuadra tipo_abreviatura observacion
+tg_vias,466,num_cuadra tipo_abreviatura observacion
+tg_vias,467,num_cuadra tipo_abreviatura observacion
+tg_vias,468,num_cuadra tipo_abreviatura observacion
+tg_vias,469,num_cuadra tipo_abreviatura observacion
+tg_vias,470,num_cuadra tipo_abreviatura observacion
+tg_vias,471,num_cuadra tipo_abreviatura observacion
+tg_vias,472,observac tipo_abreviatura observacion
+tg_vias,473,num_cuadra tipo_abreviatura observacion
+tg_vias,474,num_cuadra tipo_abreviatura observacion
+tg_vias,475,geometry codigo observac cod_via
+tg_vias,476,geometry codigo observac cod_via
+tg_vias,477,geometry codigo observac cod_via
+tg_vias,478,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,479,geometry codigo observac cod_via
+tg_vias,480,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,481,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,482,observac num_cuadra tipo_abreviatura observacion
+tg_vias,483,observac num_cuadra tipo_abreviatura observacion
+tg_vias,484,num_cuadra tipo_abreviatura observacion
+tg_vias,485,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,486,num_cuadra tipo_abreviatura observacion
+tg_vias,487,num_cuadra tipo_abreviatura observacion
+tg_vias,488,num_cuadra tipo_abreviatura observacion
+tg_vias,489,num_cuadra tipo_abreviatura observacion
+tg_vias,490,num_cuadra tipo_abreviatura observacion
+tg_vias,491,geometry codigo observac cod_via
+tg_vias,492,geometry codigo observac cod_via
+tg_vias,493,geometry codigo observac cod_via
+tg_vias,494,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,495,observac tipo_abreviatura observacion
+tg_vias,496,tipo_abreviatura observacion
+tg_vias,497,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,498,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,499,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,500,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,501,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,502,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,503,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,504,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,505,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,506,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,507,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,508,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,509,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,510,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,511,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,512,num_cuadra tipo_abreviatura observacion
+tg_vias,513,num_cuadra tipo_abreviatura observacion
+tg_vias,514,observac num_cuadra tipo_abreviatura observacion
+tg_vias,515,observac num_cuadra tipo_abreviatura observacion
+tg_vias,516,observac num_cuadra tipo_abreviatura observacion
+tg_vias,517,num_cuadra tipo_abreviatura observacion
+tg_vias,518,num_cuadra tipo_abreviatura observacion
+tg_vias,519,num_cuadra tipo_abreviatura observacion
+tg_vias,520,num_cuadra tipo_abreviatura observacion
+tg_vias,521,num_cuadra tipo_abreviatura observacion
+tg_vias,522,num_cuadra tipo_abreviatura observacion
+tg_vias,523,num_cuadra tipo_abreviatura observacion
+tg_vias,524,num_cuadra tipo_abreviatura observacion
+tg_vias,525,num_cuadra tipo_abreviatura observacion
+tg_vias,526,num_cuadra tipo_abreviatura observacion
+tg_vias,527,num_cuadra tipo_abreviatura observacion
+tg_vias,528,num_cuadra tipo_abreviatura observacion
+tg_vias,529,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,530,tipo_abreviatura observacion
+tg_vias,531,geometry codigo observac cod_via
+tg_vias,532,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,533,observac tipo_abreviatura clasificacion observacion
+tg_vias,534,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,535,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,536,observac tipo_abreviatura clasificacion observacion
+tg_vias,537,observac tipo_abreviatura clasificacion observacion
+tg_vias,538,observac tipo_abreviatura clasificacion observacion
+tg_vias,539,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,540,num_cuadra tipo_abreviatura observacion
+tg_vias,541,num_cuadra tipo_abreviatura observacion
+tg_vias,542,geometry tipo codigo observac cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,543,tipo_abreviatura observacion
+tg_vias,544,tipo_abreviatura observacion
+tg_vias,545,tipo_abreviatura observacion
+tg_vias,546,tipo_abreviatura observacion
+tg_vias,547,tipo_abreviatura observacion
+tg_vias,548,tipo_abreviatura observacion
+tg_vias,549,tipo_abreviatura observacion
+tg_vias,550,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,551,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,552,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,553,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,554,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,555,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,556,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,557,num_cuadra tipo_abreviatura observacion
+tg_vias,558,tipo_abreviatura observacion
+tg_vias,559,num_cuadra tipo_abreviatura observacion
+tg_vias,560,num_cuadra tipo_abreviatura observacion
+tg_vias,561,num_cuadra tipo_abreviatura observacion
+tg_vias,562,num_cuadra tipo_abreviatura observacion
+tg_vias,563,num_cuadra tipo_abreviatura observacion
+tg_vias,564,num_cuadra tipo_abreviatura observacion
+tg_vias,565,num_cuadra tipo_abreviatura observacion
+tg_vias,566,num_cuadra tipo_abreviatura observacion
+tg_vias,567,tipo_abreviatura observacion
+tg_vias,568,tipo_abreviatura observacion
+tg_vias,569,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,570,num_cuadra tipo_abreviatura observacion
+tg_vias,571,num_cuadra tipo_abreviatura observacion
+tg_vias,572,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,573,observac tipo_abreviatura clasificacion observacion
+tg_vias,574,num_cuadra tipo_abreviatura observacion
+tg_vias,575,num_cuadra tipo_abreviatura observacion
+tg_vias,576,num_cuadra tipo_abreviatura observacion
+tg_vias,577,observac tipo_abreviatura observacion
+tg_vias,578,observac tipo_abreviatura observacion
+tg_vias,579,num_cuadra tipo_abreviatura observacion
+tg_vias,580,observac tipo_abreviatura observacion
+tg_vias,581,observac tipo_abreviatura observacion
+tg_vias,582,tipo_abreviatura observacion
+tg_vias,583,tipo_abreviatura observacion
+tg_vias,584,tipo_abreviatura observacion
+tg_vias,585,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,586,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,587,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,588,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,589,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,590,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,591,num_cuadra tipo_abreviatura observacion
+tg_vias,592,num_cuadra tipo_abreviatura observacion
+tg_vias,593,num_cuadra tipo_abreviatura observacion
+tg_vias,594,observac tipo_abreviatura observacion
+tg_vias,595,observac num_cuadra tipo_abreviatura observacion
+tg_vias,596,observac num_cuadra tipo_abreviatura observacion
+tg_vias,597,observac tipo_abreviatura observacion
+tg_vias,598,observac tipo_abreviatura observacion
+tg_vias,599,tipo_abreviatura observacion
+tg_vias,600,tipo_abreviatura observacion
+tg_vias,601,tipo_abreviatura observacion
+tg_vias,602,tipo_abreviatura observacion
+tg_vias,603,tipo_abreviatura observacion
+tg_vias,604,tipo_abreviatura observacion
+tg_vias,605,tipo_abreviatura observacion
+tg_vias,606,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,607,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,608,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,609,tipo_abreviatura observacion
+tg_vias,610,tipo_abreviatura observacion
+tg_vias,611,observac num_cuadra tipo_abreviatura observacion
+tg_vias,612,observac tipo_abreviatura observacion
+tg_vias,613,observac num_cuadra tipo_abreviatura observacion
+tg_vias,614,observac num_cuadra tipo_abreviatura observacion
+tg_vias,615,tipo_abreviatura observacion
+tg_vias,616,tipo_abreviatura observacion
+tg_vias,617,tipo_abreviatura observacion
+tg_vias,618,tipo_abreviatura observacion
+tg_vias,619,tipo_abreviatura observacion
+tg_vias,620,tipo_abreviatura observacion
+tg_vias,621,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,622,observac tipo_abreviatura observacion
+tg_vias,623,observac num_cuadra tipo_abreviatura observacion
+tg_vias,624,tipo_abreviatura observacion
+tg_vias,625,observac tipo_abreviatura observacion
+tg_vias,626,observac num_cuadra tipo_abreviatura observacion
+tg_vias,627,tipo_abreviatura observacion
+tg_vias,628,num_cuadra tipo_abreviatura observacion
+tg_vias,629,num_cuadra tipo_abreviatura observacion
+tg_vias,630,observac tipo_abreviatura observacion
+tg_vias,631,num_cuadra tipo_abreviatura observacion
+tg_vias,632,tipo_abreviatura observacion
+tg_vias,633,tipo_abreviatura observacion
+tg_vias,634,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,635,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,636,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,637,num_cuadra tipo_abreviatura observacion
+tg_vias,638,observac tipo_abreviatura observacion
+tg_vias,639,num_cuadra tipo_abreviatura observacion
+tg_vias,640,observac tipo_abreviatura observacion
+tg_vias,641,observac tipo_abreviatura observacion
+tg_vias,642,observac num_cuadra tipo_abreviatura observacion
+tg_vias,643,observac num_cuadra tipo_abreviatura observacion
+tg_vias,644,observac num_cuadra tipo_abreviatura observacion
+tg_vias,645,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,646,num_cuadra tipo_abreviatura observacion
+tg_vias,647,tipo_abreviatura observacion
+tg_vias,648,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,649,observac tipo_abreviatura clasificacion observacion
+tg_vias,650,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,651,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,652,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,653,num_cuadra tipo_abreviatura observacion
+tg_vias,654,num_cuadra tipo_abreviatura observacion
+tg_vias,655,num_cuadra tipo_abreviatura observacion
+tg_vias,656,num_cuadra tipo_abreviatura observacion
+tg_vias,657,tipo_abreviatura observacion
+tg_vias,658,tipo_abreviatura observacion
+tg_vias,659,observac tipo_abreviatura clasificacion observacion
+tg_vias,660,observac tipo_abreviatura observacion
+tg_vias,661,observac tipo_abreviatura observacion
+tg_vias,662,num_cuadra tipo_abreviatura observacion
+tg_vias,663,observac num_cuadra tipo_abreviatura observacion
+tg_vias,664,observac num_cuadra tipo_abreviatura observacion
+tg_vias,665,num_cuadra tipo_abreviatura observacion
+tg_vias,666,num_cuadra tipo_abreviatura observacion
+tg_vias,667,num_cuadra tipo_abreviatura observacion
+tg_vias,668,observac num_cuadra tipo_abreviatura observacion
+tg_vias,669,observac num_cuadra tipo_abreviatura observacion
+tg_vias,670,num_cuadra tipo_abreviatura observacion
+tg_vias,671,num_cuadra tipo_abreviatura observacion
+tg_vias,672,tipo_abreviatura observacion
+tg_vias,673,tipo codigo tipo_abreviatura
+tg_vias,674,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,675,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,676,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,677,tipo_abreviatura clasificacion observacion
+tg_vias,678,tipo_abreviatura clasificacion observacion
+tg_vias,679,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,680,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,681,num_cuadra tipo_abreviatura observacion
+tg_vias,682,observac tipo_abreviatura clasificacion observacion
+tg_vias,683,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,684,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,685,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,686,observac tipo_abreviatura clasificacion observacion
+tg_vias,687,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,688,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,689,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,690,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,691,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,692,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,693,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,694,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,695,tipo_abreviatura clasificacion observacion
+tg_vias,696,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,697,tipo_abreviatura clasificacion observacion
+tg_vias,698,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,699,tipo_abreviatura clasificacion observacion
+tg_vias,700,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,701,tipo_abreviatura clasificacion observacion
+tg_vias,702,observac tipo_abreviatura clasificacion observacion
+tg_vias,703,tipo_abreviatura clasificacion observacion
+tg_vias,704,tipo_abreviatura clasificacion observacion
+tg_vias,705,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,706,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,707,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,708,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,709,tipo_abreviatura clasificacion observacion
+tg_vias,710,tipo_abreviatura clasificacion observacion
+tg_vias,711,tipo_abreviatura clasificacion observacion
+tg_vias,712,tipo_abreviatura clasificacion observacion
+tg_vias,713,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,714,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,715,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,716,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,717,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,718,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,719,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,720,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,721,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,722,num_cuadra tipo_abreviatura observacion
+tg_vias,723,observac tipo_abreviatura observacion
+tg_vias,724,num_cuadra tipo_abreviatura observacion
+tg_vias,725,num_cuadra tipo_abreviatura observacion
+tg_vias,726,num_cuadra tipo_abreviatura observacion
+tg_vias,727,num_cuadra tipo_abreviatura observacion
+tg_vias,728,num_cuadra tipo_abreviatura observacion
+tg_vias,729,observac tipo_abreviatura observacion
+tg_vias,730,num_cuadra tipo_abreviatura observacion
+tg_vias,731,num_cuadra tipo_abreviatura observacion
+tg_vias,732,observac tipo_abreviatura clasificacion observacion
+tg_vias,733,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,734,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,735,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,736,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,737,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,738,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,739,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,740,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,741,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,742,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,743,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,744,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,745,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,746,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,747,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,748,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,749,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,750,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,751,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,752,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,753,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,754,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,755,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,756,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,757,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,758,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,759,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,760,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,761,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,762,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,763,geometry codigo observac cod_via
+tg_vias,764,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,765,tipo_abreviatura clasificacion observacion
+tg_vias,766,tipo_abreviatura clasificacion observacion
+tg_vias,767,observac tipo_abreviatura clasificacion observacion
+tg_vias,768,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,769,geometry codigo observac cod_via
+tg_vias,770,observac tipo_abreviatura clasificacion observacion
+tg_vias,771,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,772,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,773,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,774,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,775,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,776,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,777,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,778,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,779,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,780,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,781,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,782,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,783,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,784,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,785,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,786,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,787,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,788,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,789,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,790,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,791,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,792,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,793,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,794,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,795,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,796,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,797,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,798,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,799,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,800,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,801,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,802,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,803,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,804,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,805,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,806,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,807,tipo codigo tipo_abreviatura
+tg_vias,808,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,809,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,810,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,811,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,812,observac nomenclatura tipo_abreviatura observacion
+tg_vias,813,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,814,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,815,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,816,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,817,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,818,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,819,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,820,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,821,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,822,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,823,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,824,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,825,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,826,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,827,tipo_abreviatura clasificacion observacion
+tg_vias,828,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,829,observac tipo_abreviatura clasificacion observacion
+tg_vias,830,tipo_abreviatura clasificacion observacion
+tg_vias,831,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,832,geometry codigo observac cod_via
+tg_vias,833,geometry codigo observac cod_via
+tg_vias,834,geometry codigo observac cod_via
+tg_vias,835,tipo_abreviatura clasificacion observacion
+tg_vias,836,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,837,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,838,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,839,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,840,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,841,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,842,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,843,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,844,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,845,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,846,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,847,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,848,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,849,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,850,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,851,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,852,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,853,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,854,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,855,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,856,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,857,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,858,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,859,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,860,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,861,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,862,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,863,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,864,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,865,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,866,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,867,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,868,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,869,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,870,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,871,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,872,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,873,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,874,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,875,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,876,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,877,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,878,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,879,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,880,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,881,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,882,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,883,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,884,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,885,num_cuadra tipo_abreviatura observacion
+tg_vias,886,num_cuadra tipo_abreviatura observacion
+tg_vias,887,num_cuadra tipo_abreviatura observacion
+tg_vias,888,num_cuadra tipo_abreviatura observacion
+tg_vias,889,observac tipo_abreviatura observacion
+tg_vias,890,num_cuadra tipo_abreviatura observacion
+tg_vias,891,observac tipo_abreviatura observacion
+tg_vias,892,num_cuadra tipo_abreviatura observacion
+tg_vias,893,num_cuadra tipo_abreviatura observacion
+tg_vias,894,observac tipo_abreviatura observacion
+tg_vias,895,num_cuadra tipo_abreviatura observacion
+tg_vias,896,observac tipo_abreviatura observacion
+tg_vias,897,num_cuadra tipo_abreviatura observacion
+tg_vias,898,num_cuadra tipo_abreviatura observacion
+tg_vias,899,num_cuadra tipo_abreviatura observacion
+tg_vias,900,num_cuadra tipo_abreviatura observacion
+tg_vias,901,num_cuadra tipo_abreviatura observacion
+tg_vias,902,num_cuadra tipo_abreviatura observacion
+tg_vias,903,num_cuadra tipo_abreviatura observacion
+tg_vias,904,num_cuadra tipo_abreviatura observacion
+tg_vias,905,num_cuadra tipo_abreviatura observacion
+tg_vias,906,num_cuadra tipo_abreviatura observacion
+tg_vias,907,num_cuadra tipo_abreviatura observacion
+tg_vias,908,num_cuadra tipo_abreviatura observacion
+tg_vias,909,num_cuadra tipo_abreviatura observacion
+tg_vias,910,num_cuadra tipo_abreviatura observacion
+tg_vias,911,num_cuadra tipo_abreviatura observacion
+tg_vias,912,num_cuadra tipo_abreviatura observacion
+tg_vias,913,observac tipo_abreviatura observacion
+tg_vias,914,num_cuadra tipo_abreviatura observacion
+tg_vias,915,num_cuadra tipo_abreviatura observacion
+tg_vias,916,num_cuadra tipo_abreviatura observacion
+tg_vias,917,num_cuadra tipo_abreviatura observacion
+tg_vias,918,num_cuadra tipo_abreviatura observacion
+tg_vias,919,num_cuadra tipo_abreviatura observacion
+tg_vias,920,observac tipo_abreviatura observacion
+tg_vias,921,observac tipo_abreviatura observacion
+tg_vias,922,num_cuadra tipo_abreviatura observacion
+tg_vias,923,num_cuadra tipo_abreviatura observacion
+tg_vias,924,num_cuadra tipo_abreviatura observacion
+tg_vias,925,num_cuadra tipo_abreviatura observacion
+tg_vias,926,num_cuadra tipo_abreviatura observacion
+tg_vias,927,observac tipo_abreviatura observacion
+tg_vias,928,num_cuadra tipo_abreviatura observacion
+tg_vias,929,num_cuadra tipo_abreviatura observacion
+tg_vias,930,num_cuadra tipo_abreviatura observacion
+tg_vias,931,num_cuadra tipo_abreviatura observacion
+tg_vias,932,num_cuadra tipo_abreviatura observacion
+tg_vias,933,observac tipo_abreviatura observacion
+tg_vias,934,num_cuadra tipo_abreviatura observacion
+tg_vias,935,num_cuadra tipo_abreviatura observacion
+tg_vias,936,num_cuadra tipo_abreviatura observacion
+tg_vias,937,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,938,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,939,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,940,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,941,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,942,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,943,observac tipo_abreviatura clasificacion observacion
+tg_vias,944,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,945,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,946,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,947,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,948,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,949,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,950,num_cuadra tipo_abreviatura observacion
+tg_vias,951,observac tipo_abreviatura observacion
+tg_vias,952,num_cuadra tipo_abreviatura observacion
+tg_vias,953,num_cuadra tipo_abreviatura observacion
+tg_vias,954,num_cuadra tipo_abreviatura observacion
+tg_vias,955,num_cuadra tipo_abreviatura observacion
+tg_vias,956,num_cuadra tipo_abreviatura observacion
+tg_vias,957,num_cuadra tipo_abreviatura observacion
+tg_vias,958,num_cuadra tipo_abreviatura observacion
+tg_vias,959,num_cuadra tipo_abreviatura observacion
+tg_vias,960,num_cuadra tipo_abreviatura observacion
+tg_vias,961,observac tipo_abreviatura observacion
+tg_vias,962,observac tipo_abreviatura observacion
+tg_vias,963,num_cuadra tipo_abreviatura observacion
+tg_vias,964,num_cuadra tipo_abreviatura observacion
+tg_vias,965,observac tipo_abreviatura observacion
+tg_vias,966,observac tipo_abreviatura observacion
+tg_vias,967,observac tipo_abreviatura observacion
+tg_vias,968,num_cuadra tipo_abreviatura observacion
+tg_vias,969,observac tipo_abreviatura observacion
+tg_vias,970,num_cuadra tipo_abreviatura observacion
+tg_vias,971,num_cuadra tipo_abreviatura observacion
+tg_vias,972,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,973,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,974,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,975,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,976,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,977,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,978,observac tipo_abreviatura clasificacion observacion
+tg_vias,979,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,980,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,981,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,982,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,983,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,984,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,985,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,986,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,987,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,988,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,989,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,990,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,991,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,992,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,993,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,994,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,995,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,996,num_cuadra tipo_abreviatura observacion
+tg_vias,997,observac tipo_abreviatura observacion
+tg_vias,998,observac tipo_abreviatura observacion
+tg_vias,999,num_cuadra tipo_abreviatura observacion
+tg_vias,1000,num_cuadra tipo_abreviatura observacion
+tg_vias,1001,observac tipo_abreviatura observacion
+tg_vias,1002,num_cuadra tipo_abreviatura observacion
+tg_vias,1003,num_cuadra tipo_abreviatura observacion
+tg_vias,1004,num_cuadra tipo_abreviatura observacion
+tg_vias,1005,num_cuadra tipo_abreviatura observacion
+tg_vias,1006,num_cuadra tipo_abreviatura observacion
+tg_vias,1007,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1008,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1009,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1010,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1011,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1012,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1013,observac tipo_abreviatura observacion
+tg_vias,1014,observac tipo_abreviatura observacion
+tg_vias,1015,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1016,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1017,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1018,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1019,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1020,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1021,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1022,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1023,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1024,tipo_abreviatura observacion
+tg_vias,1025,tipo_abreviatura observacion
+tg_vias,1026,tipo_abreviatura observacion
+tg_vias,1027,tipo_abreviatura observacion
+tg_vias,1028,num_cuadra tipo_abreviatura observacion
+tg_vias,1029,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1030,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1031,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1032,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1033,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1034,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1035,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1036,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1037,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1038,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1039,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1040,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1041,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1042,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1043,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1044,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1045,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1046,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1047,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1048,tipo_abreviatura observacion
+tg_vias,1049,num_cuadra tipo_abreviatura observacion
+tg_vias,1050,num_cuadra tipo_abreviatura observacion
+tg_vias,1051,num_cuadra tipo_abreviatura observacion
+tg_vias,1052,num_cuadra tipo_abreviatura observacion
+tg_vias,1053,num_cuadra tipo_abreviatura observacion
+tg_vias,1054,num_cuadra tipo_abreviatura observacion
+tg_vias,1055,num_cuadra tipo_abreviatura observacion
+tg_vias,1056,num_cuadra tipo_abreviatura observacion
+tg_vias,1057,num_cuadra tipo_abreviatura observacion
+tg_vias,1058,num_cuadra tipo_abreviatura observacion
+tg_vias,1059,num_cuadra tipo_abreviatura observacion
+tg_vias,1060,num_cuadra tipo_abreviatura observacion
+tg_vias,1061,num_cuadra tipo_abreviatura observacion
+tg_vias,1062,num_cuadra tipo_abreviatura observacion
+tg_vias,1063,num_cuadra tipo_abreviatura observacion
+tg_vias,1064,num_cuadra tipo_abreviatura observacion
+tg_vias,1065,num_cuadra tipo_abreviatura observacion
+tg_vias,1066,num_cuadra tipo_abreviatura observacion
+tg_vias,1067,num_cuadra tipo_abreviatura observacion
+tg_vias,1068,num_cuadra tipo_abreviatura observacion
+tg_vias,1069,num_cuadra tipo_abreviatura observacion
+tg_vias,1070,num_cuadra tipo_abreviatura observacion
+tg_vias,1071,observac tipo_abreviatura observacion
+tg_vias,1072,num_cuadra tipo_abreviatura observacion
+tg_vias,1073,num_cuadra tipo_abreviatura observacion
+tg_vias,1074,num_cuadra tipo_abreviatura observacion
+tg_vias,1075,num_cuadra tipo_abreviatura observacion
+tg_vias,1076,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1077,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1078,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1079,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1080,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1081,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1082,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1083,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1084,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1085,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1086,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1087,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1088,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1089,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1090,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1091,observac tipo_abreviatura clasificacion observacion
+tg_vias,1092,observac tipo_abreviatura clasificacion observacion
+tg_vias,1093,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1094,tipo codigo tipo_abreviatura
+tg_vias,1095,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1096,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1097,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1098,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1099,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1100,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1101,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1102,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1103,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1104,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1105,tipo codigo tipo_abreviatura
+tg_vias,1106,tipo codigo tipo_abreviatura clasificacion
+tg_vias,1107,tipo codigo tipo_abreviatura
+tg_vias,1108,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1109,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1110,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1111,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1112,tipo codigo tipo_abreviatura
+tg_vias,1113,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1114,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1115,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1116,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1117,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1118,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1119,observac tipo_abreviatura clasificacion observacion
+tg_vias,1120,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1121,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1122,observac tipo_abreviatura clasificacion observacion
+tg_vias,1123,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1124,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1125,observac tipo_abreviatura clasificacion observacion
+tg_vias,1126,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1127,tipo_abreviatura clasificacion observacion
+tg_vias,1128,tipo_abreviatura clasificacion observacion
+tg_vias,1129,tipo_abreviatura clasificacion observacion
+tg_vias,1130,tipo_abreviatura observacion
+tg_vias,1131,num_cuadra tipo_abreviatura observacion
+tg_vias,1132,num_cuadra tipo_abreviatura observacion
+tg_vias,1133,num_cuadra tipo_abreviatura observacion
+tg_vias,1134,num_cuadra tipo_abreviatura observacion
+tg_vias,1135,num_cuadra tipo_abreviatura observacion
+tg_vias,1136,observac tipo_abreviatura observacion
+tg_vias,1137,num_cuadra tipo_abreviatura observacion
+tg_vias,1138,tipo_abreviatura observacion
+tg_vias,1139,num_cuadra tipo_abreviatura observacion
+tg_vias,1140,num_cuadra tipo_abreviatura observacion
+tg_vias,1141,num_cuadra tipo_abreviatura observacion
+tg_vias,1142,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1143,num_cuadra tipo_abreviatura observacion
+tg_vias,1144,num_cuadra tipo_abreviatura observacion
+tg_vias,1145,num_cuadra tipo_abreviatura observacion
+tg_vias,1146,num_cuadra tipo_abreviatura observacion
+tg_vias,1147,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1148,num_cuadra tipo_abreviatura observacion
+tg_vias,1149,num_cuadra tipo_abreviatura observacion
+tg_vias,1150,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1151,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1152,num_cuadra tipo_abreviatura observacion
+tg_vias,1153,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1154,tipo_abreviatura observacion
+tg_vias,1155,tipo_abreviatura observacion
+tg_vias,1156,observac tipo_abreviatura observacion
+tg_vias,1157,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1158,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1159,observac tipo_abreviatura observacion
+tg_vias,1160,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1161,num_cuadra tipo_abreviatura observacion
+tg_vias,1162,tipo_abreviatura observacion
+tg_vias,1163,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1164,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1165,num_cuadra tipo_abreviatura observacion
+tg_vias,1166,num_cuadra tipo_abreviatura observacion
+tg_vias,1167,num_cuadra tipo_abreviatura observacion
+tg_vias,1168,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1169,observac tipo_abreviatura observacion
+tg_vias,1170,tipo_abreviatura observacion
+tg_vias,1171,observac tipo_abreviatura observacion
+tg_vias,1172,num_cuadra tipo_abreviatura observacion
+tg_vias,1173,num_cuadra tipo_abreviatura observacion
+tg_vias,1174,num_cuadra tipo_abreviatura observacion
+tg_vias,1175,num_cuadra tipo_abreviatura observacion
+tg_vias,1176,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1177,num_cuadra tipo_abreviatura observacion
+tg_vias,1178,num_cuadra tipo_abreviatura observacion
+tg_vias,1179,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1180,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1181,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1182,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1183,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1184,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1185,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1186,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1187,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1188,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1189,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1190,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1191,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1192,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1193,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1194,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1195,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1196,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1197,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1198,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1199,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1200,tipo_abreviatura observacion
+tg_vias,1201,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1202,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1203,num_cuadra tipo_abreviatura observacion
+tg_vias,1204,num_cuadra tipo_abreviatura observacion
+tg_vias,1205,observac tipo_abreviatura observacion
+tg_vias,1206,observac tipo_abreviatura observacion
+tg_vias,1207,observac tipo_abreviatura observacion
+tg_vias,1208,num_cuadra tipo_abreviatura observacion
+tg_vias,1209,observac tipo_abreviatura observacion
+tg_vias,1210,num_cuadra tipo_abreviatura observacion
+tg_vias,1211,num_cuadra tipo_abreviatura observacion
+tg_vias,1212,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,1213,num_cuadra tipo_abreviatura observacion
+tg_vias,1214,num_cuadra tipo_abreviatura observacion
+tg_vias,1215,num_cuadra tipo_abreviatura observacion
+tg_vias,1216,num_cuadra tipo_abreviatura observacion
+tg_vias,1217,num_cuadra tipo_abreviatura observacion
+tg_vias,1218,num_cuadra tipo_abreviatura observacion
+tg_vias,1219,num_cuadra tipo_abreviatura observacion
+tg_vias,1220,num_cuadra tipo_abreviatura observacion
+tg_vias,1221,observac tipo_abreviatura observacion
+tg_vias,1222,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,1223,observac tipo_abreviatura observacion
+tg_vias,1224,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1225,tipo_abreviatura observacion
+tg_vias,1226,tipo_abreviatura observacion
+tg_vias,1227,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1228,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1229,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1230,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura clasificacion
+tg_vias,1231,observac tipo_abreviatura observacion
+tg_vias,1232,num_cuadra tipo_abreviatura observacion
+tg_vias,1233,num_cuadra tipo_abreviatura observacion
+tg_vias,1234,observac tipo_abreviatura observacion
+tg_vias,1235,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1236,observac tipo_abreviatura observacion
+tg_vias,1237,num_cuadra tipo_abreviatura observacion
+tg_vias,1238,observac tipo_abreviatura observacion
+tg_vias,1239,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1240,observac tipo_abreviatura observacion
+tg_vias,1241,observac tipo_abreviatura observacion
+tg_vias,1242,tipo_abreviatura observacion
+tg_vias,1243,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1244,num_cuadra tipo_abreviatura observacion
+tg_vias,1245,num_cuadra tipo_abreviatura observacion
+tg_vias,1246,num_cuadra tipo_abreviatura observacion
+tg_vias,1247,num_cuadra tipo_abreviatura observacion
+tg_vias,1248,num_cuadra tipo_abreviatura observacion
+tg_vias,1249,tipo_abreviatura observacion
+tg_vias,1250,num_cuadra tipo_abreviatura observacion
+tg_vias,1251,num_cuadra tipo_abreviatura observacion
+tg_vias,1252,num_cuadra tipo_abreviatura observacion
+tg_vias,1253,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1254,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1255,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1256,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1257,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1258,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1259,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1260,observac tipo_abreviatura clasificacion observacion
+tg_vias,1261,observac tipo_abreviatura clasificacion observacion
+tg_vias,1262,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1263,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1264,observac tipo_abreviatura observacion
+tg_vias,1265,num_cuadra tipo_abreviatura observacion
+tg_vias,1266,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1267,num_cuadra tipo_abreviatura observacion
+tg_vias,1268,num_cuadra tipo_abreviatura observacion
+tg_vias,1269,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1270,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1271,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1272,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1273,observac tipo_abreviatura observacion
+tg_vias,1274,observac tipo_abreviatura observacion
+tg_vias,1275,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1276,observac tipo_abreviatura observacion
+tg_vias,1277,observac tipo_abreviatura observacion
+tg_vias,1278,observac tipo_abreviatura observacion
+tg_vias,1279,num_cuadra tipo_abreviatura observacion
+tg_vias,1280,observac num_cuadra tipo_abreviatura observacion
+tg_vias,1281,num_cuadra tipo_abreviatura observacion
+tg_vias,1282,num_cuadra tipo_abreviatura observacion
+tg_vias,1283,num_cuadra tipo_abreviatura observacion
+tg_vias,1284,num_cuadra tipo_abreviatura observacion
+tg_vias,1285,num_cuadra tipo_abreviatura observacion
+tg_vias,1286,num_cuadra tipo_abreviatura observacion
+tg_vias,1287,observac tipo_abreviatura observacion
+tg_vias,1288,observac tipo_abreviatura observacion
+tg_vias,1289,num_cuadra tipo_abreviatura observacion
+tg_vias,1290,tipo_abreviatura observacion
+tg_vias,1291,tipo_abreviatura clasificacion observacion
+tg_vias,1292,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1293,tipo_abreviatura clasificacion observacion
+tg_vias,1294,tipo codigo tipo_abreviatura
+tg_vias,1295,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1296,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1297,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1298,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1299,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1300,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1301,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1302,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1303,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1304,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1305,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1306,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1307,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1308,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1309,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1310,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1311,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1312,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1313,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1314,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1315,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1316,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1317,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1318,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1319,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1320,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1321,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1322,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1323,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1324,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1325,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1326,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1327,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1328,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1329,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1330,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1331,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1332,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1333,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1334,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1335,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1336,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1337,observac tipo_abreviatura clasificacion observacion
+tg_vias,1338,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1339,observac tipo_abreviatura clasificacion observacion
+tg_vias,1340,observac tipo_abreviatura clasificacion observacion
+tg_vias,1341,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1342,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1343,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1344,tipo_abreviatura clasificacion observacion
+tg_vias,1345,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1346,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1347,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1348,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1349,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1350,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1351,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1352,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1353,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1354,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1355,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1356,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1357,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1358,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1359,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1360,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1361,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1362,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1363,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1364,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1365,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1366,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1367,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1368,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1369,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1370,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1371,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1372,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1373,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1374,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1375,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1376,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1377,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1378,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1379,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1380,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1381,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1382,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1383,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1384,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1385,observac tipo_abreviatura clasificacion observacion
+tg_vias,1386,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1387,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1388,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1389,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1390,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1391,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1392,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1393,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1394,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1395,tipo_abreviatura clasificacion observacion
+tg_vias,1396,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1397,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1398,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1399,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1400,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1401,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1402,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1403,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1404,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1405,tipo_abreviatura clasificacion observacion
+tg_vias,1406,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1407,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1408,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1409,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1410,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1411,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1412,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1413,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1414,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1415,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1416,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1417,observac tipo_abreviatura clasificacion observacion
+tg_vias,1418,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1419,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1420,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1421,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1422,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1423,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1424,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1425,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1426,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1427,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1428,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1429,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1430,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1431,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1432,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1433,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1434,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1435,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1436,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1437,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1438,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1439,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1440,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1441,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1442,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1443,observac tipo_abreviatura clasificacion observacion
+tg_vias,1444,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1445,observac tipo_abreviatura clasificacion observacion
+tg_vias,1446,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1447,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1448,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1449,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1450,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1451,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1452,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1453,observac tipo_abreviatura clasificacion observacion
+tg_vias,1454,observac tipo_abreviatura clasificacion observacion
+tg_vias,1455,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1456,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1457,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1458,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1459,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1460,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1461,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1462,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1463,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1464,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1465,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1466,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1467,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1468,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1469,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1470,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1471,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1472,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1473,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1474,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1475,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1476,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1477,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1478,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1479,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1480,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1481,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1482,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1483,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1484,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1485,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1486,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1487,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1488,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1489,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1490,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1491,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1492,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1493,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1494,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1495,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1496,geometry codigo observac cod_via
+tg_vias,1497,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1498,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1499,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1500,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1501,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1502,tipo_abreviatura clasificacion observacion
+tg_vias,1503,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1504,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1505,observac tipo_abreviatura clasificacion observacion
+tg_vias,1506,observac tipo_abreviatura clasificacion observacion
+tg_vias,1507,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1508,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1509,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1510,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1511,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1512,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1513,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1514,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1515,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1516,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1517,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1518,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1519,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1520,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1521,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1522,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1523,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1524,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1525,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1526,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1527,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1528,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1529,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1530,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1531,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1532,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1533,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1534,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1535,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1536,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1537,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1538,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1539,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1540,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1541,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1542,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1543,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1544,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1545,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1546,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1547,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1548,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1549,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1550,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1551,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1552,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1553,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1554,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1555,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1556,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1557,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1558,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1559,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1560,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1561,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1562,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1563,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1564,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1565,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1566,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1567,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1568,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1569,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1570,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1571,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1572,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1573,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1574,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1575,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1576,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1577,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1578,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1579,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1580,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1581,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1582,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1583,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1584,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1585,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1586,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1587,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1588,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1589,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1590,tipo_abreviatura clasificacion observacion
+tg_vias,1591,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1592,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1593,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1594,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1595,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1596,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1597,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1598,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1599,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1600,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1601,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1602,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1603,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1604,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1605,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1606,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1607,observac tipo_abreviatura clasificacion observacion
+tg_vias,1608,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1609,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1610,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1611,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1612,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1613,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1614,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1615,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1616,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1617,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1618,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1619,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1620,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1621,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1622,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1623,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1624,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1625,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1626,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1627,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1628,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1629,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1630,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1631,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1632,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1633,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1634,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1635,tipo_abreviatura clasificacion observacion
+tg_vias,1636,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1637,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1638,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1639,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1640,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1641,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1642,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1643,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1644,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1645,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1646,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1647,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1648,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1649,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1650,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1651,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1652,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1653,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1654,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1655,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1656,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1657,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1658,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1659,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1660,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1661,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1662,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1663,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1664,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1665,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1666,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1667,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1668,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1669,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1670,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1671,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1672,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1673,tipo_abreviatura clasificacion observacion
+tg_vias,1674,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1675,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1676,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1677,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1678,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1679,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1680,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1681,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1682,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1683,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1684,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1685,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1686,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1687,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1688,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1689,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1690,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1691,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1692,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1693,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1694,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1695,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1696,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1697,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1698,tipo_abreviatura clasificacion observacion
+tg_vias,1699,tipo_abreviatura clasificacion observacion
+tg_vias,1700,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1701,observac tipo_abreviatura clasificacion observacion
+tg_vias,1702,observac tipo_abreviatura clasificacion observacion
+tg_vias,1703,observac tipo_abreviatura clasificacion observacion
+tg_vias,1704,tipo_abreviatura clasificacion observacion
+tg_vias,1705,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1706,observac tipo_abreviatura clasificacion observacion
+tg_vias,1707,tipo_abreviatura clasificacion observacion
+tg_vias,1708,tipo_abreviatura clasificacion observacion
+tg_vias,1709,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1710,tipo_abreviatura clasificacion observacion
+tg_vias,1711,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1712,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1713,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1714,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1715,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1716,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1717,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1718,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1719,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1720,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1721,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1722,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1723,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1724,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1725,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1726,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1727,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1728,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1729,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1730,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1731,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1732,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1733,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1734,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1735,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1736,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1737,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1738,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1739,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1740,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1741,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1742,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1743,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1744,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1745,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1746,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1747,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1748,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1749,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1750,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1751,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1752,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1753,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1754,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1755,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1756,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1757,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1758,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1759,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1760,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1761,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1762,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1763,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1764,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1765,tipo_abreviatura clasificacion observacion
+tg_vias,1766,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1767,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1768,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1769,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1770,observac tipo_abreviatura clasificacion observacion
+tg_vias,1771,observac tipo_abreviatura clasificacion observacion
+tg_vias,1772,observac tipo_abreviatura clasificacion observacion
+tg_vias,1773,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1774,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1775,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1776,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1777,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1778,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1779,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1780,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1781,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1782,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1783,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1784,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1785,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1786,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1787,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1788,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1789,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1790,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1791,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1792,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1793,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1794,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1795,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1796,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1797,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1798,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1799,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1800,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1801,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1802,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1803,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1804,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1805,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1806,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1807,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1808,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1809,tipo_abreviatura clasificacion observacion
+tg_vias,1810,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1811,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1812,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1813,observac tipo_abreviatura clasificacion observacion
+tg_vias,1814,observac tipo_abreviatura clasificacion observacion
+tg_vias,1815,observac tipo_abreviatura clasificacion observacion
+tg_vias,1816,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1817,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1818,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1819,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1820,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1821,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1822,tipo_abreviatura clasificacion observacion
+tg_vias,1823,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1824,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1825,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1826,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1827,tipo_abreviatura clasificacion observacion
+tg_vias,1828,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1829,observac tipo_abreviatura clasificacion observacion
+tg_vias,1830,geometry codigo observac cod_via
+tg_vias,1831,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1832,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1833,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1834,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1835,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1836,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1837,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1838,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1839,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1840,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1841,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1842,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1843,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1844,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1845,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1846,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1847,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1848,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1849,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1850,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1851,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1852,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1853,tipo_abreviatura clasificacion observacion
+tg_vias,1854,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1855,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1856,observac tipo_abreviatura clasificacion observacion
+tg_vias,1857,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1858,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1859,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1860,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1861,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1862,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1863,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1864,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1865,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1866,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1867,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1868,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1869,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1870,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1871,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1872,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1873,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1874,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1875,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1876,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,1877,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1878,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1879,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1880,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1881,tipo_abreviatura clasificacion observacion
+tg_vias,1882,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1883,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1884,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1885,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1886,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1887,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1888,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1889,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1890,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1891,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1892,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1893,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1894,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1895,tipo_abreviatura clasificacion observacion
+tg_vias,1896,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1897,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1898,observac tipo_abreviatura clasificacion observacion
+tg_vias,1899,observac tipo_abreviatura clasificacion observacion
+tg_vias,1900,tipo_abreviatura clasificacion observacion
+tg_vias,1901,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1902,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1903,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1904,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1905,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1906,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1907,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1908,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1909,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1910,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1911,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1912,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1913,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1914,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1915,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1916,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1917,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1918,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1919,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1920,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1921,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1922,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1923,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1924,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1925,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1926,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1927,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1928,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,1929,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1930,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1931,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1932,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1933,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1934,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1935,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1936,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1937,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1938,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1939,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1940,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1941,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1942,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1943,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1944,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1945,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1946,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1947,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1948,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1949,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1950,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1951,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,1952,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1953,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1954,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1955,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1956,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1957,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1958,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1959,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1960,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1961,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1962,tipo_abreviatura clasificacion observacion
+tg_vias,1963,observac tipo_abreviatura clasificacion observacion
+tg_vias,1964,observac tipo_abreviatura clasificacion observacion
+tg_vias,1965,observac tipo_abreviatura clasificacion observacion
+tg_vias,1966,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1967,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1968,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1969,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1970,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1971,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1972,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1973,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1974,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1975,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1976,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1977,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1978,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1979,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1980,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1981,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1982,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1983,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1984,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1985,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1986,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1987,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1988,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1989,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1990,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1991,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1992,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1993,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1994,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1995,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1996,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1997,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1998,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,1999,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2000,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2001,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2002,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2003,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2004,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2005,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2006,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2007,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2008,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2009,tipo codigo observac cod_via nomenclatura clasificacion observacion
+tg_vias,2010,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2011,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2012,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2013,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,2014,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2015,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2016,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2017,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,2018,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2019,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2020,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2021,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2022,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2023,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2024,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2025,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2026,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2027,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2028,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2029,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2030,geometry codigo observac cod_via
+tg_vias,2031,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2032,observac tipo_abreviatura clasificacion observacion
+tg_vias,2033,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2034,geometry tipo codigo observac cod_via nomenclatura tipo_abreviatura
+tg_vias,2035,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2036,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2037,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2038,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2039,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2040,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2041,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2042,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2043,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2044,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2045,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2046,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2047,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2048,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2049,geometry codigo observac cod_via
+tg_vias,2050,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2051,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2052,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2053,geometry codigo observac cod_via
+tg_vias,2054,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2055,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2056,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2057,geometry codigo observac cod_via
+tg_vias,2058,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2059,geometry codigo observac cod_via
+tg_vias,2060,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2061,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2062,geometry codigo observac cod_via
+tg_vias,2063,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2064,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2065,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2066,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2067,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2068,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2069,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2070,geometry codigo observac cod_via
+tg_vias,2071,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2072,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2073,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2074,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2075,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2076,geometry codigo observac cod_via
+tg_vias,2077,geometry codigo observac cod_via
+tg_vias,2078,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2079,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2080,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2081,geometry codigo observac cod_via
+tg_vias,2082,geometry codigo observac cod_via
+tg_vias,2083,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2084,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2085,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2086,geometry codigo observac cod_via
+tg_vias,2087,geometry codigo observac cod_via
+tg_vias,2088,geometry codigo observac cod_via
+tg_vias,2089,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2090,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2091,observac tipo_abreviatura clasificacion observacion
+tg_vias,2092,observac tipo_abreviatura clasificacion observacion
+tg_vias,2093,observac tipo_abreviatura clasificacion observacion
+tg_vias,2094,tipo_abreviatura clasificacion observacion
+tg_vias,2095,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2096,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2097,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2098,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2099,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2100,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2101,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2102,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2103,geometry codigo observac cod_via
+tg_vias,2104,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2105,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2106,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2107,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2108,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2109,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2110,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2111,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2112,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2113,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2114,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2115,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2116,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2117,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2118,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2119,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2120,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2121,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2122,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2123,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2124,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2125,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2126,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2127,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2128,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2129,geometry codigo observac cod_via
+tg_vias,2130,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2131,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2132,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2133,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2134,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2135,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2136,tipo_abreviatura clasificacion observacion
+tg_vias,2137,observac tipo_abreviatura clasificacion observacion
+tg_vias,2138,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2139,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2140,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2141,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2142,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2143,geometry codigo observac cod_via
+tg_vias,2144,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2145,geometry codigo observac cod_via
+tg_vias,2146,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2147,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2148,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2149,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2150,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2151,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2152,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2153,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2154,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2155,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2156,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2157,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2158,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2159,geometry codigo observac cod_via
+tg_vias,2160,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2161,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2162,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2163,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2164,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2165,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2166,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2167,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2168,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2169,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2170,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2171,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2172,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2173,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2174,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2175,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2176,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2177,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2178,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2179,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2180,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2181,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2182,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2183,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2184,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2185,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2186,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2187,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2188,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2189,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2190,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2191,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2192,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2193,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2194,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2195,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2196,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2197,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2198,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2199,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2200,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2201,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2202,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2203,observac tipo_abreviatura clasificacion observacion
+tg_vias,2204,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2205,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2206,geometry codigo observac cod_via
+tg_vias,2207,geometry codigo observac cod_via
+tg_vias,2208,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2209,geometry codigo observac cod_via
+tg_vias,2210,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2211,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2212,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2213,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2214,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2215,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2216,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2217,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2218,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2219,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2220,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2221,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2222,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2223,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2224,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2225,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2226,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2227,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2228,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2229,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2230,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2231,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2232,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2233,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2234,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2235,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2236,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2237,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2238,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2239,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2240,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2241,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2242,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2243,observac tipo_abreviatura clasificacion observacion
+tg_vias,2244,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2245,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2246,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2247,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2248,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2249,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2250,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2251,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2252,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2253,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2254,tipo_abreviatura clasificacion observacion
+tg_vias,2255,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2256,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2257,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2258,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2259,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2260,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2261,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2262,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2263,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2264,geometry codigo observac cod_via
+tg_vias,2265,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2266,tipo_abreviatura clasificacion observacion
+tg_vias,2267,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2268,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2269,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2270,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2271,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2272,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2273,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2274,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2275,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2276,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2277,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2278,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2279,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2280,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2281,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2282,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2283,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2284,tipo_abreviatura clasificacion observacion
+tg_vias,2285,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2286,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2287,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2288,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2289,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2290,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2291,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2292,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2293,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2294,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2295,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2296,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2297,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2298,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2299,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2300,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2301,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2302,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2303,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2304,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2305,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2306,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2307,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2308,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2309,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2310,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2311,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2312,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2313,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2314,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2315,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2316,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2317,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2318,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2319,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2320,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2321,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2322,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2323,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2324,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2325,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2326,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2327,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2328,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2329,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2330,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2331,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2332,observac tipo_abreviatura clasificacion observacion
+tg_vias,2333,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2334,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2335,tipo_abreviatura clasificacion observacion
+tg_vias,2336,tipo_abreviatura clasificacion observacion
+tg_vias,2337,tipo_abreviatura clasificacion observacion
+tg_vias,2338,observac tipo_abreviatura clasificacion observacion
+tg_vias,2339,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2340,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2341,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2342,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2343,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2344,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2345,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2346,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2347,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2348,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2349,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2350,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2351,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2352,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2353,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2354,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2355,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2356,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2357,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2358,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2359,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2360,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2361,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2362,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2363,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2364,observac tipo_abreviatura clasificacion observacion
+tg_vias,2365,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2366,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2367,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2368,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2369,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2370,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2371,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2372,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2373,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2374,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2375,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2376,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2377,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2378,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2379,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2380,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2381,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2382,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2383,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2384,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2385,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2386,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2387,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2388,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2389,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2390,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2391,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2392,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2393,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2394,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2395,observac tipo_abreviatura clasificacion observacion
+tg_vias,2396,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2397,observac tipo_abreviatura clasificacion observacion
+tg_vias,2398,geometry codigo observac cod_via
+tg_vias,2399,geometry codigo observac cod_via
+tg_vias,2400,geometry codigo observac cod_via
+tg_vias,2401,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2402,observac tipo_abreviatura clasificacion observacion
+tg_vias,2403,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2404,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2405,geometry codigo observac cod_via
+tg_vias,2406,observac tipo_abreviatura clasificacion observacion
+tg_vias,2407,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2408,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2409,observac tipo_abreviatura clasificacion observacion
+tg_vias,2410,observac tipo_abreviatura clasificacion observacion
+tg_vias,2411,tipo_abreviatura clasificacion observacion
+tg_vias,2412,observac tipo_abreviatura clasificacion observacion
+tg_vias,2413,observac tipo_abreviatura clasificacion observacion
+tg_vias,2414,observac tipo_abreviatura clasificacion observacion
+tg_vias,2415,observac tipo_abreviatura clasificacion observacion
+tg_vias,2416,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2417,observac tipo_abreviatura clasificacion observacion
+tg_vias,2418,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2419,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2420,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2421,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2422,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2423,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2424,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2425,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2426,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2427,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2428,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2429,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2430,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2431,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2432,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2433,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2434,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2435,observac tipo_abreviatura clasificacion observacion
+tg_vias,2436,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2437,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2438,geometry codigo observac cod_via
+tg_vias,2439,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2440,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2441,observac tipo_abreviatura clasificacion observacion
+tg_vias,2442,observac tipo_abreviatura clasificacion observacion
+tg_vias,2443,observac tipo_abreviatura clasificacion observacion
+tg_vias,2444,tipo_abreviatura clasificacion observacion
+tg_vias,2445,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2446,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2447,observac tipo_abreviatura clasificacion observacion
+tg_vias,2448,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2449,observac tipo_abreviatura clasificacion observacion
+tg_vias,2450,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2451,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2452,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2453,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2454,observac tipo_abreviatura clasificacion observacion
+tg_vias,2455,tipo_abreviatura clasificacion observacion
+tg_vias,2456,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2457,tipo_abreviatura clasificacion observacion
+tg_vias,2458,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2459,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2460,observac tipo_abreviatura clasificacion observacion
+tg_vias,2461,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2462,observac tipo_abreviatura clasificacion observacion
+tg_vias,2463,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2464,tipo_abreviatura clasificacion observacion
+tg_vias,2465,tipo_abreviatura clasificacion observacion
+tg_vias,2466,observac tipo_abreviatura clasificacion observacion
+tg_vias,2467,tipo_abreviatura clasificacion observacion
+tg_vias,2468,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2469,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2470,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2471,tipo_abreviatura clasificacion observacion
+tg_vias,2472,tipo_abreviatura clasificacion observacion
+tg_vias,2473,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2474,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2475,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2476,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2477,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2478,observac tipo_abreviatura clasificacion observacion
+tg_vias,2479,tipo_abreviatura clasificacion observacion
+tg_vias,2480,observac tipo_abreviatura clasificacion observacion
+tg_vias,2481,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2482,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2483,observac tipo_abreviatura clasificacion observacion
+tg_vias,2484,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2485,observac tipo_abreviatura clasificacion observacion
+tg_vias,2486,tipo_abreviatura clasificacion observacion
+tg_vias,2487,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2488,observac tipo_abreviatura clasificacion observacion
+tg_vias,2489,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2490,observac tipo_abreviatura clasificacion observacion
+tg_vias,2491,observac tipo_abreviatura clasificacion observacion
+tg_vias,2492,observac tipo_abreviatura clasificacion observacion
+tg_vias,2493,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2494,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2495,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2496,tipo_abreviatura clasificacion observacion
+tg_vias,2497,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2498,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2499,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2500,tipo_abreviatura clasificacion observacion
+tg_vias,2501,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2502,observac tipo_abreviatura clasificacion observacion
+tg_vias,2503,observac tipo_abreviatura clasificacion observacion
+tg_vias,2504,observac tipo_abreviatura clasificacion observacion
+tg_vias,2505,tipo_abreviatura clasificacion observacion
+tg_vias,2506,observac tipo_abreviatura clasificacion observacion
+tg_vias,2507,observac tipo_abreviatura clasificacion observacion
+tg_vias,2508,observac tipo_abreviatura clasificacion observacion
+tg_vias,2509,observac tipo_abreviatura clasificacion observacion
+tg_vias,2510,observac tipo_abreviatura clasificacion observacion
+tg_vias,2511,observac tipo_abreviatura clasificacion observacion
+tg_vias,2512,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2513,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2514,observac tipo_abreviatura clasificacion observacion
+tg_vias,2515,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2516,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2517,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2518,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2519,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2520,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2521,observac tipo_abreviatura clasificacion observacion
+tg_vias,2522,observac tipo_abreviatura clasificacion observacion
+tg_vias,2523,observac tipo_abreviatura clasificacion observacion
+tg_vias,2524,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2525,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2526,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2527,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2528,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2529,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2530,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2531,geometry codigo observac cod_via
+tg_vias,2532,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2533,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2534,tipo_abreviatura clasificacion observacion
+tg_vias,2535,tipo_abreviatura clasificacion observacion
+tg_vias,2536,geometry codigo observac cod_via
+tg_vias,2537,geometry codigo observac cod_via
+tg_vias,2538,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2539,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2540,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2541,tipo_abreviatura clasificacion observacion
+tg_vias,2542,tipo_abreviatura clasificacion observacion
+tg_vias,2543,geometry codigo observac cod_via
+tg_vias,2544,tipo_abreviatura clasificacion observacion
+tg_vias,2545,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2546,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2547,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2548,observac tipo_abreviatura clasificacion observacion
+tg_vias,2549,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2550,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2551,observac tipo_abreviatura clasificacion observacion
+tg_vias,2552,tipo_abreviatura clasificacion observacion
+tg_vias,2553,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2554,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2555,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2556,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2557,observac tipo_abreviatura clasificacion observacion
+tg_vias,2558,observac tipo_abreviatura clasificacion observacion
+tg_vias,2559,observac tipo_abreviatura clasificacion observacion
+tg_vias,2560,tipo_abreviatura clasificacion observacion
+tg_vias,2561,observac tipo_abreviatura clasificacion observacion
+tg_vias,2562,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2563,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2564,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2565,observac tipo_abreviatura clasificacion observacion
+tg_vias,2566,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2567,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2568,observac tipo_abreviatura clasificacion observacion
+tg_vias,2569,tipo_abreviatura clasificacion observacion
+tg_vias,2570,geometry codigo observac cod_via
+tg_vias,2571,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2572,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2573,observac tipo_abreviatura clasificacion observacion
+tg_vias,2574,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2575,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2576,observac tipo_abreviatura clasificacion observacion
+tg_vias,2577,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2578,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2579,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2580,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2581,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2582,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2583,observac tipo_abreviatura clasificacion observacion
+tg_vias,2584,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2585,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2586,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2587,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2588,observac tipo_abreviatura clasificacion observacion
+tg_vias,2589,observac tipo_abreviatura clasificacion observacion
+tg_vias,2590,observac tipo_abreviatura clasificacion observacion
+tg_vias,2591,observac tipo_abreviatura clasificacion observacion
+tg_vias,2592,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2593,observac tipo_abreviatura clasificacion observacion
+tg_vias,2594,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2595,observac tipo_abreviatura clasificacion observacion
+tg_vias,2596,observac tipo_abreviatura clasificacion observacion
+tg_vias,2597,num_cuadra tipo_abreviatura observacion
+tg_vias,2598,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2599,tipo_abreviatura clasificacion observacion
+tg_vias,2600,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2601,tipo_abreviatura clasificacion observacion
+tg_vias,2602,tipo_abreviatura clasificacion observacion
+tg_vias,2603,tipo_abreviatura clasificacion observacion
+tg_vias,2604,tipo_abreviatura clasificacion observacion
+tg_vias,2605,tipo_abreviatura clasificacion observacion
+tg_vias,2606,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2607,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2608,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2609,observac tipo_abreviatura clasificacion observacion
+tg_vias,2610,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2611,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2612,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2613,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2614,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2615,observac tipo_abreviatura clasificacion observacion
+tg_vias,2616,observac tipo_abreviatura clasificacion observacion
+tg_vias,2617,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2618,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2619,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2620,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2621,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2622,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2623,observac tipo_abreviatura clasificacion observacion
+tg_vias,2624,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2625,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2626,geometry codigo observac cod_via
+tg_vias,2627,geometry codigo observac cod_via
+tg_vias,2628,geometry codigo observac cod_via
+tg_vias,2629,geometry codigo observac cod_via
+tg_vias,2630,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2631,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2632,observac tipo_abreviatura clasificacion observacion
+tg_vias,2633,observac tipo_abreviatura clasificacion observacion
+tg_vias,2634,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2635,observac tipo_abreviatura clasificacion observacion
+tg_vias,2636,observac tipo_abreviatura clasificacion observacion
+tg_vias,2637,num_cuadra tipo_abreviatura observacion
+tg_vias,2638,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2639,observac tipo_abreviatura clasificacion observacion
+tg_vias,2640,observac tipo_abreviatura clasificacion observacion
+tg_vias,2641,tipo_abreviatura clasificacion observacion
+tg_vias,2642,tipo_abreviatura clasificacion observacion
+tg_vias,2643,tipo_abreviatura clasificacion observacion
+tg_vias,2644,tipo_abreviatura clasificacion observacion
+tg_vias,2645,observac tipo_abreviatura clasificacion observacion
+tg_vias,2646,observac tipo_abreviatura clasificacion observacion
+tg_vias,2647,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2648,observac tipo_abreviatura clasificacion observacion
+tg_vias,2649,tipo_abreviatura clasificacion observacion
+tg_vias,2650,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2651,tipo_abreviatura clasificacion observacion
+tg_vias,2652,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2653,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2654,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2655,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2656,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2657,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2658,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,2659,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2660,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2661,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2662,tipo_abreviatura clasificacion observacion
+tg_vias,2663,tipo_abreviatura clasificacion observacion
+tg_vias,2664,geometry codigo observac cod_via
+tg_vias,2665,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2666,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2667,observac tipo_abreviatura clasificacion observacion
+tg_vias,2668,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2669,observac num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2670,observac tipo_abreviatura clasificacion observacion
+tg_vias,2671,geometry codigo observac cod_via
+tg_vias,2672,observac tipo_abreviatura clasificacion observacion
+tg_vias,2673,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2674,observac tipo_abreviatura clasificacion observacion
+tg_vias,2675,tipo_abreviatura clasificacion observacion
+tg_vias,2676,observac tipo_abreviatura clasificacion observacion
+tg_vias,2677,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2678,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2679,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2680,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2681,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2682,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2683,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2684,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2685,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2686,observac tipo_abreviatura clasificacion observacion
+tg_vias,2687,observac tipo_abreviatura clasificacion observacion
+tg_vias,2688,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2689,observac tipo_abreviatura clasificacion observacion
+tg_vias,2690,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2691,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2692,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2693,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2694,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2695,geometry tipo codigo observac num_cuadra cod_via nomenclatura tipo_abreviatura
+tg_vias,2696,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2697,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2698,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2699,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2700,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2701,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2702,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2703,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2704,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2705,geometry tipo codigo observac cod_via tipo_abreviatura
+tg_vias,2706,num_cuadra tipo_abreviatura clasificacion observacion
+tg_vias,2707,tipo codigo tipo_abreviatura clasificacion
+tg_vias,2708,tipo codigo tipo_abreviatura clasificacion

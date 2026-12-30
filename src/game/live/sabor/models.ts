@@ -1,0 +1,152 @@
+// What the street kitchens are made of: the ceviche cart with its ice and awning, plates of food, the courier's thermal box, hand-painted signs.
+import type { Game } from '../../game';
+import type { MeshData } from '../../../gfx/pack';
+import { MF } from '../../../gfx/materials';
+import { lathe, put, ring, rod } from '../../dressing';
+import { CASE, buildCart, isCart, type CartModel, type Coat } from './carts';
+import { fish } from './chalk';
+
+type RGB = [number, number, number];
+type V = number[];
+export type SaborModel = 'cart_ceviche' | 'cart_ceviche_glass' | 'plate_ceviche' | 'plate_anticucho' | 'skewer_raw' | 'skewer_done' | 'skewer_burnt' | 'coals' | 'thermal_box' | 'fork' | 'brush' | 'sign_board' | 'takeaway' | CartModel;
+
+/** the same small irregularities every time */
+export function dice(seed: number) { let s = seed >>> 0 || 1; return () => { s = (s + 0x6d2b79f5) >>> 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+/** box with chamfered edges and texture coordinates in metres; `at` is its centre */
+export function slab(h: V, at: V, mat: number, b = .004): MeshData {
+  const pos: number[] = [], nrm: number[] = [], uv: number[] = [], idx: number[] = [], c = Math.min(b, ...h.map(v => v * .8)), i3 = [0, 1, 2];
+  const face = (pts: V[], n: V) => { const o = pos.length / 3, l = Math.hypot(n[0], n[1], n[2]), m = n.map(v => v / l), a = i3.reduce((p, q) => Math.abs(m[q]) > Math.abs(m[p]) ? q : p, 0), u = a === 0 ? 2 : 0, v = a === 1 ? 2 : 1; const e1 = pts[1].map((x, k) => x - pts[0][k]), e2 = pts[2].map((x, k) => x - pts[0][k]), cr = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]], P = cr[0] * m[0] + cr[1] * m[1] + cr[2] * m[2] < 0 ? [...pts].reverse() : pts; for (const p of P) { pos.push(p[0] + at[0], p[1] + at[1], p[2] + at[2]); nrm.push(m[0], m[1], m[2]); uv.push(p[u] + at[u], p[v] + at[v]); } for (let k = 1; k + 1 < P.length; k++) idx.push(o, o + k, o + k + 1); };
+  const S = [-1, 1];
+  for (const a of i3) for (const s of S) { const u = (a + 1) % 3, v = (a + 2) % 3, q = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => { const p = [0, 0, 0]; p[a] = s * h[a]; p[u] = x * (h[u] - c); p[v] = y * (h[v] - c); return p; }), n = [0, 0, 0]; n[a] = s; face(q, n); }
+  for (const a of i3) for (const s of S) for (const t of S) { const u = (a + 1) % 3, v = (a + 2) % 3, q = [[-1, 0], [1, 0], [1, 1], [-1, 1]].map(([x, w]) => { const p = [0, 0, 0]; p[a] = x * (h[a] - c); p[u] = s * (w ? h[u] - c : h[u]); p[v] = t * (w ? h[v] : h[v] - c); return p; }), n = [0, 0, 0]; n[u] = s; n[v] = t; face(q, n); }
+  for (const x of S) for (const y of S) for (const z of S) face([[x * h[0], y * (h[1] - c), z * (h[2] - c)], [x * (h[0] - c), y * h[1], z * (h[2] - c)], [x * (h[0] - c), y * (h[1] - c), z * h[2]]], [x, y, z]);
+  return { pos: new Float32Array(pos), nrm: new Float32Array(nrm), uv: new Float32Array(uv), idx: new Uint32Array(idx), mat };
+}
+/** ellipsoid whose surface is a little uneven: meat, fish, limes, ice */
+export function lump(r: V, at: V, mat: number, rough = 0, rnd: () => number = () => .5, seg = 8, rot: V = [0, 0, 0]): MeshData {
+  const n = Math.max(4, Math.round(seg * .7)), m = lathe(Array.from({ length: n + 1 }, (_, i) => { const a = i / n * Math.PI; return [Math.max(.0005, Math.sin(a)), -Math.cos(a)] as [number, number]; }), seg, mat);
+  const k = new Map<string, number>(); for (let i = 0; i < m.pos.length; i += 3) { const id = `${m.pos[i].toFixed(2)},${m.pos[i + 1].toFixed(2)},${m.pos[i + 2].toFixed(2)}`; let f = k.get(id); if (f === undefined) k.set(id, f = 1 + (rnd() - .5) * rough); for (let j = 0; j < 3; j++) { m.pos[i + j] *= r[j] * f; m.nrm[i + j] /= r[j]; } const l = Math.hypot(m.nrm[i], m.nrm[i + 1], m.nrm[i + 2]) || 1; for (let j = 0; j < 3; j++) (m.nrm as Float32Array)[i + j] /= l; }
+  return put(m, at, rot[0], rot[1], rot[2]);
+}
+/** arc of a ring lying flat: slivers of onion and chilli */
+function sliver(R: number, r: number, a: number, at: V, mat: number, rot: V): MeshData { const m = ring(R, r, mat, 10, 5); const n = m.pos.length / 3; for (let i = 0; i < n; i++) { const t = Math.floor(i / 6) / 10 * a, x = Math.hypot(m.pos[i * 3], m.pos[i * 3 + 1]), y = m.pos[i * 3 + 2]; m.pos[i * 3] = Math.cos(t) * x; m.pos[i * 3 + 1] = Math.sin(t) * x; m.pos[i * 3 + 2] = y * 1.6; const b = (i % 6) / 5 * Math.PI * 2, c = Math.cos(b); m.nrm[i * 3] = Math.cos(t) * c; m.nrm[i * 3 + 1] = Math.sin(t) * c; m.nrm[i * 3 + 2] = Math.sin(b); } return put(m, at, rot[0], rot[1], rot[2]); }
+const merge = (L: MeshData[]): MeshData[] => { const by = new Map<number, MeshData[]>(); for (const m of L) { const k = m.mat as number, a = by.get(k); if (a) a.push(m); else by.set(k, [m]); } return [...by].map(([mat, A]) => { const nv = A.reduce((s, m) => s + m.pos.length, 0), ni = A.reduce((s, m) => s + m.idx.length, 0), pos = new Float32Array(nv), nrm = new Float32Array(nv), uv = new Float32Array(nv / 3 * 2), idx = new Uint32Array(ni); let v = 0, i = 0; for (const m of A) { pos.set(m.pos, v); nrm.set(m.nrm as Float32Array, v); uv.set(m.uv, v / 3 * 2); for (let k = 0; k < m.idx.length; k++) idx[i + k] = m.idx[k] + v / 3; v += m.pos.length; i += m.idx.length; } return { pos, nrm, uv, idx, mat }; }); };
+
+/** ceviche: onion, chilli and coriander lie on the heap of fish, and nothing comes through the underside of the plate */
+function drape(O: MeshData[]): MeshData[] {
+  for (const m of O) {
+    const q = m.pos; let R = 0, lo = 9;
+    for (let i = 0; i < q.length; i += 3) { R = Math.max(R, Math.hypot(q[i], q[i + 2])); lo = Math.min(lo, q[i + 1]); }
+    if (R > .111 && lo < .001) continue; // the plate itself
+    for (let i = 0; i < q.length; i += 3) {
+      if (lo > .028 || q[i + 1] > .038) {
+        const dx = (q[i] - .008) * .82, dz = (q[i + 2] + .006) * .82, d = Math.hypot(dx, dz);
+        q[i] = .008 + dx; q[i + 2] = -.006 + dz; q[i + 1] += .0255 + Math.max(0, 1 - d / .05) * .022 - Math.max(0, d - .05) * .9 - .0445;
+      }
+      const a = Math.hypot(q[i], q[i + 2]); q[i + 1] = Math.max(q[i + 1], a < .07 ? .0082 : .0082 + (a - .07) * .345);
+    }
+  }
+  return O;
+}
+
+const cache = new WeakMap<object, Map<string, any>>();
+export const AWNING = { eave: 2.12, ridge: 2.42, half: .98, depth: .7 };
+/** counter height of the ceviche cart, and where things stand on it (x along the cart, z towards the guests) */
+export const CEVICHE = { top: .93, board: [.38, .93, -.12], hand: [.62, .95, .28] };
+
+function build(g: Game, id: SaborModel, coat?: Coat): MeshData[] {
+  const gfx: any = g.ctx.gfx, mats = gfx.mats;
+  const M = (n: string, c: RGB, rough: number, metal = 0, x: any = {}) => mats.define({ name: 'sabor/' + n, baseColor: [...c, 1], roughness: rough, metalness: metal, ...x }) as number;
+  /** a surface of the city's texture library in a colour of its own */
+  const W = (n: string, set: string, c: RGB, metres: number, x: any = {}) => mats.define({ name: 'sabor/' + n, set: `tex/world/${set}.gtex`, baseColor: [...c, 1], roughness: 1, metalness: 1, metres, mean: [.5, .5, .5, .5, 0], ...x }) as number;
+  const steel = () => W('steel', 'steel_brushed_clean', [1, 1, 1], .8, { mean: [.6, .59, .58, .29, 1] }), wood = () => W('wood', 'counter_wood', [1.25, 1.2, 1.1], 1.2);
+  const R = dice(id.length * 977 + 13), J = (v: number) => (R() - .5) * v, L: MeshData[] = [];
+  const fish = () => M('fish', [.60, .52, .43], .38, 0, { clearcoat: .6 }), onion = () => M('onion', [.27, .045, .115], .4, 0, { clearcoat: .4 }), chilli = () => M('chilli', [.40, .018, .008], .28, 0, { clearcoat: .8 }), lime = () => M('lime', [.075, .17, .016], .42, 0, { clearcoat: .3 }), corn = () => M('corn', [.60, .46, .19], .45, 0, { clearcoat: .3 }), sweet = () => M('sweet', [.56, .155, .018], .55), leaf = () => M('leaf', [.042, .115, .016], .6, 0, { doubleSided: true }), white = () => W('china', 'ceramic_white', [1, 1, 1], 1);
+  const meat = (k: 'raw' | 'done' | 'burnt') => k === 'raw' ? M('meat_raw', [.17, .022, .014], .3, 0, { clearcoat: .8 }) : k === 'done' ? M('meat_done', [.078, .024, .009], .4, 0, { clearcoat: .55 }) : M('meat_burnt', [.018, .014, .012], .85);
+  const skewer = (k: 'raw' | 'done' | 'burnt') => { const O: MeshData[] = [rod([-.17, 0, 0], [.15, 0, 0], .0021, M('cane', [.62, .43, .21], .7), 6)]; for (let i = 0; i < 4; i++) { const x = -.03 + i * .046; O.push(lump([.0235, .0125 + R() * .003, .0205 + R() * .004], [x, J(.004), J(.005)], meat(k), .42, R, 13, [J(.9), J(.4), J(1.2)])); if (k === 'done') for (let q = 0; q < 3; q++) O.push(lump([.009, .0035, .008], [x + J(.02), .009 + J(.004), J(.026)], meat('burnt'), .6, R, 7, [R() * 6, 0, J(.6)])); if (k === 'done') for (let q = 0; q < 2; q++) O.push(slab([.0022, .001, .0145], [x - .009 + q * .018, .0132, 0], meat('burnt'), .0004)); } return O; };
+  switch (id) {
+    case 'skewer_raw': L.push(...skewer('raw')); break;
+    case 'skewer_done': L.push(...skewer('done')); break;
+    case 'skewer_burnt': L.push(...skewer('burnt')); break;
+    case 'coals': { const hot = M('coal_hot', [.03, .01, .008], .9, 0, { shading: 'emissive', emissive: [820, 150, 18], flags: MF.FLICKER }), ash = M('coal_ash', [.22, .21, .2], .95), dark = M('coal', [.018, .017, .017], .9); for (let i = 0; i < 90; i++) L.push(lump([.016 + R() * .014, .011 + R() * .008, .014 + R() * .012], [J(.66), R() * .014, J(.25)], R() < .36 ? hot : R() < .45 ? ash : dark, .5, R, 5, [R() * 6, R(), R()])); break; }
+    case 'fork': { const s = M('fork', [.86, .86, .84], .5), w = s; L.push(slab([.0045, .0012, .052], [0, 0, -.03], w, .0006), slab([.011, .0012, .013], [0, .001, .032], w, .0006)); for (const x of [-.0085, 0, .0085]) L.push(slab([.0018, .001, .015], [x, .002, .058], w, .0004)); break; }
+    case 'brush': { L.push(rod([0, 0, -.12], [0, 0, .06], .006, wood(), 8)); const h = M('husk', [.62, .5, .26], .85); for (let i = 0; i < 26; i++) L.push(rod([J(.012), J(.012), .05], [J(.045), J(.03), .15 + J(.02)], .0022, h, 4)); break; }
+    case 'takeaway': { const kraft = W('kraft', 'cardboard', [1, .95, .86], .8), paper = M('paper', [.86, .84, .78], .8); L.push(slab([.115, .085, .07], [0, .085, 0], kraft, .003), slab([.116, .004, .071], [0, .172, 0], kraft, .002)); for (const z of [-.04, .04]) L.push(put(ring(.035, .003, paper, 16, 6), [0, .185, z])); break; }
+    case 'thermal_box': {
+      // what every courier in Lima carries on the back: a cube of insulated cloth, colour of the app, reflective band, zips, straps
+      const cloth = W('box_cloth', 'awning_canvas', [1.75, .28, .035], .8, { mean: [.9, .15, .02, .8, 0] }), dark = W('box_dark', 'awning_canvas', [.07, .1, .16], .8, { mean: [.04, .05, .08, .8, 0] }), band = M('box_band', [.72, .75, .78], .22, .55), zip = M('box_zip', [.03, .03, .035], .35, .6);
+      L.push(slab([.215, .215, .195], [0, .215, 0], cloth, .022), slab([.2185, .02, .1985], [0, .02, 0], dark, .012), slab([.219, .03, .199], [0, .405, 0], dark, .014), slab([.217, .017, .197], [0, .315, 0], band, .004), slab([.2205, .0032, .2005], [0, .372, 0], zip, .001));
+      for (const x of [-.12, .12]) L.push(slab([.022, .17, .008], [x, .23, .2], dark, .004)); for (const x of [-.216, .216]) L.push(slab([.003, .035, .06], [x, .2, 0], dark, .002));
+      // two wings, cut from reflective film
+      for (const s of [-1, 1]) for (let i = 0; i < 3; i++) L.push(put(slab([.043 - i * .009, .0068, .0012], [0, 0, 0], band, .0005), [s * (.05 + i * .006), .205 - i * .023, -.1966], 0, 0, -s * (.42 - i * .1))); break;
+    }
+    case 'sign_board': { const f = wood(), k = M('slate', [.022, .028, .026], .85); for (const s of [-1, 1]) { const q: MeshData[] = [slab([.26, .39, .008], [0, .47, 0], k, .003), slab([.285, .02, .013], [0, .87, 0], f), slab([.285, .02, .013], [0, .09, 0], f)]; for (const x of [-.268, .268]) q.push(slab([.018, .45, .013], [x, .45, 0], f)); for (const m of q) L.push(put(m, [0, 0, s * .17], 0, -s * .19)); } break; }
+    case 'plate_anticucho': case 'plate_ceviche': {
+      L.push(lathe([[.0005, .004], [.062, .004], [.07, .006], [.108, .019], [.112, .021], [.1125, .019], [.075, .001], [.0005, 0]].reverse() as [number, number][], 36, white()));
+      if (id === 'plate_ceviche') {
+        L.push(lathe([[.079, .0085], [.0005, .0105]] as [number, number][], 28, M('tiger_milk', [.72, .62, .42], .1, 0, { clearcoat: 1 })), lump([.04, .004, .03], [-.055, .017, .034], leaf(), .7, R, 14, [.5, .2, .1]), lump([.034, .0035, .026], [-.066, .021, .012], leaf(), .7, R, 14, [2, -.2, .2]));
+        for (let i = 0; i < 24; i++) { const a = R() * 6.28, d = Math.sqrt(R()) * .042, h = (1 - d / .05) * .024; L.push(lump([.0105 + R() * .004, .0075 + R() * .003, .0095 + R() * .003], [.008 + Math.cos(a) * d, .017 + h, -.006 + Math.sin(a) * d], fish(), .35, R, 8, [R() * 6, J(.9), J(.9)])); }
+        for (let i = 0; i < 16; i++) L.push(sliver(.014 + R() * .009, .00115, 2.2 + R(), [.006 + J(.052), .041 + R() * .009, -.004 + J(.05)], onion(), [R() * 6, 1.2 + J(.7), J(.7)]));
+        for (let i = 0; i < 7; i++) L.push(sliver(.007, .001, 4.4, [.008 + J(.05), .046 + R() * .006, J(.05)], chilli(), [R() * 6, 1.4 + J(.5), J(.4)])); for (let i = 0; i < 9; i++) L.push(lump([.0045, .0008, .003], [J(.08), .044 + R() * .006, J(.07)], leaf(), .5, R, 5, [R() * 6, J(1), J(1)]));
+        for (let i = 0; i < 3; i++) L.push(put(lathe([[.0005, 0], [.021, 0], [.0225, .002], [.0225, .007], [.021, .009], [.0005, .009]], 18, sweet()), [.066 - i * .012, .015 + i * .006, .035 + i * .013], 0, .24, -.3)); for (let i = 0; i < 26; i++) L.push(lump([.0052, .0042, .0062], [.052 + J(.034), .017 + R() * .011, -.048 + J(.032)], corn(), .2, R, 6, [R() * 6, J(1), J(1)]));
+        L.push(put(lathe([[.0005, 0], [.017, 0], [.0195, .004], [.017, .012], [.008, .018], [.0005, .0195]], 16, lime()), [-.062, .016, -.04], 0, .3, .5));
+      } else {
+        for (const [z, y, a] of [[-.022, .021, .1], [.014, .022, -.08]]) for (const m of skewer('done')) L.push(put(m, [.012, y, z], a));
+        const po = M('potato', [.55, .37, .12], .5, 0, { clearcoat: .2 }); for (let i = 0; i < 4; i++) L.push(put(lathe([[.0005, 0], [.021, 0], [.0235, .003], [.0235, .009], [.021, .012], [.0005, .012]], 16, po), [-.03 + i * .02, .012 + (i % 2) * .005, .056 - (i % 2) * .006], 0, J(.3), J(.3))); for (let i = 0; i < 30; i++) L.push(lump([.0052, .0042, .0062], [J(.075), .014 + R() * .009, -.061 + J(.026)], corn(), .2, R, 6, [R() * 6, J(1), J(1)])); L.push(lump([.019, .006, .016], [-.069, .015, .018], M('aji', [.60, .19, .008], .22, 0, { clearcoat: .9 }), .2, R, 12));
+      } break;
+    }
+    case 'cart_papa_glass': { const gl = M('case_glass', [.93, .98, .97], .03, 0, { shading: 'glass', transmission: .94, alphaMode: 'blend' }), { x: [x0, x1], z: [z0, z1], y: [y0, y1] } = CASE, cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, cy = (y0 + y1) / 2, w = (x1 - x0) / 2, d = (z1 - z0) / 2, h = (y1 - y0) / 2; L.push(slab([w, h, .003], [cx, cy, z1], gl, .001), slab([w, .003, d], [cx, y1, cz], gl, .001)); for (const x of [x0, x1]) L.push(slab([.003, h, d], [x, cy, cz], gl, .001)); break; }
+    case 'cart_ceviche_glass': { const gl = M('case_glass', [.93, .98, .97], .03, 0, { shading: 'glass', transmission: .94, alphaMode: 'blend' }); L.push(slab([.42, .16, .003], [-.4, 1.115, .358], gl, .001), slab([.42, .003, .15], [-.4, 1.277, .205], gl, .001)); for (const x of [-.82, .02]) L.push(slab([.003, .16, .15], [x, 1.115, .205], gl, .001)); break; }
+    case 'cart_ceviche': {
+      const sea = W('paint_sea', 'metal_painted', [.05, .50, .62], 2), cream = W('paint_cream', 'metal_painted', [1.35, 1.24, .98], 2), red = W('paint_red', 'metal_painted', [1.05, .1, .055], 2), st = steel(), wd = wood(), tyre = M('tyre', [.022, .022, .023], .85), chrome = M('chrome', [.72, .72, .71], .22, 1), blue = W('canvas_blue', 'awning_canvas', [.07, .42, .72], .8, { doubleSided: true }), linen = W('canvas_white', 'awning_canvas', [1.6, 1.54, 1.4], .8, { doubleSided: true });
+      // body: pressed panels in a frame, a cream band for the lettering, a red skirting
+      L.push(slab([.84, .27, .33], [0, .63, 0], sea, .012), slab([.72, .165, .006], [0, .66, .334], cream, .004), slab([.85, .024, .34], [0, .36, 0], red, .008), slab([.85, .014, .34], [0, .895, 0], red, .006)); for (const x of [-.8, .8]) for (const z of [-.335, .335]) L.push(slab([.018, .28, .008], [x, .63, z], chrome, .003)); for (const s of [-1, 1]) L.push(slab([.006, .19, .22], [s * .842, .64, 0], cream, .003), slab([.004, .05, .11], [s * .848, .64, 0], red, .002));
+      // two doors at the back, where the cook stands
+      for (const x of [-.4, .4]) L.push(slab([.36, .2, .006], [x, .63, -.334], cream, .004), rod([x + (x < 0 ? .29 : -.29), .57, -.348], [x + (x < 0 ? .29 : -.29), .69, -.348], .006, chrome, 8));
+      L.push(slab([.9, .012, .4], [0, .918, 0], st, .005), slab([.9, .03, .006], [0, .9, .4], st, .003), slab([.88, .011, .1], [0, .84, .5], wd, .006)); for (const x of [-.7, 0, .7]) L.push(rod([x, .72, .34], [x, .832, .56], .007, chrome, 8));
+      // spoked wheels, legs and the bar for pushing
+      for (const z of [-.39, .39]) { const c = [-.32, .3, z]; L.push(put(ring(.278, .02, tyre, 40, 10), c), put(ring(.252, .009, chrome, 40, 8), c), put(lathe([[.0005, -.03], [.024, -.03], [.026, 0], [.024, .03], [.0005, .03]], 14, chrome), c, 0, Math.PI / 2)); for (let i = 0; i < 18; i++) { const a = i / 18 * Math.PI * 2, b = a + (i % 2 ? .28 : -.28); L.push(rod([c[0] + Math.cos(b) * .022, c[1] + Math.sin(b) * .022, z + (i % 2 ? .014 : -.014)], [c[0] + Math.cos(a) * .252, c[1] + Math.sin(a) * .252, z], .0016, chrome, 5)); } } L.push(rod([-.32, .3, -.39], [-.32, .3, .39], .012, chrome, 10)); for (const z of [-.26, .26]) L.push(rod([.66, .02, z], [.66, .36, z], .016, chrome, 10), put(lathe([[.0005, 0], [.026, 0], [.026, .02], [.0005, .024]], 12, tyre), [.66, 0, z]));
+      for (const z of [-.27, .27]) L.push(rod([.84, .8, z], [1.1, .86, z], .013, chrome, 10)); L.push(rod([1.1, .86, -.3], [1.1, .86, .3], .017, tyre, 12));
+      // four posts and a striped awning with a scalloped edge
+      const A = AWNING; for (const x of [-.85, .85]) for (const z of [-.36, .36]) L.push(rod([x, .92, z], [x, A.eave + .05, z], .0125, chrome, 10)); for (const z of [-.36, .36]) L.push(rod([-.93, A.eave + .1, z], [.93, A.eave + .1, z], .009, chrome, 8)); L.push(rod([-.96, A.ridge - .012, 0], [.96, A.ridge - .012, 0], .009, chrome, 8));
+      const n = 14, w = A.half * 2 / n, sheetOf = (P: V[], mat: number) => { const e1 = [0, 1, 2].map(i => P[1][i] - P[0][i]), e2 = [0, 1, 2].map(i => P[P.length - 1][i] - P[0][i]), nn = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]], l = Math.hypot(nn[0], nn[1], nn[2]) || 1, pos: number[] = [], nrm: number[] = [], uv: number[] = [], idx: number[] = []; for (const p of P) { pos.push(...p); nrm.push(nn[0] / l, nn[1] / l, nn[2] / l); uv.push(p[0], p[2] + p[1]); } for (let i = 1; i + 1 < P.length; i++) idx.push(0, i, i + 1); L.push({ pos: new Float32Array(pos), nrm: new Float32Array(nrm), uv: new Float32Array(uv), idx: new Uint32Array(idx), mat }); };
+      for (let i = 0; i < n; i++) { const a = -A.half + i * w, b = a + w, mt = i % 2 ? linen : blue, sag = (z: number) => A.ridge - (A.ridge - A.eave) * Math.pow(Math.abs(z) / A.depth, .86); for (const s of [1, -1]) { for (let k = 0; k < 5; k++) { const z0 = s * A.depth * k / 5, z1 = s * A.depth * (k + 1) / 5, q = [[a, sag(z0), z0], [a, sag(z1), z1], [b, sag(z1), z1], [b, sag(z0), z0]]; sheetOf(s > 0 ? q : q.reverse(), mt); } const z = s * A.depth, drop: V[] = [[a, A.eave, z], ...Array.from({ length: 9 }, (_, k) => { const t = k / 8, x = a + w * t; return [x, A.eave - .085 - Math.sin(t * Math.PI) * .05, z + s * .012]; }), [b, A.eave, z]]; sheetOf(s > 0 ? drop : drop.reverse(), mt); } }
+      // display case: aluminium frame, a bed of ice, the catch of the day
+      const x0 = -.82, x1 = .02, z0 = .055, z1 = .358, y0 = .932, y1 = 1.277; for (const x of [x0, x1]) { for (const z of [z0, z1]) L.push(slab([.008, (y1 - y0) / 2, .008], [x, (y0 + y1) / 2, z], chrome, .002)); L.push(slab([.008, .008, (z1 - z0) / 2], [x, y1, (z0 + z1) / 2], chrome, .002)); } for (const z of [z0, z1]) L.push(slab([(x1 - x0) / 2, .008, .008], [(x0 + x1) / 2, y1, z], chrome, .002)); L.push(slab([.412, .03, .148], [-.4, .963, .206], st, .006));
+      const ice = M('ice', [.80, .90, .94], .1, 0, { clearcoat: 1 }), ice2 = M('ice_b', [.62, .76, .82], .16, 0, { clearcoat: 1 }); for (let i = 0; i < 300; i++) L.push(put(slab([.011 + R() * .007, .009 + R() * .006, .010 + R() * .006], [0, 0, 0], R() < .6 ? ice : ice2, .0035), [-.4 + J(.78), .995 + R() * .022, .206 + J(.26)], R() * 6, J(1.2), J(1.2)));
+      const skin = M('fish_skin', [.46, .50, .53], .24, .45, { clearcoat: 1 }), belly = M('fish_belly', [.78, .72, .68], .28, .2, { clearcoat: 1 }), eye = M('fish_eye', [.01, .01, .012], .08); for (let i = 0; i < 3; i++) { const cx = -.66 + i * .05, cz = .14 + i * .065, yaw = .1 - i * .06, F: MeshData[] = [lump([.135, .026, .034], [0, 0, 0], skin, .02, R, 20), lump([.118, .02, .0345], [.004, -.008, 0], belly, .02, R, 18), lump([.034, .003, .036], [-.155, .002, 0], skin, .15, R, 10), lump([.05, .003, .013], [-.01, .012, -.036], skin, .2, R, 8), lump([.0045, .0045, .0045], [.103, .012, .0165], eye), lump([.0045, .0045, .0045], [.103, .012, -.0165], eye)]; for (const m of F) L.push(put(m, [cx, 1.034 + i * .003, cz], yaw)); }
+      for (let i = 0; i < 9; i++) L.push(lump([.05, .0095, .024], [-.34 + (i % 3) * .03 + J(.01), 1.026 + Math.floor(i / 3) * .012, .13 + (i % 3) * .062], fish(), .16, R, 14, [.2 + J(.3), 0, J(.1)])); for (let i = 0; i < 9; i++) L.push(lump([.021, .0195, .021], [-.1 + (i % 3) * .042 + J(.008), 1.032 + (i > 5 ? .028 : 0), .13 + Math.floor(i / 3) % 3 * .045 + J(.01)], lime(), .05, R, 14, [R() * 6, R(), R()])); for (let i = 0; i < 7; i++) L.push(lump([.009, .009, .021], [-.2 + J(.05), 1.03 + R() * .012, .3 + J(.04)], chilli(), .12, R, 10, [R() * 6, J(.4), 0]));
+      // on the counter: corn cobs, stacked plates, bowls of onion and leche de tigre, bottles
+      for (let i = 0; i < 4; i++) { const c = [.16 + J(.02), .953 + Math.floor(i / 2) * .036, .2 + (i % 2) * .055]; L.push(lump([.078, .0215, .0215], c, corn(), .02, R, 14)); for (let a = 0; a < 9; a++) for (let q = 0; q < 14; q++) { const t = a / 9 * Math.PI * 2, u = -1 + (q + .5) / 7, k = Math.sqrt(Math.max(0, 1 - u * u * .92)); L.push(lump([.0056, .0052, .0052], [c[0] + u * .073, c[1] + Math.cos(t) * .0205 * k, c[2] + Math.sin(t) * .0205 * k], corn(), .12, R, 5)); } }
+      for (let i = 0; i < 9; i++) L.push(put(lathe([[.0005, 0], [.075, 0], [.108, .017], [.112, .02], [.107, .021], [.07, .005], [.0005, .004]], 28, white()), [.72, .932 + i * .0072, .24], i)); const bowl = (x: number, z: number, r: number, fill: number) => { L.push(put(lathe([[.0005, 0], [r * .55, 0], [r * .85, r * .3], [r, r * .72], [r * .97, r * .72], [r * .8, r * .32], [.0005, r * .1]], 28, st), [x, .93, z]), put(lathe([[r * .9, 0], [.0005, .006]], 24, fill), [x, .93 + r * .52, z])); };
+      bowl(.6, -.16, .1, M('tiger_milk', [.72, .62, .42], .1, 0, { clearcoat: 1 })); bowl(.13, -.2, .085, onion()); for (let i = 0; i < 26; i++) L.push(sliver(.02 + R() * .012, .0016, 2.6, [.13 + J(.09), .98 + R() * .022, -.2 + J(.09)], onion(), [R() * 6, 1.3 + J(.8), J(.6)]));
+      const bottle = (x: number, z: number, c: RGB, cap: RGB, nme: string) => L.push(put(lathe([[.0005, 0], [.026, 0], [.028, .006], [.028, .105], [.019, .13], [.0095, .15], [.0085, .172]], 18, M('sauce_' + nme, c, .25, 0, { clearcoat: .6 })), [x, .93, z]), put(lathe([[.0115, .165], [.0115, .184], [.004, .2], [.0005, .2]], 12, M('cap_' + nme, cap, .4)), [x, .93, z])); bottle(.43, .31, [.36, .022, .010], [.45, .02, .01], 'rocoto'); bottle(.5, .32, [.58, .25, .012], [.6, .3, .01], 'aji'); bottle(.565, .31, [.055, .13, .018], [.03, .11, .015], 'huacatay');
+      // napkins, and a string of bulbs under the eaves
+      L.push(slab([.045, .035, .035], [.33, .965, .31], chrome, .004), slab([.034, .022, .003], [.33, .985, .346], M('paper', [.86, .84, .78], .8), .001)); const wire = M('wire', [.02, .02, .02], .6), bulb = M('bulb', [.9, .72, .4], .2, 0, { shading: 'emissive', emissive: [2400, 1350, 480], flags: MF.NIGHT }); for (let i = 0; i < 9; i++) { const x = -.84 + i * .21, y = A.eave - .03 - (i % 2 ? .02 : 0); L.push(rod([x, y + .03, .5], [x, y, .5], .006, wire, 6), lump([.017, .021, .017], [x, y - .018, .5], bulb, 0, R, 10)); if (i) L.push(rod([x - .21, y + .03 + (i % 2 ? .02 : -.02), .5], [x, y + .03, .5], .0025, wire, 5)); } break;
+    }
+    default: L.push(...buildCart(id, { M, W, slab, lump, sliver, R, coat }));
+  }
+  return id === 'plate_ceviche' ? drape(merge(L)) : merge(L);
+}
+/** registered once per renderer; null without one (tests) */
+export function model(g: Game, id: SaborModel, coat?: Coat): any {
+  const key = coat ? id + ':' + coat.id : id;
+  const sc: any = g.ctx.gfx?.scene; if (!sc?.registerModel || !(g.ctx.gfx as any).mats?.define) return null; let m = cache.get(sc); if (!m) cache.set(sc, m = new Map()); let h = m.get(key); if (h) return h;
+  const small = id !== 'cart_ceviche' && id !== 'cart_ceviche_glass' && id !== 'cart_papa_glass' && id !== 'thermal_box' && id !== 'sign_board' && !isCart(id); const L = build(g, id, coat); for (const x of L) (g.ctx.gfx as any).mats.use?.(x.mat); h = sc.registerModel('sabor/' + key, [L], [small ? 45 : 170]); m.set(key, h); return h;
+}
+
+type G2 = OffscreenCanvasRenderingContext2D;
+const face = (px: number, w = 800) => `${w} condensed ${Math.round(px)}px "Garua Text", "Arial Narrow", sans-serif`;
+/** letters of a "chicha" poster: fluorescent, outlined twice, on black */
+function chicha(c: G2, t: string, x: number, y: number, px: number, max: number, fill: string, edge: string) { c.save(); c.font = face(px); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; const w = c.measureText(t).width; c.translate(x, y); if (w > max) c.scale(max / w, 1); c.strokeStyle = edge; c.lineWidth = px * .24; c.strokeText(t, 0, 0); c.strokeStyle = '#0b0b10'; c.lineWidth = px * .1; c.strokeText(t, 0, 0); c.fillStyle = fill; c.fillText(t, 0, 0); c.restore(); }
+export const paint = {
+  /** front of the ceviche cart: sign-writer's letters on cream */
+  band: (name: string) => (c: G2, w: number, h: number) => { c.fillStyle = '#efe6cb'; c.fillRect(0, 0, w, h); c.strokeStyle = '#0d6b86'; c.lineWidth = h * .035; c.strokeRect(h * .06, h * .06, w - h * .12, h - h * .12); c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = face(h * .52); c.fillStyle = '#0a4d63'; c.fillText('CEVICHE', w * .5 + h * .02, h * .4 + h * .02); c.fillStyle = '#d0321c'; c.fillText('CEVICHE', w * .5, h * .4); c.font = face(h * .19, 700); c.fillStyle = '#0d6b86'; c.fillText(name, w * .5, h * .78, w * .8); for (const s of [-1, 1]) { const x = w * (.5 + s * .4), y = h * .42, r = h * .15; c.fillStyle = '#0d8aa6'; c.beginPath(); c.ellipse(x, y, r * 1.35, r * .62, 0, 0, 7); c.fill(); c.beginPath(); c.moveTo(x + s * r * 1.1, y); c.lineTo(x + s * r * 2, y - r * .7); c.lineTo(x + s * r * 2, y + r * .7); c.fill(); c.fillStyle = '#efe6cb'; c.beginPath(); c.arc(x - s * r * .8, y - r * .12, r * .13, 0, 7); c.fill(); } },
+  /** the same front for the other carts, in their own colours */
+  front: (title: string, name: string, ink: string, edge: string, paper: string) => (c: G2, w: number, h: number) => { c.fillStyle = paper; c.fillRect(0, 0, w, h); c.strokeStyle = ink; c.lineWidth = h * .035; c.strokeRect(h * .06, h * .06, w - h * .12, h - h * .12); c.textAlign = 'center'; c.textBaseline = 'middle'; const own = !!name; c.font = face(h * (own ? .5 : .62)); const side = own ? 0 : h * 1.02, wide = Math.min(1, (w * .92 - side) / c.measureText(title).width); if (side) fish(c, h * .66, h * .52, h * .44, ink); c.save(); c.translate(w * .5 + side * .5, h * (own ? .39 : .53)); c.scale(wide, 1); c.lineJoin = 'round'; c.strokeStyle = edge; c.lineWidth = h * .1; c.strokeText(title, h * .015, h * .02); c.fillStyle = ink; c.fillText(title, 0, 0); c.restore(); if (own) { c.font = face(h * .2, 700); c.fillStyle = ink; c.fillText(name, w * .5, h * .79, w * .84); } },
+  /** the front of the player's own: one line, as large as it fits, in the colours they chose */
+  own: (t: string, C: { ink: string; edge: string; paper: string }) => (c: G2, w: number, h: number) => { c.fillStyle = C.paper; c.fillRect(0, 0, w, h); c.strokeStyle = C.ink; c.lineWidth = h * .035; c.strokeRect(h * .06, h * .06, w - h * .12, h - h * .12); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.font = face(h * .62); c.save(); c.translate(w * .5, h * .53); c.scale(Math.min(1, w * .88 / c.measureText(t).width), 1); c.strokeStyle = C.edge; c.lineWidth = h * .1; c.strokeText(t, h * .015, h * .02); c.fillStyle = C.ink; c.fillText(t, 0, 0); c.restore(); },
+  poster: (a: string, b: string, foot: string, hue: [string, string, string]) => (c: G2, w: number, h: number) => { c.fillStyle = '#0b0b10'; c.fillRect(0, 0, w, h); for (let i = 0; i < 14; i++) { c.strokeStyle = i % 2 ? hue[1] : hue[2]; c.globalAlpha = .5; c.lineWidth = h * .012; c.beginPath(); c.moveTo(w / 2, h * .42); const t = i / 14 * Math.PI * 2; c.lineTo(w / 2 + Math.cos(t) * w, h * .42 + Math.sin(t) * w); c.stroke(); } c.globalAlpha = 1; c.fillStyle = '#0b0b10'; c.beginPath(); c.ellipse(w / 2, h * .4, w * .47, h * .3, 0, 0, 7); c.fill(); chicha(c, a, w / 2, h * .29, h * .2, w * .86, hue[0], hue[1]); chicha(c, b, w / 2, h * .53, h * .17, w * .82, hue[2], hue[0]); c.font = face(h * .075, 700); c.textAlign = 'center'; c.fillStyle = '#fff7dc'; c.fillText(foot, w / 2, h * .82, w * .9); c.strokeStyle = hue[0]; c.lineWidth = h * .014; c.strokeRect(w * .02, w * .02, w * .96, h - w * .04); },
+  board: (title: string, rows: [string, string][]) => (c: G2, w: number, h: number) => { c.fillStyle = '#16211d'; c.fillRect(0, 0, w, h); c.fillStyle = '#f4ecd2'; c.textAlign = 'center'; c.font = face(h * .1, 700); c.fillText(title, w / 2, h * .13, w * .9); c.strokeStyle = '#e8b13a'; c.lineWidth = h * .006; c.beginPath(); c.moveTo(w * .1, h * .17); c.lineTo(w * .9, h * .175); c.stroke(); rows.forEach(([a, b], i) => { const y = h * (.29 + i * .125); c.textAlign = 'left'; c.font = face(h * .072, 600); c.fillStyle = '#f4ecd2'; c.fillText(a, w * .07, y, w * .62); c.textAlign = 'right'; c.fillStyle = '#ffd25c'; c.fillText(b, w * .94, y, w * .28); }); },
+};

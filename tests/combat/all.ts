@@ -1,0 +1,3 @@
+// everything the headless tests touch, in one bundle (one instance of every module)
+export * as weapons from '../../src/combat/weapons'; export * as ballistics from '../../src/combat/ballistics'; export * as surfaces from '../../src/combat/surfaces'; export * as limbs from '../../src/combat/limbs'; export * as damage from '../../src/combat/damage'; export * as senses from '../../src/combat/senses'; export * as gridnav from '../../src/combat/ai/gridnav';
+export * as crimes from '../../src/combat/police/crimes'; export * as describe from '../../src/combat/police/describe'; export * as witness from '../../src/combat/police/witness'; export { LAYER, PS } from '../../src/core/types'; export { Rng } from '../../src/core/rng';

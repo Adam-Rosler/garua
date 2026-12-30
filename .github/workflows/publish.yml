@@ -1,0 +1,54 @@
+# Publishes this copy to a free Cloudflare Pages project. By hand only, from
+# main only, by the owner only, and never while the repository is private.
+# Off until the owner sets the variable PAGES_PROJECT and two secrets:
+# docs/open/PUBLISH.md. Run it with "preview", play the preview, then run it
+# with "live" and the fingerprint that the preview run printed.
+name: Publish
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: Preview first, then live
+        type: choice
+        options: [preview, live]
+        default: preview
+      fingerprint:
+        description: Only for live. The fingerprint printed by the preview run
+        type: string
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: >-
+      ${{ !github.event.repository.private
+      && github.ref == 'refs/heads/main'
+      && github.actor == github.repository_owner
+      && github.triggering_actor == github.repository_owner
+      && vars.PAGES_PROJECT != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      # Git data, the installed game and the build need about 17 GB together.
+      - name: Make room on the disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup
+          df -h /
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/game
+      - run: npm test
+      - run: npm run test:simulation
+      - run: npm run build
+      - name: Check the build, upload it, compare every file on the site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ vars.PAGES_PROJECT }}
+          STEP: ${{ inputs.step }}
+          FINGERPRINT: ${{ inputs.fingerprint }}
+        run: node tools/open/publish.mjs "$STEP" --project "$PROJECT" --fingerprint "$FINGERPRINT"

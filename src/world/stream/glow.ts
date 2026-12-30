@@ -1,0 +1,16 @@
+import type { Ctx } from '../../core/types'; import type { LightHandle } from '../../gfx/lights'; import { BU, bgl, buffer, device, registerShader, shader } from '../../gfx/gpu'; import { DEPTH, HDR, type Feature, type Renderer } from '../../gfx/renderer'; import type { Landmarks } from './landmarks'; import src from './shaders/beam.wgsl?raw';
+registerShader('world_beam.wgsl', src);
+/** The two beams of the lighthouse: visible in the haze, sweeping over roofs and towers, flashing at whoever stands in their way. */
+export class Glow implements Feature {
+  name = 'glow'; private B!: GPUBuffer; private D = new Float32Array(8 * 12); private n = 0; private g!: GPUBindGroup; private lay!: GPUBindGroupLayout; private r!: Renderer; private pB: GPURenderPipeline | null = null; private pF: GPURenderPipeline | null = null; private asked = false; private spots: LightHandle[] = [];
+  constructor(private ctx: Ctx, private places: Landmarks) { ctx.gfx.addFeature(this); }
+  init(r: Renderer) { this.r = r; this.lay = bgl(['u'], 3, 'beams'); this.B = buffer(this.D.byteLength, BU.U, 'beams', this.D); this.g = device.createBindGroup({ layout: this.lay, entries: [{ binding: 0, resource: { buffer: this.B } }] }); }
+  private pipes() { if (this.asked) return; this.asked = true; const mk = (FLASH: boolean) => { const m = shader('world_beam.wgsl', { FLASH }), one: GPUBlendComponent = { srcFactor: 'one', dstFactor: 'one' }; return device.createRenderPipelineAsync({ label: 'beam', layout: device.createPipelineLayout({ bindGroupLayouts: [this.r.frameLayout, this.lay] }), vertex: { module: m, entryPoint: 'vs' }, fragment: { module: m, entryPoint: 'fs', targets: [{ format: HDR, blend: { color: one, alpha: one } }] }, primitive: { topology: 'triangle-list' }, depthStencil: { format: DEPTH, depthCompare: 'greater', depthWriteEnabled: false } }); }; mk(false).then(p => { this.pB = p; }).catch(e => console.error('[world] beam', e)); mk(true).then(p => { this.pF = p; }).catch(e => console.error('[world] flash', e)); }
+  update() {
+    const L = this.places.beams, D = this.D; this.n = 0; for (const b of L) for (const s of [0, Math.PI]) { if (this.n >= 8) break; const o = this.n++ * 12, a = b.yaw + s, half = b.cone / 2, dx = Math.sin(a), dz = Math.cos(a), cd = b.lumens / 2 / (2 * Math.PI * (1 - Math.cos(half))); D.set([b.pos[0], b.pos[1], b.pos[2], half, dx, .004, dz, b.range, b.color[0], b.color[1], b.color[2], cd], o);
+      let h = this.spots[this.n - 1]; if (!h) h = this.spots[this.n - 1] = this.ctx.gfx.lights.add({ pos: b.pos.slice(), color: [1, 1, 1], range: b.range * .5, spot: true, dir: [dx, .004, dz], inner: half * .5, outer: half * 1.3, radius: .4, importance: 1.4 } as any); h.on = true; h.dir[0] = dx; h.dir[1] = .004; h.dir[2] = dz; for (let k = 0; k < 3; k++) h.color[k] = b.color[k] * Math.min(cd, 9e5); }
+    for (let i = this.n; i < this.spots.length; i++) if (this.spots[i]) this.spots[i].on = false;
+  }
+  forward(r: Renderer, p: GPURenderPassEncoder) { if (!this.n) return; this.pipes(); if (!this.pB || !this.pF) return; device.queue.writeBuffer(this.B, 0, this.D); p.setBindGroup(0, r.frameGroup); p.setBindGroup(1, this.g); p.setPipeline(this.pB); p.draw(48 * 6, this.n); p.setPipeline(this.pF); p.draw(3, this.n); }
+  stats() { return { beams: this.n }; }
+}

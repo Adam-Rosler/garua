@@ -1,0 +1,46 @@
+{
+  "name": "garua",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gbin": "node tools/kit/gbin.mjs",
+    "example": "node examples/install.mjs",
+    "assets": "node tools/open/checkout.mjs",
+    "play": "npm run assets && npm run dev",
+    "dev": "vite --port 5199 --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && node --test tools/open/assets.test.mjs tools/open/postcards.test.mjs tools/open/brand.test.mjs tools/open/publish.test.mjs tools/kit/*.test.mjs && node tests/game/run.mjs acts.test.ts && node tests/game/run.mjs story.test.ts && node tools/names/build.mjs --check && npm run test:concert && npm run test:arms",
+    "test:relay": "node server/salas/test.mjs && node server/salas/looks.mjs",
+    "test:simulation": "node tests/physics/run.mjs && node tests/vehicles/run.mjs && node tests/destruct/run.mjs && node tests/combat/logic.test.mjs && node tests/combat/gameplay.test.mjs && node tools/trips/traffic.test.mjs && node tools/trips/sampling.test.mjs",
+    "prepare": "node tools/open/checkout.mjs",
+    "test:concert": "node tests/game/run.mjs rock.test.ts && node tests/game/run.mjs pena.test.ts",
+    "test:arms": "node tests/mobile/arms.test.mjs && node tests/mobile/arms-online.test.mjs",
+    "start": "vite --port 5199 --host 127.0.0.1",
+    "rooms": "npx --yes wrangler@4.177.0 dev --local --ip 127.0.0.1 --port 8791 --config server/salas/wrangler.jsonc --var LOCAL:1"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "meshoptimizer": "1.3.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "@webgpu/types": "0.1.74",
+    "esbuild": "0.28.2",
+    "sharp": "0.35.6",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  },
+  "license": "SEE LICENSE IN LICENSE-SCOPE.txt",
+  "description": "GARÚA · An open-world game set in Lima, Peru",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adam-Rosler/garua.git"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

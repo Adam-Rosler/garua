@@ -1,0 +1,33 @@
+// Swimming pools, ponds, fountains: small still water on land. Same optics as the sea, own surface. kind 0 pool, 1 pond, 2 fountain
+#include "frame.wgsl"
+#include "brdf.wgsl"
+#include "lights.wgsl"
+#include "atmo_air.wgsl"
+#include "atmo_fog.wgsl"
+#include "atmo_sea.wgsl"
+#include "atmo_watercom.wgsl"
+struct VO { @builtin(position) pos: vec4f, @location(0) rel: vec3f, @location(1) cur: vec3f, @location(2) prev: vec3f, @location(3) @interpolate(flat) k: vec2f }
+@vertex fn vs(@location(0) p: vec3f, @location(1) k: vec2f) -> VO { var v: VO; let rel = p - F.cam.xyz; v.rel = rel; v.k = k; v.pos = F.viewProj * vec4f(rel, 1.0); v.cur = (F.viewProjNJ * vec4f(rel, 1.0)).xyw; v.prev = (F.prevViewProjNJ * vec4f(rel + F.camDelta.xyz, 1.0)).xyw; return v; }
+struct FO { @location(0) c: vec4f, @location(1) v: vec2f }
+/** two sheets of the short sea ripples crossing each other */
+fn slopes(p: vec2f, dx: vec2f, dy: vec2f, a: f32) -> vec2f { let L = 5.3; let M = 31.0; let u = p / L; let q = mat2x2f(-0.6, 0.8, -0.8, -0.6) * p / (L * 0.83) + 0.37; let r = p / M * 2.3; return (textureSampleGrad(tSlope, sAni, u, 3, dx / L, dy / L).xy + textureSampleGrad(tSlope, sAni, q, 3, dx / L, dy / L).yx * 0.8 + textureSampleGrad(tSlope, sAni, r, 2, dx / M * 2.3, dy / M * 2.3).xy * 0.7) * a; }
+@fragment fn fs(i: VO, @builtin(front_facing) ff: bool) -> FO {
+  let rel = i.rel; let dist = length(rel); let v = -rel / dist; let uv = i.pos.xy * F.res.zw; let wp = rel + F.cam.xyz; let p = wp.xz; let dx = dpdx(p); let dy = dpdy(p); let bn = blue(i.pos.xy); let kind = i.k.x; let id = i.k.y;
+  let calm = select(select(0.16, 0.42, kind > 0.5), 0.75, kind > 1.5); let gust = 0.6 + 0.8 * F.wind.z; var sl = slopes(p + S.time.x * vec2f(0.021, -0.013), dx, dy, calm * gust); if (S.rip.w > 0.0 && dist < 60.0) { let e = 0.25; sl += vec2f(ripF(p + vec2f(e, 0.0)).x - ripF(p - vec2f(e, 0.0)).x, ripF(p + vec2f(0.0, e)).x - ripF(p - vec2f(0.0, e)).x) / (2.0 * e); }
+  let fp = max(length(dx), length(dy)); if (A.fogC.w > 0.02 && fp < 0.018) { sl += rainRings(p, F.cam.w, sat(A.fogC.w * 1.4 + 0.08)) * 0.15 * smoothstep(0.018, 0.007, fp); }
+  var n = normalize(vec3f(-sl.x, 1.0, -sl.y)); let below = v.y < 0.0; let mss = calm * calm * 0.010 * smoothstep(0.02, 0.6, fp) + 0.00005; let sg = sqrt(mss * 0.5);
+  let L = F.sunDir.xyz; let sh = sunShadow(rel, vec3f(0.0, 1.0, 0.0), bn.x) * cloudShadow(wp); let Es = F.sunLux.rgb * sh; let am = ambient(rel + vec3f(0.0, 0.6, 0.0), vec3f(0.0, 1.0, 0.0)); let Ek = am.e;
+  let K = select(select(vec3f(0.34, 0.055, 0.040), vec3f(1.6, 1.1, 1.5), kind > 0.5), vec3f(0.36, 0.07, 0.06), kind > 1.5); let tint = select(select(vec3f(0.006, 0.050, 0.070), vec3f(0.030, 0.045, 0.018), kind > 0.5), vec3f(0.010, 0.045, 0.050), kind > 1.5);
+  // most pools have lamps under water in the evening
+  let lit = select(0.0, 1.0, (kind < 0.5 && id > 0.35) || kind > 1.5) * F.misc.w; let lampc = select(vec3f(0.20, 0.75, 0.95), vec3f(0.95, 0.80, 0.55), kind > 1.5) * lit; var o: FO; o.v = (i.cur.xy / i.cur.z - i.prev.xy / i.prev.z) * vec2f(0.5, -0.5);
+  if (below) { let nb = -n; let ci = sat(dot(nb, v)); let s2 = 1.777 * (1.0 - ci * ci); var fb = 1.0; var up = vec3f(0.0); if (s2 < 1.0) { fb = 0.02 + 0.98 * pow(1.0 - sqrt(1.0 - s2), 5.0); let Tr = normalize(refract(-v, nb, 1.333)); up = airSky(Tr, skyRadiance(Tr, 1.0)); let us = clamp(uv + vec2f(dot(sl, F.camR.xz), -dot(sl, F.camU.xz)) * 0.1, vec2f(0.0), vec2f(0.9999)); let zz = textureLoad(tDepthC, vec2i(us * F.res.xy), 0).r; if (zz > 0.0 && relFromDepth(us, zz).y > rel.y + 0.03) { up = textureSampleLevel(tScene, sLinC, us, 0.0).rgb / max(EX.cur, 1e-9); } } let Rb = reflect(-v, nb); // outside the window the surface mirrors the basin
+    let t = min(1.5 / max(-Rb.y, 0.04), 24.0); let hit = rel + Rb * t; let ch = F.viewProj * vec4f(hit, 1.0); let uh = ch.xy / max(ch.w, 0.01) * vec2f(0.5, -0.5) + 0.5; let E0 = Es * max(L.y, 0.0) + Ek; var deep = vec3f(0.20, 0.52, 0.56) / PI * E0 * 0.8; if (ch.w > 0.05 && all(uh > vec2f(0.0)) && all(uh < vec2f(1.0))) { let e = min(uh, 1.0 - uh); let zh = textureLoad(tDepthC, vec2i(uh * F.res.xy), 0).r; let ph = relFromDepth(uh, zh); if (zh > 0.0 && ph.y < rel.y - 0.05) { deep = mix(deep, textureSampleLevel(tScene, sLinC, uh, 0.0).rgb / max(EX.cur, 1e-9), sat(min(e.x, e.y) * 12.0)); } } deep = deep * mix(1.0, caustic(hit + F.cam.xyz, 1.5, L), sat(Es.g * L.y / max(E0.g, 1e-6))) * exp(-K * (t + 1.0)) + tint * 2.0 / PI * E0 * (1.0 - exp(-K * t)) + lampc * 9.0;
+    o.c = vec4f(min(waterFog(rel, mix(up, deep, fb), K, tint, Es, Ek, rel.y, L, bn.y) * EX.cur, vec3f(30000.0)), 1.0); return o; }
+  let fc = facet(n, v, sg); var R = reflect(-v, fc.n); R.y = abs(R.y) + 0.002; R = normalize(R); let Fr = fresnel(dot(fc.n, v)); let ad = ambientDir(rel, n, R, vec3f(0.0, 1.0, 0.0)); var refl = mix(ad.r, airSky(R, skyRadiance(R, 1.0)), smoothstep(0.05, 0.7, ad.vis)); if (S.n.z > 0) { let q = ssr(rel, R, bn.x); refl = mix(refl, q.rgb / max(EX.cur, 1e-9), q.a); }
+  // basin: refracted floor with the light net, absorption
+  let nx = vec2f(dot(n - vec3f(0.0, 1.0, 0.0), F.camR.xyz), dot(n - vec3f(0.0, 1.0, 0.0), F.camU.xyz)); let z0 = textureLoad(tDepthC, vec2i(i.pos.xy), 0).r; let r0 = relFromDepth(uv, z0); let dv0 = max(rel.y - r0.y, 0.0); var ub = uv + vec2f(nx.x, -nx.y) * 0.3 * min(dv0, 1.5) / max(dist, 1.0); var zb = textureLoad(tDepthC, vec2i(clamp(ub, vec2f(0.0), vec2f(0.9999)) * F.res.xy), 0).r; if (zb > i.pos.z || zb <= 0.0) { ub = uv; zb = z0; }
+  let rb = relFromDepth(ub, zb); let path = clamp(length(rb) - dist, 0.0, 30.0); let dv = clamp(rel.y - rb.y, 0.0, 8.0); let k = Es.g * max(L.y, 0.0); let T = exp(-K * path); var bed = textureSampleLevel(tScene, sLinC, ub, 0.0).rgb / max(EX.cur, 1e-9) * exp(-K * dv * 0.7); if (dist < 60.0) { let cs = caustic(rb + F.cam.xyz, dv, L); bed *= mix(1.0, cs, k / max(k + Ek.g, 1e-6) * sat(dv * 2.5) * smoothstep(60.0, 35.0, dist)); bed += lampc * 19.0 * (0.55 + 0.45 * cs) * sat(dv * 2.0); }
+  let body = (tint / PI * (Es * max(L.y, 0.0) + Ek) + lampc * 8.0) * (1.0 - T); var col = refl * Fr + glitter(n, v, L, Es, mss, fc) + (1.0 - Fr) * (body + bed * T);
+  if (dist < 300.0) { var x: Px; x.p = rel; x.n = n; x.v = v; x.alb = vec3f(0.0); x.rough = clamp(sqrt(sqrt(2.0 * mss)), 0.05, 1.0); x.metal = 0.0; x.shade = 6u; x.p1 = 1.0; x.ao = 1.0; x.nv = max(fc.nv, 0.05); x.f0 = vec3f(0.02); x.sky = 1.0; col += localLights(x, uv, dot(rel, F.camF.xyz)); }
+  let rf = ripF(p).z; if (rf > 0.02) { let f = lace(p, sat(rf * 0.7), 1.6, dx, dy); col = mix(col, vec3f(0.75) / PI * (Es * max(L.y, 0.0) + Ek), f.x * 0.75); }
+  o.c = vec4f(min(fogApply(rel, uv, col * EX.cur, (bn.x - 0.5) / 64.0), vec3f(30000.0)), select(smoothstep(0.0, 0.03, dv0 + 0.004), 1.0, kind > 1.5)); return o; }

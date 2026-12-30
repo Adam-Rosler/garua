@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "tag": "v0.5.0",
+  "files": 19639,
+  "bytes": 3644298427,
+  "unpackedBytes": 3641577855,
+  "assets": {
+    "files": 18726,
+    "bytes": 3626161740
+  },
+  "notices": {
+    "files": 83,
+    "bytes": 1401465,
+    "indexSha256": "60532b28e8f51a8e8d2fca6e53a662d8c7d4ed1378b2eddb11d72c8c8a0bc68d"
+  },
+  "packs": [
+    {
+      "name": "garua-audio.zip",
+      "bytes": 141900333,
+      "files": 4895,
+      "unpackedBytes": 141221855,
+      "sha256": "284c89bd83d92c47bf1af8405b26943ac12d2d88e767df747a1b5c99b6f69966",
+      "indexSha256": "c255836f21646ad7a30404eb2922de14ba98924c0cb15b5d6e2e224b79386929",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-audio.zip"
+    },
+    {
+      "name": "garua-characters.zip",
+      "bytes": 37188755,
+      "files": 199,
+      "unpackedBytes": 37159695,
+      "sha256": "76f4fb58e485ae75c22e0b126f1d8367469f62ddb770e314834bbfa7f0cbdc21",
+      "indexSha256": "cd9464e786e08da4a249ef335d8328a133e147b1846b16d26631464faaa650c6",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-characters.zip"
+    },
+    {
+      "name": "garua-fonts.zip",
+      "bytes": 1719413,
+      "files": 90,
+      "unpackedBytes": 1704313,
+      "sha256": "6111898925e812a771f7365adde837d998f5b1a79f9058437525918fd3ed23ad",
+      "indexSha256": "6db13d6f0bc4211eb567d0216cb94b5938288ccf810ce0b6fd9f5a7d6b90ee2f",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-fonts.zip"
+    },
+    {
+      "name": "garua-geo.zip",
+      "bytes": 441816543,
+      "files": 6710,
+      "unpackedBytes": 441004977,
+      "sha256": "84db5f1de6f1b5a79797fb14cd24610336c719450ca358dd1810225cfc2afe32",
+      "indexSha256": "7bade8756e0f38bcb96193964aa93b1ea74474277d8a7d93e17211a45200e16b",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-geo.zip"
+    },
+    {
+      "name": "garua-mobile.zip",
+      "bytes": 59522090,
+      "files": 1409,
+      "unpackedBytes": 59302658,
+      "sha256": "ce2f4d348a0b4565c13e909b3aedc44a8b0a6656e8cfa2f53093405f93dae0d0",
+      "indexSha256": "d1bda56c5d70f9efd7675af92872ce0054607350bb35316a9bc2f0457071a1c2",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-mobile.zip"
+    },
+    {
+      "name": "garua-models.zip",
+      "bytes": 236348301,
+      "files": 396,
+      "unpackedBytes": 236290441,
+      "sha256": "6e453b2ce303d745f510749fabf89a713171b7c54bc820c0519fe0ecc47ad700",
+      "indexSha256": "9562245a63b98d7965a11b530f2ef02d1a8a0c8b95f2425719c206806cccafec",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-models.zip"
+    },
+    {
+      "name": "garua-tex-characters.zip",
+      "bytes": 561565244,
+      "files": 1252,
+      "unpackedBytes": 561372494,
+      "sha256": "88f97e03149b51b75a88c84ace7cfddd8af02e4e29b6016fca60e0f8b120c942",
+      "indexSha256": "cd6d60bc48bc6e6b0a3fb82b4d3a05dcfe9750609a387d4c3fb3ab4eb2da2ddf",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-tex-characters.zip"
+    },
+    {
+      "name": "garua-tex-props-01.zip",
+      "bytes": 628945764,
+      "files": 1487,
+      "unpackedBytes": 628709498,
+      "sha256": "5e673f11a6c7a8c2fb058e249384ebbb92634900bf4d4c8492ed634f87a0a83b",
+      "indexSha256": "4f46f1066643501084be8930160d9e41c52e2aac671a7bcd338da916ad281c7d",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-tex-props-01.zip"
+    },
+    {
+      "name": "garua-tex-props-02.zip",
+      "bytes": 419713454,
+      "files": 918,
+      "unpackedBytes": 419564142,
+      "sha256": "8caa87f4b10890c5391d0c5807a391f91bdc3df1e7e67466f5a4f9cda0d3f284",
+      "indexSha256": "5fa5c8b9b31fd799285bd8177030a7b2564fa8171d2cc0bc324c013ada6beca5",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-tex-props-02.zip"
+    },
+    {
+      "name": "garua-tex-scene.zip",
+      "bytes": 547729729,
+      "files": 1195,
+      "unpackedBytes": 547555969,
+      "sha256": "1189557e0f2b38843145065db41518002451a68ba239aebd2c21c427b68d65ab",
+      "indexSha256": "6e9ca82ade5f7735bf2565e5b57121c8079d20f71b1d3dedc83cb21ca3211092",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-tex-scene.zip"
+    },
+    {
+      "name": "garua-tex-world.zip",
+      "bytes": 567848801,
+      "files": 1088,
+      "unpackedBytes": 567691813,
+      "sha256": "dc97a39d8af11fb775da23784019bba12df5fdf14f8aadc48156ddf86fa73ccd",
+      "indexSha256": "1f98f38005a4676f06355ed0f0cd1723ab8922620120f47e306bc9396798dc67",
+      "url": "https://github.com/Adam-Rosler/garua/releases/download/v0.5.0/garua-tex-world.zip"
+    }
+  ]
+}

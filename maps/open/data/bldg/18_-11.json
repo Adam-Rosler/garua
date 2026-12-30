@@ -1,0 +1,4 @@
+[
+{"id":"bgnmafc7","poly":[[2322.44,-1415.84],[2302.96,-1403.43],[2307.3,-1394.94],[2314.47,-1399.5],[2317.15,-1395.28],[2330.23,-1403.61]],"h":4.11,"fl":1,"fh":3.47,"gh":4.11,"use":"gym","style":"commercial_strip","seed":9597871,"edges":"YSSSSY","front":1,"door":[1,0.627],"street":"Avenida José Gálvez Barrenechea","col":[0.78,0.62,0.24],"site":"baibcgq9"},
+{"id":"bz5dxzee","poly":[[2387.3,-1393.53],[2387.58,-1386.66],[2405.1,-1387.36],[2404.82,-1394.23]],"h":7.39,"fl":2,"fh":3.47,"gh":3.92,"use":"gym","style":"republican_casona","seed":14133965,"edges":"YSYY","front":1,"door":[1,0.449],"street":"Avenida Ricardo Malachowsky","col":[0.48,0.2,0.12],"site":"baibcgq9"}
+]

@@ -1,0 +1,90 @@
+{
+ "m04_seen_9b0zh": {
+  "style": "alarmed, startled, urgent, quick"
+ },
+ "m06_roof_t0sne": {
+  "tts": "Té cho de calamina, no agarra, salto largo. Ya, carajo. ¡Ya!",
+  "style": "in a hurry, warning herself, out of breath, clear vowels",
+  "take": 0
+ },
+ "m07_driving_oqqf6": {
+  "style": "puzzled, then suddenly alarmed"
+ },
+ "m07_scratch_km4az": {
+  "style": "yelping in dismay, then rueful and tender, comic"
+ },
+ "m09_shot_pumps_hczly": {
+  "style": "whispering, amazed"
+ },
+ "m10_chase_vop3c": {
+  "style": "panicked, crying out, voice rising, almost comical"
+ },
+ "m12_caught_6lams": {
+  "style": "shouting urgently, running"
+ },
+ "m13_helicopter_n07wi": {
+  "style": "incredulous and exasperated, shouting over noise",
+  "take": 3
+ },
+ "m15_run_jv2r7": {
+  "style": "calling out urgently, loud"
+ },
+ "m16_council_fjveb": {
+  "style": "furious, quoting someone with irritation"
+ },
+ "m12_jose_2mbrf": {
+  "style": "charming, amused, smiling, on the phone"
+ },
+ "m12_jose_gf18y": {
+  "style": "soft, amused, then giving a quiet order"
+ },
+ "m07_jose_2kxgn": {
+  "style": "charming, polite, quietly in charge"
+ },
+ "m15_jose_hpdsr": {
+  "style": "hard, threatening, quiet rage",
+  "take": 1
+ },
+ "m15_jose_d9wns": {
+  "style": "firm, quiet anger, a promise",
+  "take": 1
+ },
+ "m15_jose_4o41t": {
+  "style": "cold, flat, quiet order"
+ },
+ "m03_caught_0el9v": {
+  "take": 3
+ },
+ "m18_renzo_0d4hd": {
+  "take": 3
+ },
+ "m18_renzo_car_84pxq": {
+  "take": 1
+ },
+ "m12_jose_pmpaw": {
+  "take": 1
+ },
+ "m12_jose_6lfvz": {
+  "take": 0
+ },
+ "m12_jose_05zhv": {
+  "take": 2
+ },
+ "m15_jose_kpx64": {
+  "take": 0
+ },
+ "m15_jose_o26g1": {
+  "take": 1
+ },
+ "m18_jose_iqgti": {
+  "take": 2
+ },
+ "m19_jose_022p6": {
+  "take": 0
+ },
+ "m15_jose_sqsor": {
+  "tts": "¡José! Así nomás. La torre es mía, el hueco es mío. Y por esta noche, tu hermano también.",
+  "style": "calm, proud, introducing himself, crisp consonants",
+  "take": 0
+ }
+}

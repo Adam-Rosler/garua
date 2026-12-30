@@ -1,0 +1,34 @@
+GARÚA modified the original SADIE measurements for its headphone filters.
+This notice accompanies src/audio/dsp/hrir.bin and the deployed assets/hrir-*.bin.
+
+SADIE Binaural Measurements
+Copyright 2016, University of York.
+SADIE Database
+Copyright 2018 The University of York
+
+The measurements were developed for the SADIE Project by Cal Armstrong,
+Lewis Thresh and Gavin Kearney at The Audio Lab, University of York, UK.
+The university supplies the measurements without warranty and reserves
+the right to update the database and documentation without notice.
+
+The data is available under the Apache License, Version 2.0.
+See the accompanying SADIE-LICENSE.txt for the full license and disclaimer.
+https://www.apache.org/licenses/LICENSE-2.0
+
+The source is the original Subject_002, a Neumann KU100 binaural head.
+The input is the DFC/48K_24bit folder of Subject_002_Wav.zip.
+https://www.york.ac.uk/sadie-project/database_old.html
+https://doi.org/10.5281/zenodo.12542676
+
+Resonance Audio supplies the same WAV files under third_party/SADIE_hrtf_database.
+https://github.com/resonance-audio/resonance-audio/tree/4556a46afd4ffae092aa281bfd072eb0279d3a29/third_party/SADIE_hrtf_database/WAV/Subject_002/DFC/48K_24bit
+
+GARÚA changes
+The hrir.py generator interpolated the measured directions, combined mirrored
+ear responses, smoothed their magnitudes and normalized bass and energy.
+It converted the results to minimum phase, shortened and tapered them to
+96 taps, smoothed the interaural delays and packed a 72 by 15 grid of
+quantized filters and separate delays. The original WAVs are not included.
+
+The University of York recommends this paper for academic use.
+https://doi.org/10.3390/app8112029

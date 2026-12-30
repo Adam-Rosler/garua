@@ -1,0 +1,24 @@
+// Cost of a physics tick: node tests/physics/bench.mjs [debris] [cars]. CPU time next to wall time, because the machine is usually busy. PHYS_WASM=dir picks another build.
+import { world } from './lib.mjs';
+const N = +(process.argv[2] ?? 700), CARS = +(process.argv[3] ?? 40);
+const BUSY = process.argv.includes('--fine') ? 1e9 : 0; const { P, run, LAYER, PS, ctx, dt } = await world(); let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+// ground: 16 tiles of 32 m with 2 m triangles and gentle bumps, houses along the streets
+for (let tx = -2; tx < 2; tx++) for (let tz = -2; tz < 2; tz++) { const n = 17, pos = new Float32Array(n * n * 3), idx = []; for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const x = i * 2, z = j * 2, k = (j * n + i) * 3; pos[k] = x; pos[k + 1] = .06 * Math.sin((x + tx * 32) * .4) * Math.cos((z + tz * 32) * .3); pos[k + 2] = z; if (i < n - 1 && j < n - 1) { const a = j * n + i; idx.push(a, a + n, a + 1, a + 1, a + n, a + n + 1); } } P.addMesh(pos, new Uint32Array(idx), { origin: [tx * 32, 0, tz * 32], surface: PS.asphalt, sync: true }); }
+for (let i = 0; i < 30; i++) P.add({ shape: { type: 'box', half: [5, 6, 5] }, pos: [-64 + (i % 10) * 13, 6, [-58, 0, 58][i / 10 | 0]], motion: 'static', surface: PS.brick });
+// debris: hulls and boxes 5–40 cm in three heaps
+const shapes = []; for (let k = 0; k < 24; k++) { const s = .05 + rnd() * .15, pts = []; for (let i = 0; i < 12; i++) pts.push((rnd() - .5) * 2 * s, (rnd() - .5) * 1.4 * s, (rnd() - .5) * 2 * s); shapes.push(P.makeShape(k % 3 ? { type: 'hull', pts } : { type: 'box', half: [s, s * .5, s * .7] })); }
+const deb = []; for (let i = 0; i < N; i++) { const h = i % 3; deb.push(P.add({ shape: shapes[i % 24], pos: [[-20, 10, 30][h] + rnd() * 5, 1 + rnd() * 6, [20, -20, 25][h] + rnd() * 5], surface: PS.concrete, layer: LAYER.debris, angVel: [rnd() * 6, rnd() * 6, 0] })); }
+// cars: Jolt wheeled vehicles, driven in circles
+const J = P.J, cars = []; const group = new J.VehicleCollisionTesterCastCylinder(LAYER.vehicle | (LAYER.world << 16), .1); group.AddRef?.();
+for (let i = 0; i < CARS; i++) {
+  const id = P.add({ shape: { type: 'com', offset: [0, -.3, 0], shape: { type: 'compound', parts: [{ shape: { type: 'box', half: [.85, .3, 2.1] }, pos: [0, .1, 0] }, { shape: { type: 'box', half: [.7, .3, 1.1] }, pos: [0, .65, -.2] }] } }, pos: [-55 + (i % 8) * 15, 1.1, -45 + (i / 8 | 0) * 18], mass: 1300, layer: LAYER.vehicle, surface: PS.metal, sleep: false });
+  const vs = new J.VehicleConstraintSettings(); vs.mWheels.clear(); for (const [x, z, st] of [[.75, 1.35, 1], [-.75, 1.35, 1], [.75, -1.35, 0], [-.75, -1.35, 0]]) { const w = new J.WheelSettingsWV(); w.mPosition = new J.Vec3(x, 0, z); w.mRadius = .32; w.mWidth = .2; w.mSuspensionMinLength = .15; w.mSuspensionMaxLength = .4; w.mMaxSteerAngle = st ? .6 : 0; w.mMaxHandBrakeTorque = st ? 0 : 3000; vs.mWheels.push_back(w); }
+  const c = new J.WheeledVehicleControllerSettings(); c.mEngine.mMaxTorque = 300; const d = new J.VehicleDifferentialSettings(); d.mLeftWheel = 0; d.mRightWheel = 1; c.mDifferentials.push_back(d); vs.mController = c;
+  const vc = new J.VehicleConstraint(P.bodyOf(id), vs); vc.SetVehicleCollisionTester(group); vc.SetNumStepsBetweenCollisionTestActive(2); P.system.AddConstraint(vc); const lis = new J.VehicleConstraintStepListener(vc); P.system.AddStepListener(lis); cars.push({ id, vc, ctl: J.castObject(vc.GetController(), J.WheeledVehicleController), st: (i % 2 ? .35 : -.3) });
+}
+if (BUSY) P.busy = BUSY; let t = 0, max = 0, n = 0, awake = 0, ev = 0; const T = [], C = []; { const f = P.step.bind(P); P.step = d => { const a = process.cpuUsage(); f(d); const b = process.cpuUsage(a); C.push((b.user + b.system) / 1000); }; } const drive = () => { for (const c of cars) c.ctl.SetDriverInput(.35, c.st, 0, 0); };
+await run(2, drive); C.length = 0; const s0 = process.hrtime.bigint();
+await run(10, (tt, i) => { drive(); if (i % 60 === 0) for (let k = 0; k < N; k++) if (P.stats && rnd() < .5) P.impulse(deb[k], [(rnd() - .5) * 3 * P.mass(deb[k]), 3 * P.mass(deb[k]), (rnd() - .5) * 3 * P.mass(deb[k])]); if (i) { T.push(P.lastMs ?? 0); } awake += P.active().length; ev += P.contacts.last; n++; });
+const total = Number(process.hrtime.bigint() - s0) / 1e6; T.sort((a, b) => a - b); C.sort((a, b) => a - b); const st = P.stats();
+console.log(`${P.flavour}: ${N} debris + ${CARS} cars: ${(total / n).toFixed(2)} ms per tick incl. test code; step median ${T[T.length >> 1]?.toFixed(2)}, p95 ${T[T.length * .95 | 0]?.toFixed(2)}, max ${T[T.length - 1]?.toFixed(2)} ms; CPU time median ${C[C.length >> 1].toFixed(2)}, p95 ${C[C.length * .95 | 0].toFixed(2)} ms; awake ${(awake / n).toFixed(0)}, events/tick ${(ev / n).toFixed(1)}, sub steps ${st.active < P.calm || st.vehicles && st.active < P.busy ? P.steps : 1}`);
+if (process.argv.includes('-v')) console.log(st);

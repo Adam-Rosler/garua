@@ -1,0 +1,40 @@
+GARÚA: which licence covers what
+Copyright (C) 2026 Adam Rosler and GARÚA contributors
+
+1. Program code made for GARÚA: GNU Affero General Public License, version 3
+   only (AGPL-3.0-only). The full text is in LICENSE. Exception: the two math
+   headers in tools/phys/solvers stay under the MIT License in that folder.
+
+2. Artwork, models, textures, animation, story and dialogue, music, voices and
+   sound made for GARÚA: Creative Commons Attribution-NonCommercial-ShareAlike
+   4.0 International (CC BY-NC-SA 4.0), wherever they are stored, including
+   story text and drawings inside source files. The full text is in
+   LICENSES/CC-BY-NC-SA-4.0.txt. This covers only the rights held by the GARÚA
+   contributors.
+
+3. Additional permission under section 7 of the AGPL: you may combine the code
+   in item 1 with the material in items 2, 4 and 5, and share the result. The
+   code stays under the AGPL and the other parts keep their own terms. This
+   permission does not allow you to sell or otherwise commercially use the
+   material in item 2. You may remove this permission from your own copy.
+
+4. Map database: Open Database License 1.0 (ODbL), with data of the
+   Municipalidad Distrital de Miraflores - Lima under CC BY 4.0. Items 1 and 2
+   add no limits to the map data. See docs/open/DATA.md.
+   The folder maps/municipal/ is left out of items 1 to 3 completely. It holds
+   survey layers for which no licence is confirmed: buildings, kerbs, trees and
+   street objects of Miraflores, storeys from IMP, Santiago de Surco and
+   Surquillo, and GeoPerú education records. We cannot give permission for them.
+   Read maps/municipal/NOTICE.md.
+
+5. Software, fonts, characters, motion, sounds and data made by others keep
+   their own licences. docs/open lists them.
+
+6. The name GARÚA and the GARÚA logo are reserved. You may say truthfully that
+   your version is based on GARÚA. Give your version its own name and logo.
+   Names, logos and likenesses of real people, bands, shops, institutions and
+   places are not licensed either.
+
+7. Voices are AI-generated. Please keep that information with them.
+
+For uses that these licences do not allow, ask Adam Rosler first.

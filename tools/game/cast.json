@@ -1,0 +1,394 @@
+{
+ "jose": {
+  "voice": "jose",
+  "name": "José",
+  "color": "#E5B44A"
+ },
+ "dario": {
+  "voice": "dario",
+  "name": "Darío",
+  "color": "#D9C5A3"
+ },
+ "maca": {
+  "voice": "maca",
+  "name": "Maca",
+  "color": "#F2B84B"
+ },
+ "teo": {
+  "voice": "teo",
+  "name": "Teo",
+  "color": "#7FC8C2"
+ },
+ "beto": {
+  "voice": "beto",
+  "name": "Beto",
+  "color": "#C9D98A"
+ },
+ "elvira": {
+  "voice": "elvira",
+  "name": "Doña Elvira",
+  "color": "#E8A0A0"
+ },
+ "renzo": {
+  "voice": "renzo",
+  "name": "Renzo Balarezo",
+  "color": "#D9D2C0"
+ },
+ "tello": {
+  "voice": "tello",
+  "name": "Capitana Tello",
+  "color": "#9DB7E8"
+ },
+ "chato": {
+  "voice": "chato",
+  "name": "Chato Medina",
+  "color": "#E59A5C"
+ },
+ "wili": {
+  "voice": "s_bodega",
+  "pitch": 1,
+  "name": "Don Wili"
+ },
+ "rolando": {
+  "voice": "m_nervioso",
+  "name": "Rolando"
+ },
+ "hernando": {
+  "voice": "r_ancla",
+  "name": "Radio Neblina",
+  "color": "#D8C48A"
+ },
+ "ursula": {
+  "voice": "r_coancla",
+  "name": "Úrsula"
+ },
+ "cusi": {
+  "voice": "c_sereno",
+  "name": "Sereno Cusi"
+ },
+ "gringo": {
+  "voice": "t_gringo",
+  "name": "Turista"
+ },
+ "zoila": {
+  "voice": "f_abuela",
+  "name": "Señora Zoila"
+ },
+ "paredes": {
+  "voice": "m_oficina",
+  "name": "Dr. Inga"
+ },
+ "lucho": {
+  "voice": "r_vals",
+  "pitch": 0.5,
+  "name": "Don Lucho"
+ },
+ "katy": {
+  "voice": "f_joven",
+  "name": "Katy"
+ },
+ "zubiate": {
+  "voice": "c_sargento",
+  "pitch": -0.5,
+  "name": "Mayor Zubiate",
+  "color": "#B9A7C9"
+ },
+ "guard1": {
+  "voice": "m_fortachon",
+  "name": "Guardia"
+ },
+ "guard2": {
+  "voice": "c_patrulla",
+  "pitch": 1.5,
+  "name": "Guardia"
+ },
+ "valet": {
+  "voice": "m_barrio",
+  "name": "Valet"
+ },
+ "nena": {
+  "voice": "f_senora",
+  "name": "Señora Nena"
+ },
+ "anselmo": {
+  "voice": "r_farol",
+  "pitch": 0.5,
+  "speed": 1.05,
+  "name": "Padre Anselmo"
+ },
+ "hilario": {
+  "voice": "m_abuelo",
+  "pitch": -1,
+  "name": "Don Hilario"
+ },
+ "noemi": {
+  "voice": "f_ejecutiva",
+  "pitch": -0.7,
+  "name": "Noemí Arrieta",
+  "color": "#E6C3F0"
+ },
+ "casera": {
+  "voice": "f_mercado",
+  "name": "Casera"
+ },
+ "cargador": {
+  "voice": "d_combi",
+  "name": "Cargador"
+ },
+ "crowd": {
+  "voice": "m_oficina",
+  "pitch": 2,
+  "name": "Público"
+ },
+ "clerk": {
+  "voice": "m_surf",
+  "name": "Encargado"
+ },
+ "bride": {
+  "voice": "d_pituca",
+  "name": "Novia"
+ },
+ "elder": {
+  "voice": "m_abuelo",
+  "name": "Señor"
+ },
+ "cobrador": {
+  "voice": "d_cobrador",
+  "name": "Cobrador"
+ },
+ "listener": {
+  "voice": "m_oficina",
+  "name": "Vecino con audífonos"
+ },
+ "groom": {
+  "voice": "s_barista",
+  "name": "Novio"
+ },
+ "photographer": {
+  "voice": "f_uni",
+  "name": "Fotógrafa"
+ },
+ "p_joven": {
+  "voice": "f_joven",
+  "name": "Pasajera"
+ },
+ "p_adulta": {
+  "voice": "f_adulta",
+  "name": "Pasajera"
+ },
+ "p_vecina": {
+  "voice": "f_senora",
+  "name": "Pasajera"
+ },
+ "p_abuela": {
+  "voice": "f_abuela",
+  "name": "Pasajera"
+ },
+ "p_pata": {
+  "voice": "m_barrio",
+  "name": "Pasajero"
+ },
+ "p_oficina": {
+  "voice": "m_oficina",
+  "name": "Pasajero"
+ },
+ "p_senor": {
+  "voice": "m_senor",
+  "name": "Pasajero"
+ },
+ "p_abuelo": {
+  "voice": "m_abuelo",
+  "name": "Pasajero"
+ },
+ "p_surfo": {
+  "voice": "m_surf",
+  "name": "Pasajero"
+ },
+ "p_gringa": {
+  "voice": "t_europea",
+  "name": "Pasajera"
+ },
+ "meche": {
+  "voice": "f_mercado",
+  "name": "Doña Meche"
+ },
+ "ulises": {
+  "voice": "m_oficina",
+  "name": "Ulises",
+  "pitch": -1
+ },
+ "ofelia": {
+  "voice": "f_adulta",
+  "name": "Ofelia",
+  "pitch": 0.6
+ },
+ "julia": {
+  "voice": "f_ejecutiva",
+  "name": "Julia"
+ },
+ "abel": {
+  "voice": "m_nervioso",
+  "name": "Abel"
+ },
+ "baltazar": {
+  "voice": "m_abuelo",
+  "name": "Don Baltazar",
+  "pitch": -0.6
+ },
+ "carmen": {
+  "voice": "f_senora",
+  "name": "Carmen",
+  "pitch": -1
+ },
+ "fefa": {
+  "voice": "d_pituca",
+  "name": "Fernanda"
+ },
+ "dani": {
+  "voice": "f_uni",
+  "name": "Dani"
+ },
+ "joaco": {
+  "voice": "m_surf",
+  "name": "Joaquín",
+  "pitch": -0.4
+ },
+ "pirulin": {
+  "voice": "m_fortachon",
+  "name": "Pirulín"
+ },
+ "nancy": {
+  "voice": "f_adulta",
+  "name": "Nancy",
+  "pitch": -0.8
+ },
+ "ismael": {
+  "voice": "m_senor",
+  "name": "Don Ismael",
+  "pitch": 0.5
+ },
+ "luciana": {
+  "voice": "f_adulta",
+  "name": "Luciana"
+ },
+ "abuelina": {
+  "voice": "f_abuela",
+  "name": "La abuela",
+  "pitch": 0.6
+ },
+ "jhon": {
+  "voice": "m_barrio",
+  "name": "Jhon",
+  "pitch": 0.6
+ },
+ "contador": {
+  "voice": "r_farol",
+  "name": "El Contador"
+ },
+ "s_mozo": {
+  "voice": "s_mozo",
+  "name": "Mozo"
+ },
+ "s_cocinero": {
+  "voice": "s_cocinero",
+  "name": "Cocinero"
+ },
+ "s_cajera": {
+  "voice": "s_cajera",
+  "name": "Cajera"
+ },
+ "s_farma": {
+  "voice": "s_farma",
+  "name": "Farmacéutica"
+ },
+ "ines": {
+  "voice": "f_deporte",
+  "name": "Inés",
+  "color": "#e9b44c"
+ },
+ "vilma": {
+  "voice": "f_senora",
+  "pitch": -1.5,
+  "name": "Tía Vilma"
+ },
+ "kike": {
+  "voice": "m_barrio",
+  "name": "Kike"
+ },
+ "koko": {
+  "voice": "m_barrio",
+  "pitch": 2,
+  "name": "Koko"
+ },
+ "andres": {
+  "voice": "m_surf",
+  "pitch": 1,
+  "name": "Andrés"
+ },
+ "yoni": {
+  "voice": "d_combi",
+  "name": "Yoni"
+ },
+ "cabanillas": {
+  "voice": "m_abuelo",
+  "pitch": 1,
+  "name": "Profesor Cabanillas"
+ },
+ "toribio": {
+  "voice": "m_senor",
+  "pitch": -1.5,
+  "name": "Toribio"
+ },
+ "samanta": {
+  "voice": "b_surfista",
+  "name": "Samanta"
+ },
+ "maritza": {
+  "voice": "f_deporte",
+  "pitch": -1.5,
+  "name": "Maritza"
+ },
+ "luana": {
+  "voice": "f_deporte",
+  "name": "Luana"
+ },
+ "mateo": {
+  "voice": "m_surf",
+  "name": "Mateo"
+ },
+ "piero": {
+  "voice": "m_fortachon",
+  "name": "Piero"
+ },
+ "tono": {
+  "voice": "m_abuelo",
+  "pitch": -1,
+  "name": "Don Toño"
+ },
+ "betty": {
+  "voice": "f_abuela",
+  "name": "Señora Betty",
+  "pitch": 0.5
+ },
+ "ariana": {
+  "voice": "f_ejecutiva",
+  "name": "Ariana"
+ },
+ "nelly": {
+  "voice": "f_abuela",
+  "pitch": -0.8,
+  "name": "Doña Nelly",
+  "color": "#f0b7c9"
+ },
+ "bufanda": {
+  "voice": "r_vals",
+  "pitch": -1,
+  "name": "El señor de la bufanda",
+  "color": "#c98b8b"
+ },
+ "paloma": {
+  "voice": "f_adulta",
+  "pitch": 1.2,
+  "name": "Doctora Paloma"
+ }
+}

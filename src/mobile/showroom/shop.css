@@ -1,0 +1,17 @@
+.mh-play[data-collection] :is(.mh-health-row,.mh-balance,.mh-attack,.mh-weapon,.mh-jump) { display:none }
+.mh-play[data-collection] .mh-actions .mh-use {
+  right:4px;bottom:8px;min-height:53px;max-width:calc(100vw - var(--mh-joy) - 54px);
+  font-size:15px;box-shadow:0 4px 16px #1b28495e;
+}
+.mh-play[data-collection] .mh-actions .mh-vehicle {right:8px;bottom:84px}
+.mh-play[data-collection] .mh-location time {display:none}
+.mh-play[data-collection] .mh-info {
+  width:auto;max-width:var(--mh-info);padding:8px 14px;border-radius:12px;
+  background:#101e35dc;box-shadow:0 3px 15px #0b1b2a45;
+}
+.mh-play[data-collection] .mh-zone {color:#ffb963;letter-spacing:.08em}
+.mh-play[data-collection] .mh-street {font-size:clamp(17px,4.9vmin,22px)}
+@media (max-width:355px) {
+  .mh-play[data-collection] .mh-actions .mh-use {padding:8px 11px;gap:6px;font-size:14px}
+  .mh-play[data-collection] .mh-info {padding:8px}
+}

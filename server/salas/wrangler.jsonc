@@ -1,0 +1,10 @@
+{
+  "name": "garua-salas-local",
+  "main": "worker.ts",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "durable_objects": { "bindings": [{ "name": "LOBBY", "class_name": "Salas" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Salas"] }]
+}

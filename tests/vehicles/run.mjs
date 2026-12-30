@@ -1,0 +1,7 @@
+// node tests/vehicles/run.mjs [file filter] [name filter]
+//   *.test.ts   the solver alone on analytic ground, bundled with esbuild
+//   *.test.mjs  the whole service with the real physics engine and the real models (lib.mjs), without a GPU
+import { build } from 'esbuild'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const dir = import.meta.dirname, tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'vehicles-test-')); let bad = 0;
+try { for (const f of fs.readdirSync(dir).filter(f => /\.test\.(ts|mjs)$/.test(f) && (!process.argv[2] || f.includes(process.argv[2])))) { let out = path.join(tmp, f + '.mjs'); if (f.endsWith('.mjs')) out = path.join(dir, f); else await build({ entryPoints: [path.join(dir, f)], bundle: true, format: 'esm', platform: 'node', outfile: out, logLevel: 'error', loader: { '.wgsl': 'text' }, external: ['jolt-physics*'] }); const m = await import(out); for (const [name, fn] of Object.entries(m.tests ?? {})) { if (process.argv[3] && !name.includes(process.argv[3])) continue; const t = performance.now(); try { const r = await fn(); console.log(`ok   ${f} · ${name} (${(performance.now() - t).toFixed(0)} ms)${r ? ' — ' + r : ''}`); } catch (e) { bad++; console.log(`FAIL ${f} · ${name}\n     ${(e.stack ?? e).toString().split('\n').slice(0, 5).join('\n     ')}`); } } } } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+process.exit(bad ? 1 : 0);

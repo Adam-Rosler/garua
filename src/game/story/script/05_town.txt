@@ -1,0 +1,427 @@
+// The city between missions: lost cats, kites, the emoliente cart, passengers of the air, photographs for the paper, errands for Doña Elvira, shops and what happens in the street.
+// Format as in 01_story.txt. No digits in spoken text.
+
+## ca
+[first]
+nena (worried): Doce, son doce. Los conté cuatro veces, y a la cuarta conté más, por la desesperación. | Twelve. There are twelve of them. I counted four times, and the fourth time I counted more, out of desperation.
+nena (instructive): Cada uno tiene su carácter. Lea la lista. El que no lee la lista vuelve arañado. | Each one has a character. Read the list. Whoever doesn't read the list comes back scratched.
+nena (soft): Y si me los trae en el carro, maneje despacito. Se marean y después me culpan a mí. | And if you bring them by car, drive gently. They get carsick, and then they blame me.
+[again]
+nena (hopeful): ¿Alguna novedad? No me diga que no con la cara, dígamelo con palabras. | Any news? Don't say no with your face, say it with words.
+nena (warm): Anoche no dormí. Puse doce platos igual. Por costumbre. | I didn't sleep last night. I put out twelve dishes all the same. Out of habit.
+nena (conspiratorial): Me dijeron que vieron uno en una iglesia. A los otros once no los imagino rezando. | I was told someone saw one in a church. I can't imagine the other eleven praying.
+[none_left]
+nena (tender): Están los doce. A las tres de la mañana me levanto a contarlos y nadie se queja. | All twelve are here. At three in the morning I get up to count them, and nobody complains.
+[tuna]
+nena (sly): El atún se lo dejo a precio de costo. El costo de mi pensión, digamos. | I'll let you have the tuna at cost. The cost of my pension, let's say.
+[see_maca]
+maca (whispering): Quieto, quieto. No soy de la municipalidad. | Easy, easy. I'm not from the council.
+maca (soft): Tú no eres de este barrio. Yo tampoco, si vamos al caso. | You're not from this neighbourhood. Neither am I, if it comes to that.
+maca (whispering): Michi, michi. Dios mío, estoy diciendo michi michi en público. | Here, kitty kitty. My God, I'm saying kitty kitty in public.
+[see_teo]
+teo (whispering): Hola, socio. Tranquilo, vengo en son de paz. | Hello, partner. Easy, I come in peace.
+teo (soft): Doce faltan y uno tiene tu misma cara. | There are twelve missing, and one of them has exactly your face.
+teo (whispering): Michi, michi. He volado con zopilotes, puedo con un gato. | Here, kitty kitty. I've flown with vultures, I can handle a cat.
+[gone_maca]
+maca (exasperated): Perfecto. Persiguiendo gatos. Mi mamá quería una abogada. | Perfect. Chasing cats. My mother wanted a lawyer.
+maca (breathless): ¡No, no, no! ¡Vuelve, que hay atún! | No, no, no! Come back, there's tuna!
+[gone_teo]
+teo (laughing): Despegó sin mirar el viento. | He took off without checking the wind.
+teo (breathless): Está bien. Respeto tu espacio. | Fine. I respect your space.
+[got_maca]
+maca (warm): Ya. Ya está. Pesas más que una maleta, ¿sabías? | There. There we go. You weigh more than a suitcase, did you know?
+maca (tender): Vamos a tu casa. Que allá hay una señora que no duerme. | Let's get you home. There's a lady there who isn't sleeping.
+[got_teo]
+teo (warm): Arriba. Pasajero a bordo, sin arnés. | Up you come. Passenger on board, no harness.
+teo (tender): Te tengo. Y tú a mí, por lo que siento en el brazo. | I've got you. And you've got me, judging by my arm.
+[car_maca]
+maca (dry): En este taxi no se araña el tapiz. Viejito es de la tercera edad. | No scratching the upholstery in this taxi. Viejito is a senior citizen.
+maca (amused): Primera vez que un pasajero me mira así y no me pide factura. | First time a passenger has looked at me like that and not asked for an invoice.
+maca (teasing): Si alguien pregunta, son peluches. | If anybody asks, they're soft toys.
+[car_teo]
+teo (amused): ¿Ventana o pasillo? | Window or aisle?
+teo (warm): Ya sé, ya sé. A mí tampoco me gusta ir por tierra. | I know, I know. I don't like going by land either.
+[back_perez]
+nena (glad): ¡Don Gato Pérez! Le cobró peaje a medio malecón, seguro. Venga, que la escalera está sin autoridad. | Don Gato Pérez! He'll have charged a toll to half the seafront, I'm sure. Come here, the steps have been without authority.
+[back_fiscal]
+nena (relieved): La Fiscal. ¿En la comisaría? No me extraña. Siempre dijo que ahí faltaba orden. | La Fiscal. At the police station? I'm not surprised. She always said that place needed order.
+[back_empanado]
+nena (amused): Mi Empanado. Tres días en una panadería. Eso no fue perderse, eso fue vacaciones. | My Empanado. Three days in a bakery. That wasn't getting lost, that was a holiday.
+[back_notario]
+nena (solemn): El Notario. Que conste en acta que lloré. | El Notario. Let the record show that I cried.
+[back_rocoto]
+nena (kind): Rocoto, mi vida. ¿Lo arañó? No es malo. Es puntual. | Rocoto, my darling. Did he scratch you? He isn't mean. He's punctual.
+[back_chifa]
+nena (tender): Chifa, bájate de ahí. ¿Ve? Contesta. Es un amor. | Chifa, get down from there. See? She answers. She's a darling.
+[back_mototaxi]
+nena (exasperated): Mototaxi. Cruzando sin mirar, me imagino. Un día me mata a mí de un susto. | Mototaxi. Crossing without looking, I imagine. One day he'll frighten me to death.
+[back_lucuma]
+nena (proud): Lúcuma. Salió en más fotos que el alcalde, y siempre mejor. | Lúcuma. She's been in more photos than the mayor, and she always comes out better.
+[back_doctorcito]
+nena (soft): Doctorcito. Ven, que hoy me duele aquí. Aquí no, aquí. Eso. | Doctorcito. Come, today it hurts here. Not there, here. That's it.
+[back_viuda]
+nena (moved): La Viuda de Solís. Qué bueno. Ya son casi las seis en alguna parte. | Solís's Widow. How good. It must be nearly six somewhere.
+[back_andrade]
+nena (serious): Señorita Andrade. Todos derechitos, que ya llegó. | Señorita Andrade. Everybody sit up straight, she's here.
+[back_pulga]
+nena (laughing): ¡Pulga! Tan chiquita y tan lejos. Cuidado con sus zapatos, que son de caza mayor. | Pulga! So small and so far away. Mind your shoes, to her they're big game.
+[six]
+nena (hopeful): Seis. La mitad. Hoy ceno. | Six. Half of them. Tonight I'll have dinner.
+[all]
+nena (moved): Doce. Cuéntelos usted, que yo no veo bien ahorita. | Twelve. You count them, I can't see very well right now.
+nena (tender): La gente dice que el gato no quiere a nadie. Usted me trajo doce que se dejaron cargar. | People say a cat loves nobody. You've brought me twelve who let themselves be carried.
+nena (warm): Esto es del cochinito del refugio. No me diga que no. El que dice que no es El Notario. | This is from the shelter's piggy bank. Don't say no to me. Saying no is El Notario's job.
+[thanks_maca]
+maca (moved): Yo solo manejé, señora Nena. | I only did the driving, Señora Nena.
+[thanks_teo]
+teo (moved): Pesan más que un pasajero, pero se quejan menos. | They weigh more than a passenger, but they complain less.
+
+## em
+[first]
+wili (warm): Llegó mi reemplazo. Mire: linaza para la barriga, boldo para el hígado, cola de caballo para el riñón, uña de gato para los huesos. | My replacement is here. Look: flax for the belly, boldo for the liver, horsetail for the kidneys, cat's claw for the bones.
+wili (instructive): La gente no pide hierbas, pide que la escuchen. Las hierbas son el pretexto. | People don't order herbs, they order somebody to listen. The herbs are the excuse.
+wili (sly): El limón va aparte. Y al señor de la bufanda no le fíe, por más bonito que hable. | Lime on the side. And no credit for the man in the scarf, no matter how nicely he talks.
+[again]
+wili (cheerful): Justo a tiempo. Me toca la presión, y la presión no espera. | Just in time. I'm due to have my blood pressure checked, and blood pressure doesn't wait.
+wili (warm): Le dejo la olla llena y la cola larga. Yo me voy a sentar en una banca, como cliente de la vida. | I'm leaving you a full pot and a long queue. I'm going to sit on a bench, like one of life's customers.
+wili (amused): Ayer preguntaron por usted. Dos veces. Y una fue para quejarse, así que ya es de la casa. | They asked after you yesterday. Twice. And one of them was to complain, so you're one of the family now.
+[no]
+wili (kind): Otro día, entonces. El emoliente no se vence, se concentra. | Another day, then. Emoliente doesn't go off, it concentrates.
+[pour]
+wili (instructive): Hasta la rayita. Ni tacaño ni inundación. | Up to the line. Neither stingy nor a flood.
+[spill]
+wili (exasperated): ¡Eso ya es sopa de vereda! | Now that's pavement soup!
+wili (dry): La vereda no paga. | The pavement doesn't pay.
+[end3]
+wili (amazed): ¿Todos contentos? En cuarenta años lo logré una sola vez, y era feriado. | Everybody happy? In forty years I managed that exactly once, and it was a bank holiday.
+[end2]
+wili (glad): Muy bien. Le falta la barriga, pero la mano ya la tiene. | Very good. You still need the belly, but you've got the hand.
+[end1]
+wili (warm): Nadie se fue sin tomar algo. Eso ya es ser decente. | Nobody left without something to drink. That's already being decent.
+[end0]
+wili (kind): Bueno. Hoy la medicina fue la paciencia de ellos. | Well. Today the medicine was their patience.
+[scarf_1]
+bufanda (charming): Buenas noches. Un boldo para este corazón, y la verdad por delante: hoy no traigo sencillo. Ni complicado. ¿Me fía? | Good evening. A boldo for this heart, and the truth up front: I have no change today. Nor anything bigger. Will you give me credit?
+[scarf_2]
+bufanda (charming): Usted otra vez. Qué suerte la mía y qué desgracia la suya. ¿Se acuerda de lo que le debo? Yo sí. Por eso no duermo. ¿Uno más? | You again. What luck for me and what a misfortune for you. Do you remember what I owe you? I do. That's why I can't sleep. One more?
+[scarf_3]
+bufanda (moved): No, hoy no vengo a pedir. Hoy cobré. Cuarenta años de profesor de literatura, y llegó la pensión que se había perdido en un cajón. | No, I haven't come to ask today. Today I was paid. Forty years teaching literature, and the pension that had got lost in a drawer has arrived.
+bufanda (warm): Lo suyo, lo del señor Wili y el interés del que confió. Eso no lo paga ningún banco. Sírvame uno. Con todo. | What I owe you, what I owe Señor Wili, and the interest due to whoever trusted me. No bank pays that. Pour me one. With everything.
+[scarf_yes]
+bufanda (solemn): Queda usted anotado en la lista corta de la gente buena. | You are hereby entered in the short list of good people.
+[scarf_no]
+bufanda (dignified): Hace usted bien. Yo tampoco me fiaría. Pero lo habría lamentado. | Quite right. I wouldn't trust me either. But I would have regretted it.
+[scarf_wili]
+wili (amazed): ¿Le pagó? ¿A usted? A mí me debe desde el Mundial de España. | He paid you? You? He's owed me since the World Cup in Spain.
+[o_cusi]
+cusi (tired): Linaza y boldo, con su limón. Tengo guardia hasta las seis. | Flax and boldo, with lime. I'm on duty until six.
+[g_cusi]
+cusi (relieved): Ahora sí. Que venga la madrugada. | That's more like it. Let the small hours come.
+[b_cusi]
+cusi (dry): Esto no es lo que pedí, pero yo no pongo denuncias a estas horas. | This isn't what I ordered, but I don't file complaints at this hour.
+[o_meche]
+meche (cheerful): Cola de caballo con harta miel y sin limón, que hoy me lo gané. | Horsetail with lots of honey and no lime. I've earned it today.
+[g_meche]
+meche (warm): Rico, hijito. Así me lo hacía mi mamá, que en paz descanse y que me vea. | Lovely, dear. That's how my mother made it, God rest her and may she see me now.
+[b_meche]
+meche (teasing): Ay, corazón. ¿Tú pesas la verdura con esa misma mano? | Oh, sweetheart. Do you weigh vegetables with that same hand?
+[o_ulises]
+ulises (tired): Todo. Póngale todo. Linaza, boldo, caballo, gato, miel, limón. Fue ese tipo de día. | Everything. Put everything in it. Flax, boldo, horse, cat, honey, lime. It was that kind of day.
+[g_ulises]
+ulises (relieved): Gracias. Es lo primero que me sale bien desde el lunes. | Thank you. That's the first thing to go right for me since Monday.
+[b_ulises]
+ulises (resigned): Pedí todo y me falta algo. Es el resumen de mi vida. | I asked for everything and something's missing. That's my life in a nutshell.
+[o_julia]
+julia (weary): Linaza sola, con miel. Y si puede, silencio. | Just flax, with honey. And if possible, silence.
+[g_julia]
+julia (soft): Receta perfecta. Se la firmo. | A perfect prescription. I'll sign it.
+[b_julia]
+julia (dry): En mi hospital a esto le decimos error de dosis. | At my hospital we call this a dosage error.
+[o_jhon]
+jhon (cheerful): Uña de gato con limón, que mañana hay partido. | Cat's claw with lime, there's a match tomorrow.
+[g_jhon]
+jhon (excited): ¡Eso! Ya siento la rodilla nueva. La otra también quiere. | Yes! I can feel the new knee already. The other one wants some too.
+[b_jhon]
+jhon (teasing): Si perdemos mañana, digo tu nombre en la entrevista. | If we lose tomorrow, I'm saying your name in the interview.
+[o_joaco]
+joaco (nervous): Boldo y cola de caballo. Sin miel, que estoy a dieta hace diez minutos. Sin limón. | Boldo and horsetail. No honey, I've been on a diet for ten minutes. No lime.
+[g_joaco]
+joaco (glad): Sabe a decisión correcta. | It tastes like a good decision.
+[b_joaco]
+joaco (confused): ¿Esto es lo que pedí o es una señal? | Is this what I ordered, or is it a sign?
+[o_dani]
+dani (cheerful): Linaza y uña de gato, con miel y limón. Me lo recomendó un video. | Flax and cat's claw, with honey and lime. A video recommended it.
+[g_dani]
+dani (delighted): Mejor que en el video. Y sin publicidad. | Better than in the video. And no adverts.
+[b_dani]
+dani (doubtful): En el video se veía distinto. | It looked different in the video.
+[o_gringo]
+gringo (hopeful): Buenas noches. Uno del pelo del caballo, por favor. Con limón. | Good evening. One of the hair of the horse, please. With lime.
+[g_gringo]
+gringo (delighted): ¡Muy caballo! ¡Muy rico! | Very horse! Very good!
+[b_gringo]
+gringo (polite): Es interesante. En mi país decimos interesante. | It's interesting. In my country we say interesting.
+[o_baltazar]
+baltazar (dignified): Algo para la rodilla. La izquierda. La derecha todavía cree que tiene veinte años. Sin miel, sin limón. | Something for my knee. The left one. The right one still believes it's twenty. No honey, no lime.
+[g_baltazar]
+baltazar (warm): Ya la siento discutir menos. Gracias. | I can already feel it arguing less. Thank you.
+[b_baltazar]
+baltazar (calm): La rodilla y yo nos hemos llevado una decepción. | My knee and I have both been let down.
+[o_carmen]
+carmen (serious): Algo para el hígado, con limón. No es por mí, es por el matrimonio. | Something for the liver, with lime. It isn't for me, it's for the marriage.
+[g_carmen]
+carmen (amused): Fuerte. Le va a caer bien a los dos. | Strong. It'll do both of us good.
+[b_carmen]
+carmen (dry): Con esto el divorcio se adelanta. | This is going to bring the divorce forward.
+[o_vilma]
+vilma (cheerful): Para la barriga y para el riñón. Y con miel, que la vida ya es amarga. | For the belly and for the kidneys. And with honey, life's bitter enough.
+[g_vilma]
+vilma (delighted): ¡Ay, qué rico! Betty, pídete uno, que después me miras. | Oh, how lovely! Betty, order one yourself, or you'll be staring at mine.
+[b_vilma]
+vilma (exasperated): Esto lo hace mi yerno. Y mi yerno no sabe hacer nada. | My son-in-law makes it like this. And my son-in-law can't make anything.
+[o_betty]
+betty (dry): Lo mismo que Vilma, pero sin miel, que yo sí me cuido. | The same as Vilma, but no honey. I do look after myself.
+[g_betty]
+betty (smiling): Correcto. No se lo diga a Vilma, pero el mío está mejor. | Correct. Don't tell Vilma, but mine is better.
+[b_betty]
+betty (dry): Vilma, el tuyo era el malo. Me equivoqué yo. Los dos son malos. | Vilma, I said yours was the bad one. My mistake. They're both bad.
+[o_lucho]
+lucho (drunk): Lo que se le da a un hombre que mezcló. Con limón. Por el honor. | Whatever you give a man who mixed his drinks. With lime. For honour's sake.
+[g_lucho]
+lucho (moved): Me ha devuelto usted el hígado y un poquito de la infancia. | You have given me back my liver, and a little bit of my childhood.
+[b_lucho]
+lucho (drunk): Está raro. O soy yo. Dejémoslo en que soy yo. | It's odd. Or I am. Let's settle on it being me.
+[o_tono]
+tono (gruff): Para los huesos y para la barriga. Sin limón, que me da hipo, y sin miel, que me da nietos. | For the bones and for the belly. No lime, it gives me hiccups, and no honey, it gives me grandchildren.
+[g_tono]
+tono (glad): Así se hacía en el Rímac. Y en el Rímac se hacía bien. | That's how they made it in Rímac. And in Rímac they made it right.
+[b_tono]
+tono (dry): No le voy a decir nada, porque fui árbitro y sé lo que duele. | I won't say anything. I used to be a referee and I know how it hurts.
+[o_ofelia]
+ofelia (tired): Para el riñón, con miel. Vengo de doce horas de pie. | For the kidneys, with honey. I've just done twelve hours on my feet.
+[g_ofelia]
+ofelia (tender): Gracias. Hoy nadie me había servido nada a mí. | Thank you. Nobody had served me anything all day.
+[b_ofelia]
+ofelia (kind): No importa. Está caliente, y con eso alcanza. | It doesn't matter. It's hot, and that's enough.
+[o_abel]
+abel (nervous): Para los nervios. ¿No hay para los nervios? Entonces para el hígado, que es donde me caen. Con limón. | For my nerves. There's nothing for nerves? Then for the liver, that's where they land. With lime.
+[g_abel]
+abel (relieved): Creo que ya no me tiembla el ojo. ¿Me tiembla? No. Gracias. | I think my eye has stopped twitching. Is it twitching? No. Thank you.
+[b_abel]
+abel (panicked): ¿Tiene que saber así? ¿Seguro que tiene que saber así? | Is it supposed to taste like that? Are you sure it's supposed to taste like that?
+[o_cabanillas]
+cabanillas (calm): Boldo y uña de gato. Ataque combinado. Sin miel, sin limón, sin prisa. | Boldo and cat's claw. A combined attack. No honey, no lime, no hurry.
+[g_cabanillas]
+cabanillas (calm): Jugada exacta. | A precise move.
+[b_cabanillas]
+cabanillas (dry): Curiosa apertura. No la repita. | A curious opening. Do not repeat it.
+[o_samanta]
+samanta (cheerful): Uña de gato y linaza, con miel. Tengo el hombro como bisagra vieja. | Cat's claw and flax, with honey. My shoulder's like an old hinge.
+[g_samanta]
+samanta (glad): Mañana remo el doble. Es tu culpa. | Tomorrow I'll paddle twice as far. It's your fault.
+[b_samanta]
+samanta (laughing): He tragado olas con más sabor. | I've swallowed waves with more flavour.
+[o_yoni]
+yoni (hurried): Cola de caballo con limón, volando, que dejé el carro en doble fila. | Horsetail with lime, quick as you can, I've left the car double-parked.
+[g_yoni]
+yoni (glad): Rápido y bueno. Usted no trabaja para el Estado. | Quick and good. You don't work for the state.
+[b_yoni]
+yoni (annoyed): Por esto me van a poner la multa. | And for this I'm getting a parking ticket.
+[o_nancy]
+nancy (dry): Todo menos cola de caballo, que ya tengo la mía. Sin miel. Con limón. | Everything except horsetail, I've already got one of my own. No honey. With lime.
+[g_nancy]
+nancy (warm): Eso. Prestar atención es gratis y casi nadie lo da. | That's it. Paying attention is free, and hardly anyone gives it.
+[b_nancy]
+nancy (dry): Dije todo menos una cosa. Una. | I said everything except one thing. One.
+[o_cobrador]
+cobrador (shouting): ¡Uno de linaza, sube, sube, sube! Perdón. Con miel, por favor. | One flax, all aboard, all aboard, all aboard! Sorry. With honey, please.
+[g_cobrador]
+cobrador (glad): ¡Pie derecho, pie derecho! Digo... gracias. | Right foot first, right foot first! I mean... thank you.
+[b_cobrador]
+cobrador (teasing): ¿Y esto llega hasta el Callao o me bajo aquí? | Does this go as far as Callao, or do I get off here?
+[o_pirulin]
+pirulin (weary): Boldo, con miel y limón. Hoy hice reír a ochenta gerentes y no se rio ninguno. | Boldo, with honey and lime. I made eighty managers laugh today and not one of them laughed.
+[g_pirulin]
+pirulin (moved): Me ha hecho sonreír. Es difícil verlo debajo de la pintura, pero ocurrió. | You've made me smile. It's hard to see under the paint, but it happened.
+[b_pirulin]
+pirulin (sad): Ochenta y uno. | Eighty-one.
+[o_nena]
+nena (soft): Linaza. Y sin limón, que si huelo a limón los gatos no me hablan. | Flax. And no lime. If I smell of lime the cats won't speak to me.
+[g_nena]
+nena (tender): Doce veces gracias. Una por cada uno. | Twelve thank-yous. One from each of them.
+[b_nena]
+nena (sad): Huele a limón. Hoy ceno sola. | It smells of lime. I'll be having dinner alone tonight.
+[next_maca]
+maca (cheerful): ¿Quién sigue? | Who's next?
+maca (dry): Caliente, legal y sin factura. | Hot, legal and no invoice.
+maca (warm): ¡Sale emoliente! | Emoliente coming up!
+[next_teo]
+teo (cheerful): ¡El siguiente! | Next!
+teo (warm): Calentito, que baja la neblina. | Nice and hot, the mist's coming down.
+teo (amused): A la orden, sin escalas. | At your service, direct flight.
+[wait_m]
+crowd (impatient): ¿Se está cosechando la linaza o qué? | Are they still harvesting the flax, or what?
+crowd (dry): Yo vine por un emoliente, no por una residencia. | I came for an emoliente, not a residence permit.
+
+## tr
+[first]
+rolando (nervous): Yo los embarco, tú los traes de vuelta. Ese es el trato, y hasta hoy la cuenta me sale. | I put them on board, you bring them back. That's the deal, and so far the numbers add up.
+teo (warm): ¿Y tu presión? | And your blood pressure?
+rolando (resigned): Allá arriba, contigo. | Up there, with you.
+[again]
+rolando (nervous): Tengo gente. Gente que firmó. Eso me preocupa más que la que no firma. | I've got people. People who signed. That worries me more than the ones who don't.
+rolando (relieved): El viento está bueno, el mar está abajo y tú estás a tiempo. Tres cosas a la vez. Desconfío. | The wind's good, the sea's down there and you're on time. Three things at once. I'm suspicious.
+rolando (hurried): Apúrate, que el de las cuatro ya está mirando el acantilado con cara de pensarlo mejor. | Hurry up, the four o'clock is already looking at the cliff and having second thoughts.
+[wind]
+rolando (alarmed): Con este aire no vuela ni la factura. Mañana. | In this air not even the invoice is flying. Tomorrow.
+[no]
+rolando (relieved): Mejor. Así nadie se cae y yo ceno. | Good. That way nobody falls and I get to eat dinner.
+[rough]
+teo (calm): Era una térmica. Saludan así. | That was a thermal. It's how they say hello.
+teo (dry): Eso fue mío. Perdón. | That one was me. Sorry.
+[water]
+rolando (panicked): ¡Al mar! ¡Me los traes mojados! ¡El seguro no cubre mojados! | In the sea! You're bringing them back wet! The insurance doesn't cover wet!
+[gringo_meet]
+gringo (hopeful): Hola, Teo. La otra vez no volamos. Usted corrió mucho. | Hello, Teo. Last time we did not fly. You ran a lot.
+teo (embarrassed): Fue un asunto administrativo. Hoy sí. ¿Qué quiere ver? | That was an administrative matter. Today we will. What do you want to see?
+gringo (dreamy): El faro, desde arriba. Mi abuelo cuidaba un faro. Él nunca lo vio así. | The lighthouse, from above. My grandfather looked after a lighthouse. He never saw it like that.
+[gringo_up]
+gringo (delighted): ¡Muy alto! ¡Muy rico! | Very high! Very tasty!
+teo (amused): Se dice «qué bonito». | You say “how beautiful”.
+gringo (delighted): ¡También! | That too!
+[gringo_there]
+gringo (moved): Ahí está. Chiquito. Él decía que un farero es una persona que no se mueve para que los demás puedan irse. | There it is. So small. He used to say that a lighthouse keeper is a person who doesn't move so that the others can leave.
+teo (warm): Sáquele la foto. Yo no me muevo. | Take the picture. I won't move.
+[gringo_end1]
+gringo (moved): Esta foto la mando a mi mamá. Va a llorar. En mi familia es la forma de decir gracias. | I'm sending this photo to my mother. She's going to cry. In my family that's how we say thank you.
+[gringo_end0]
+gringo (polite): La foto salió un poco movida. Como yo. Gracias, Teo. | The photo came out a little shaken. Like me. Thank you, Teo.
+[baltazar_meet]
+baltazar (dignified): Ochenta y dos años, y firmé todo lo que me dieron. Mi esposa quería volar, y yo siempre le dije el próximo verano. | Eighty-two years old, and I signed everything they gave me. My wife wanted to fly, and I always told her next summer.
+teo (gentle): ¿Y ella no viene? | And she isn't coming?
+baltazar (calm): Se le acabaron los veranos antes que a mí. Despacito, joven, por favor. Le tengo que contar cómo es. | She ran out of summers before I did. Slowly, young man, if you please. I have to tell her what it's like.
+[baltazar_up]
+baltazar (awed): Ay, Graciela. No hace ruido. Siempre pensamos que hacía ruido. | Oh, Graciela. It doesn't make a noise. We always thought it made a noise.
+[baltazar_bench]
+baltazar (tender): ¿Ve ese parque? Ahí le pedí la mano. Se demoró cuatro días en contestar. Todavía me debe esos cuatro días. | Do you see that park? That's where I asked her to marry me. She took four days to answer. She still owes me those four days.
+[baltazar_rough]
+baltazar (alarmed): Más suave, joven, que la cadera todavía la estoy pagando. | Gently, young man, I'm still paying for this hip.
+[baltazar_end1]
+baltazar (moved): Ya está. Ya le conté todo. Dice que era como ella decía. | There. I've told her everything. She says it's just the way she said it would be.
+baltazar (warm): Tenga. Es lo que fui guardando para el próximo verano. | Here. It's what I've been putting aside for next summer.
+[baltazar_end0]
+baltazar (kind): Se movió bastante. Pero ella también se movía cuando bailaba. | It shook quite a bit. But then, so did she when she danced.
+[luciana_meet]
+luciana (excited): Acabo de terminar mi guardia. Firmé todo. ¿Vamos a ir rápido? | Just finished my shift. Signed everything. Are we going fast?
+teo (amused): Vamos a ir seguros. | We're going to go safely.
+luciana (firm): Eso no es lo que pregunté. | That isn't what I asked.
+[luciana_up]
+luciana (delighted): ¡Mira, mis pies están encima de los carros! ¡Más rápido! | Look, my feet are on top of the cars! Faster!
+[luciana_fast]
+luciana (delighted): ¡Eso! ¡Ahora vueltas! ¡Vueltas, vueltas, vueltas! | Yes! Now spins! Spins, spins, spins!
+[luciana_spin]
+luciana (excited): ¡Estoy gritando de alegría! ¡Casi todo es de alegría! | I'm screaming with joy! Most of it is joy!
+[luciana_end1]
+luciana (breathless): Mañana renuncio al consultorio. Me voy a dedicar a esto. | Tomorrow I quit the practice. I’m doing this for a living.
+[luciana_end0]
+luciana (polite): Estuvo bien. Mi bicicleta es más rápida, pero la vista era mejor. | It was all right. My bike is faster, but the view was better.
+[joaco_meet]
+joaco (nervous): Ella está en el muelle. Cree que la cité para un café. Tengo pétalos, tengo un anillo y no tengo saliva. | She's on the pier. She thinks I asked her out for a coffee. I've got petals, I've got a ring and I've got no saliva.
+teo (calm): Los pétalos se tiran. El anillo no. | The petals you throw. The ring you don't.
+joaco (grave): Lo voy a repetir todo el vuelo. | I'm going to repeat that the whole flight.
+[joaco_up]
+joaco (nervous): Pétalos sí, anillo no. Pétalos sí, anillo no. | Petals yes, ring no. Petals yes, ring no.
+[joaco_there]
+teo (instructive): Ahí está, la de crema. El viento empuja: suelta antes, no encima. | There she is, the one in cream. The wind pushes: let go before you're over her, not above her.
+[joaco_near]
+joaco (excited): ¡Miró para arriba! ¡Está mirando! ¡Tira otra! | She looked up! She's looking! Throw another one!
+[joaco_miss]
+joaco (embarrassed): Se los llevó un pelícano. | A pelican's got those.
+joaco (panicked): ¡Eso fue el mar! ¡Le estamos pidiendo la mano al mar! | That was the sea! We're proposing to the sea!
+[joaco_hit]
+joaco (shouting): ¡Fernanda! ¿Te casas conmigo? | Fernanda! Will you marry me?
+fefa (shouting): ¡Que sí, payaso! ¡Y baja de ahí! | Yes, you clown! And get down from there!
+joaco (amazed): Dijo que sí. Dijo payaso, pero primero dijo que sí. | She said yes. She said clown, but first she said yes.
+[joaco_end1]
+joaco (breathless): Me tiemblan las piernas y no es por el vuelo. Está usted invitado. Con quien quiera. Con la vela, si quiere. | My legs are shaking and it isn't the flight. You're invited. With whoever you like. With the wing, if you like.
+[joaco_end0]
+joaco (resigned): Bueno. Le voy a preguntar en el piso, como la gente normal. Igual, gracias. | Well. I'll ask her on the ground, like normal people. Thanks anyway.
+[paloma_meet]
+paloma (precise): Cuento gallinazos. No es una metáfora, es mi tesis. | I count vultures. It isn't a metaphor, it's my thesis.
+teo (amused): ¿Y cómo se cuentan? | And how do you count them?
+paloma (whispering): De cerca y callados. Vuele como ellos: sin apuro y sin opinión. | Up close and quietly. Fly the way they do: in no hurry, and without an opinion.
+[paloma_near]
+paloma (whispering): Hembra, adulta. Nos mira como quien mira un paraguas. | Female, adult. She's looking at us the way you'd look at an umbrella.
+paloma (whispering): Este es joven. Todavía aletea. Ya se le va a pasar, como a todos. | This one's young. He still flaps. He'll grow out of it, like everybody.
+paloma (whispering): Limpian la ciudad gratis desde hace siglos. Nadie les ha mandado ni una tarjeta. | They've been cleaning this city for free for centuries. Nobody has ever sent them so much as a card.
+[paloma_lost]
+paloma (exasperated): Se fue. Entramos como camión de mudanza. | Gone. We came in like a removal van.
+[paloma_end1]
+paloma (glad): Tres registros nuevos. A una le voy a poner su nombre. A la que no paraba de mirarse el ala. | Three new records. I'm naming one of them after you. The one who kept admiring her wing.
+[paloma_end0]
+paloma (precise): Muestra insuficiente. Es lo que voy a poner. No diga que fue por el pantalón, pero fue por el pantalón. | Insufficient sample. That's what I'll write. I'm not saying it was the trousers, but it was the trousers.
+[ulises_meet]
+ulises (weary): Llevo tres semanas sin dormir. Mi vecino aprende saxofón. Me dijeron que acá arriba no hay vecinos. | I haven't slept in three weeks. My neighbour is learning the saxophone. They told me there are no neighbours up here.
+teo (gentle): Ni uno. Cierre los ojos, yo manejo. | Not one. Close your eyes, I'll drive.
+[ulises_up]
+ulises (sleepy): Despiérteme si nos morimos. | Wake me up if we die.
+[ulises_sleep]
+teo (whispering): Buenas noches, don Ulises. | Good night, don Ulises.
+[ulises_rough]
+ulises (alarmed): ¿Qué? ¿Quién? ¿Es el saxofón? | What? Who? Is it the saxophone?
+[ulises_end1]
+ulises (sleepy): ¿Ya llegamos? No me suelte todavía. Cinco minutos. Le pago los cinco minutos. | Are we there? Don't unclip me yet. Five minutes. I'll pay for the five minutes.
+[ulises_end0]
+ulises (resigned): Soñé que volaba y alguien frenaba. Era usted. | I dreamt that I was flying and somebody kept braking. It was you.
+
+## pr
+[ring]
+ursula (dry): Redacción. No, no vendemos el crucigrama suelto. Ah, eres tú. ¿Llegó la foto? Llegó. | Newsroom. No, we don't sell the crossword separately. Ah, it's you. Did the photo arrive? It arrived.
+[title]
+ursula (impatient): Ponle título. Tienes lo que dura un semáforo. | Give it a headline. You've got as long as a traffic light lasts.
+ursula (dry): ¿Título? Y no me digas «sin título», que acá nadie es pintor. | Headline? And don't say “untitled”, nobody here is a painter.
+ursula (tired): Título. Corto. El papel está caro. | Headline. Short. Paper is expensive.
+[plain]
+ursula (touched): Sobrio, exacto, sin adjetivos. Dame un minuto, que me emocioné. | Sober, exact, no adjectives. Give me a minute, I'm moved.
+ursula (warm): Así se titulaba antes. Cuando había correctores y almuerzo. | That's how we used to write them. Back when there were proofreaders and lunch.
+[poem]
+ursula (teasing): Precioso. No lo va a entender nadie. Se queda. | Lovely. Nobody is going to understand it. It stays.
+ursula (dry): Me lo mandas así de bonito y después me preguntan dónde está la noticia. | You send me something that pretty and then they ask me where the news is.
+[loud]
+ursula (resigned): Eso vende. Me da vergüenza, y lo voy a poner grande. | That sells. I'm ashamed of it, and I'm going to set it large.
+ursula (amused): Mi profesora de ética acaba de sentir un frío. | My ethics teacher has just felt a chill.
+[faro]
+ursula (dry): El mar, la luz, y nadie vendiendo nada. Va en la página tres. | The sea, the light, and nobody selling anything. It's going on page three.
+[pelicano]
+ursula (amused): Tiene la mirada de mi primer jefe. Y el mismo cuello. | It has my first boss's eyes. And the same neck.
+[gato]
+ursula (resigned): Me van a llegar cuatrocientas cartas por este gato. Todas de amor, ninguna de suscripción. | I'm going to get four hundred letters about this cat. All of them love letters, not one subscription.
+[trancon]
+ursula (tired): La señora del carro del fondo lleva ahí desde el editorial de ayer. | The lady in the car at the back has been there since yesterday's editorial.
+[marea]
+ursula (thoughtful): No se ve casi nada. Es el retrato más honesto que le han hecho a esta ciudad. | You can hardly see a thing. It's the most honest portrait anybody has made of this city.
+[neon]
+ursula (thoughtful): El suelo salió mejor que el letrero. Eso es periodismo: mirar para abajo. | The pavement came out better than the sign. That's journalism: looking down.
+[wili]
+ursula (warm): Ese señor me ha curado tres resfríos y un divorcio. Primera plana. | That man has cured me of three colds and a divorce. Front page.
+[techo]
+ursula (soft): Once antenas, un calzoncillo y el mar. Así la veo yo cuando me pongo sentimental. Me pongo los jueves. | Eleven aerials, a pair of underpants and the sea. That's how I see it when I get sentimental. I do that on Thursdays.
+[no_sun]
+ursula (exasperated): Eso es un atardecer. Tengo cuarenta mil. Espera a que se vaya el sol. | That's a sunset. I have forty thousand. Wait until the sun has gone.
+[no_dark]
+ursula (dry): Ya es de noche. Pedí la hora azul, no la hora negra. | It's night already. I asked for the blue hour, not the black one.
+[no_dry]
+ursula (dry): Muy bonita, muy seca. Vuelve cuando garúe. | Very pretty, very dry. Come back when it's drizzling.
+[no_day]
+ursula (dry): Con sol, un letrero es un mueble. De noche, por favor. | In the sun, a sign is furniture. At night, please.
+[no_late]
+ursula (tired): A esta hora trabaja cualquiera. Yo quiero las cinco de la mañana. | Anybody works at this hour. I want five in the morning.
+[no_moving]
+ursula (dry): Ahí los carros avanzan. Eso no es Lima, eso es un comercial. | The cars in that one are moving. That isn't Lima, that's an advert.
+[no_low]
+ursula (dry): Muy linda vereda. Yo dije techo. | Lovely pavement. I said rooftop.
+[no_awake]
+ursula (dry): Ese gato está despierto y te está juzgando. Lo quiero dormido. | That cat is awake and it's judging you. I want it asleep.
+[end]
+ursula (warm): Ocho de ocho. Hernando las pegó en la pared, y Hernando no pega ni un botón. | Eight out of eight. Hernando has put them up on the wall, and Hernando doesn't even put up shelves.
+ursula (sincere): Te ofrezco una columna. No paga. Por eso se llama columna: sostiene todo y nadie la mira. | I'm offering you a column. It doesn't pay. That's why it's called a column: it holds everything up and nobody looks at it.
