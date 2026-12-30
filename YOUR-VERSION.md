@@ -7,7 +7,7 @@ You may change anything in GARÚA, build it, put it online and share it for free
 - **Give credit.** Say that your version is based on GARÚA by Adam Rosler and the GARÚA contributors, link to this project, and keep the credits page.
 - **Share your changes under the same terms.** If people can play your version online, they must be able to get its source code.
 - **Use your own name and logo.** The name GARÚA and its logo are reserved.
-- **Ask first if you want to sell it or earn money with it.** Our art, voices, music and writing are for non-commercial use.
+- **Keep it free to play.** Our art, voices, music and writing are for non-commercial use. To sell a version that contains them, or earn money with it, you need written permission from Adam Rosler first.
 
 ## Examples
 
@@ -15,7 +15,7 @@ You may change anything in GARÚA, build it, put it online and share it for free
 
 **You turn it into another city for a school project.** Go ahead, with the same four points.
 
-**You want to sell copies, charge for entry or show ads around the game.** Ask Adam first. This needs separate permission.
+**You want to put the game on Steam or an app store and charge for it.** Not allowed without written permission, even if you changed the name, the city or part of the art. The same goes for paid unlocks, subscriptions, paid entry and ads around the game.
 
 **You take only the code and make a different game with your own art, voices and name.** The code licence, AGPL-3.0, allows that, and it also allows selling. You must pass on the source code of your version under the AGPL, including to people who only play it online. Parts of the project made by others have their own terms.
 
@@ -23,7 +23,7 @@ This page explains the idea in plain words. The licences decide: [which licence 
 
 ## The detailed city map needs care
 
-The folder `maps/municipal/` holds survey data that nobody has confirmed a licence for. **We cannot give you permission for it.** Read [its notice](maps/municipal/NOTICE.md) before you publish a version that contains it. The game also runs without that folder. It then uses `maps/open/`, a less exact map made from open data:
+The folder `maps/municipal/` holds survey data that stays under the terms of its sources. They have not confirmed a licence, and our licences do not cover it. Check with the source and read [its notice](maps/municipal/NOTICE.md) before you publish a version that contains it. The game also runs without that folder. It then uses `maps/open/`, a less exact map made from open data:
 
 ```sh
 bash tools/open/without-survey.sh ../my-game
@@ -59,7 +59,7 @@ Puedes cambiar lo que quieras de GARÚA, compilarlo, ponerlo en línea y compart
 - **Da crédito.** Di que tu versión se basa en GARÚA, de Adam Rosler y los colaboradores de GARÚA, enlaza este proyecto y conserva la página de créditos.
 - **Comparte tus cambios con las mismas condiciones.** Si la gente puede jugar tu versión en línea, también debe poder obtener su código fuente.
 - **Usa tu propio nombre y logo.** El nombre GARÚA y su logo están reservados.
-- **Pregunta antes si quieres venderla o ganar dinero con ella.** Nuestro arte, voces, música y textos son para uso no comercial.
+- **Que siga siendo gratis para jugar.** Nuestro arte, voces, música y textos son para uso no comercial. Para vender una versión que los contenga, o ganar dinero con ella, necesitas antes permiso escrito de Adam Rosler.
 
 ## Ejemplos
 
@@ -67,7 +67,7 @@ Puedes cambiar lo que quieras de GARÚA, compilarlo, ponerlo en línea y compart
 
 **Lo conviertes en otra ciudad para un proyecto del colegio.** Adelante, con los mismos cuatro puntos.
 
-**Quieres vender copias, cobrar la entrada o poner publicidad alrededor del juego.** Pregúntale antes a Adam. Eso necesita un permiso aparte.
+**Quieres poner el juego en Steam o en una tienda de apps y cobrar por él.** No se permite sin permiso escrito, aunque hayas cambiado el nombre, la ciudad o parte del arte. Lo mismo vale para contenidos de pago, suscripciones, entradas y publicidad alrededor del juego.
 
 **Tomas solo el código y haces otro juego con tu arte, tus voces y tu nombre.** La licencia del código, AGPL-3.0, lo permite, y también permite venderlo. Tienes que entregar el código fuente de tu versión bajo la AGPL, también a quienes solo la juegan en línea. Las partes hechas por terceros tienen sus propias condiciones.
 
@@ -75,7 +75,7 @@ Esta página explica la idea en palabras simples. Lo que vale son las licencias:
 
 ## Cuidado con el mapa detallado
 
-La carpeta `maps/municipal/` tiene datos del catastro para los que nadie ha confirmado una licencia. **No podemos darte permiso para usarlos.** Lee [su aviso](maps/municipal/NOTICE.md) antes de publicar una versión que los incluya. El juego también funciona sin esa carpeta. Entonces usa `maps/open/`, un mapa menos exacto hecho con datos abiertos:
+La carpeta `maps/municipal/` tiene datos del catastro que conservan las condiciones de sus fuentes. Estas no han confirmado una licencia y las nuestras no los cubren. Consulta a la fuente y lee [su aviso](maps/municipal/NOTICE.md) antes de publicar una versión que los incluya. El juego también funciona sin esa carpeta. Entonces usa `maps/open/`, un mapa menos exacto hecho con datos abiertos:
 
 ```sh
 bash tools/open/without-survey.sh ../mi-juego

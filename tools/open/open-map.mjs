@@ -69,7 +69,7 @@ export function openMap(root) {
   edit('YOUR-VERSION.md',
     [/## The detailed city map needs care\n[\s\S]*?(?=## How to do it)/, ''],
     [/## Cuidado con el mapa detallado\n[\s\S]*?(?=## Cómo hacerlo)/, '']);
-  edit('LICENSE-SCOPE.txt', [/   The folder maps\/municipal\/ is left out[\s\S]*?Read maps\/municipal\/NOTICE\.md\.\n/, '   docs/open/DATA.md also says which measurements have no confirmed licence. We\n   cannot give permission for those.\n']);
+  edit('LICENSE-SCOPE.txt', [/   The folder maps\/municipal\/ is left out[\s\S]*?Read maps\/municipal\/NOTICE\.md\.\n/, '   docs/open/DATA.md also says which measurements have no confirmed licence. Check\n   with the source before you reuse those.\n']);
   edit('docs/open/DATA.md',
     [/The default map combines a municipal survey[^\n]*/, 'The city is made from open sources and original work.'],
     [/### Municipal survey\n[\s\S]*?(?=\n## Get the data)/, notes.en],

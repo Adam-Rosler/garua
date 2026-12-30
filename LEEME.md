@@ -53,10 +53,12 @@ Hay violencia, delitos y lenguaje fuerte, todo ficticio. Las voces se generan co
 | Parte | Licencia | En resumen |
 | --- | --- | --- |
 | Nuestro código | [AGPL-3.0](LICENSE) | Úsalo, cámbialo y compártelo. Comparte el código de tu versión, también si solo se usa en línea |
-| Nuestro arte, voces, música y textos | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) | Úsalos con crédito y con las mismas condiciones. Sin uso comercial |
+| Nuestro arte, voces, música y textos | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) | Úsalos con crédito y con las mismas condiciones. Gratis para jugar, no para vender |
 | Datos del mapa | [ODbL 1.0 y CC BY 4.0](docs/open/DATA.md) | Da crédito. Comparte los cambios a la base del mapa |
-| **Ciudad detallada, `maps/municipal/`** | **Sin licencia confirmada** | **No podemos darte permiso para usarla.** [Lo que se sabe](maps/municipal/NOTICE.md) |
+| **Ciudad detallada, `maps/municipal/`** | Condiciones de sus fuentes. Sin licencia confirmada | Nuestras licencias no la cubren. Consulta a la fuente antes de reutilizarla. [Lo que se sabe](maps/municipal/NOTICE.md) |
 | Obras de terceros | [Sus propias licencias](docs/open) | Conserva los avisos |
 | Nombre y logo GARÚA | Reservados | Usa los tuyos en tu versión |
 
-La AGPL por sí sola permite vender el código. Lo que nadie puede vender sin permiso es el juego con nuestro arte, voces o nombre. El texto exacto está en [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt).
+Toda versión que use nuestro arte, voces, música o textos tiene que ser **gratis para jugar**. Nadie puede poner este juego en Steam, ni en otro lugar, y venderlo. Tampoco se permiten contenidos de pago, suscripciones ni publicidad sin permiso escrito de Adam Rosler. La AGPL por sí sola permite vender el código, por ejemplo en otro juego con su propio arte, voces y nombre. El texto exacto está en [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt).
+
+GARÚA es una obra de ficción independiente. Se ofrece tal cual, sin garantía, y no está afiliada a los lugares, instituciones o marcas que aparecen ni cuenta con su respaldo. Si tienes derechos sobre algo que está aquí, [avísanos y lo revisaremos](DISCLAIMER.md#tienes-derechos-sobre-algo-que-está-aquí).

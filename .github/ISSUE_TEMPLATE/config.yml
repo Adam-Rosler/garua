@@ -3,4 +3,7 @@ contact_links:
   - name: "Seguridad / Security"
     url: https://github.com/Adam-Rosler/garua/blob/main/SECURITY.md
     about: "Reporta vulnerabilidades en privado. Report vulnerabilities privately."
+  - name: "Aviso legal / Legal notice"
+    url: https://github.com/Adam-Rosler/garua/blob/main/DISCLAIMER.md
+    about: "Condiciones, derechos y contacto. Terms, rights and contact."
 

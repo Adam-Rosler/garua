@@ -1,0 +1,32 @@
+name: "Derechos y créditos / Rights and credits"
+description: "Pide un crédito, un cambio o un retiro. Ask for a credit, a change or a removal."
+title: "[Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: "Este formulario es público. No escribas domicilios, documentos ni datos privados. Para algo personal, escribe a [@adam_rosler en X](https://x.com/adam_rosler). This form is public. Leave out home addresses, documents and private details. For anything personal, message [@adam_rosler on X](https://x.com/adam_rosler)."
+  - type: textarea
+    id: material
+    attributes:
+      label: "¿Qué es y dónde está? / What is it and where is it?"
+      description: "Archivo, enlace o lugar en el juego. File, link or place in the game."
+    validations:
+      required: true
+  - type: textarea
+    id: relation
+    attributes:
+      label: "¿Qué relación tienes con esto? / How are you connected to it?"
+      description: "Por ejemplo, autor, titular o representante. For example author, owner or representative."
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: "¿Qué pides? / What would you like?"
+      options:
+        - "Crédito / Credit"
+        - "Cambio / Change"
+        - "Retiro / Removal"
+        - "Confirmar una licencia / Confirm a licence"
+    validations:
+      required: true

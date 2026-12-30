@@ -89,13 +89,15 @@ The game contains fictional violence, crime and strong language. The voices are 
 | Part | Licence | In short |
 | --- | --- | --- |
 | Our code | [AGPL-3.0](LICENSE) | Use, change and share it. Share the source of your version, also if people only use it online |
-| Our art, voices, music and writing | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) | Use, change and share them with credit and under the same terms. Not for commercial use |
+| Our art, voices, music and writing | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) | Use, change and share them with credit and under the same terms. Free to play, not for sale |
 | Map data | [ODbL 1.0 and CC BY 4.0](docs/open/DATA.md) | Give credit. Share changes to the map database |
-| **Detailed city, `maps/municipal/`** | **No confirmed licence** | **We cannot give you permission for it.** [What is known](maps/municipal/NOTICE.md) |
+| **Detailed city, `maps/municipal/`** | Terms of its sources. No licence confirmed | Not covered by our licences. Check with the source before you reuse it. [What is known](maps/municipal/NOTICE.md) |
 | Work by others | [Their own licences](docs/open) | Keep the notices |
 | Name and logo GARÚA | Reserved | Use your own for your version |
 
-The AGPL on its own allows people to sell the code. What nobody may sell without permission is the game with our art, voices or name. [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt) has the exact wording.
+Any version that uses our art, voices, music or writing must be **free to play**. Nobody may put this game on Steam, or anywhere else, and sell it. That also rules out paid unlocks, subscriptions and ads, unless Adam Rosler gave written permission first. The AGPL on its own allows people to sell the code, for example in a different game with its own art, voices and name. [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt) has the exact wording.
+
+GARÚA is an independent work of fiction, provided as is and without warranty. It is not affiliated with or endorsed by the places, institutions or brands in it. If you hold rights in something here, [tell us and we will look at it](DISCLAIMER.md#do-you-hold-rights-in-something-here).
 
 ## En español
 
@@ -112,6 +114,6 @@ npm start
 
 Abre [http://127.0.0.1:5199](http://127.0.0.1:5199/?lang=es). En computadora usa un navegador con WebGPU, como una versión reciente de Chrome o Edge. Para compilar, ejecuta `npm run build`. La web queda en `dist/`.
 
-El código es abierto (AGPL-3.0). Nuestro arte, voces, música y textos se pueden usar y cambiar gratis, pero no vender (CC BY-NC-SA 4.0). El nombre y el logo GARÚA están reservados. Para el mapa detallado de `maps/municipal/` no hay una licencia confirmada y no podemos darte permiso para usarlo.
+El código es abierto (AGPL-3.0). Nuestro arte, voces, música y textos se pueden usar y cambiar, pero la versión que los use tiene que ser gratis para jugar. Nadie puede venderla en Steam ni en otro lugar sin permiso (CC BY-NC-SA 4.0). El nombre y el logo GARÚA están reservados. Para el mapa detallado de `maps/municipal/` no hay una licencia confirmada. Nuestras licencias no lo cubren, así que consulta a la fuente antes de reutilizarlo.
 
-La guía completa está en [LEEME.md](LEEME.md). Mira también [cómo hacer tu propia versión](YOUR-VERSION.md#haz-tu-propia-versión).
+La guía completa está en [LEEME.md](LEEME.md). Lee también el [aviso legal](DISCLAIMER.md#español). Mira también [cómo hacer tu propia versión](YOUR-VERSION.md#haz-tu-propia-versión).
