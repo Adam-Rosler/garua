@@ -17,7 +17,7 @@ You may change anything in GARÚA, build it, put it online and share it for free
 
 **You want to put the game on Steam or an app store and charge for it.** Not allowed without written permission, even if you changed the name, the city or part of the art. The same goes for paid unlocks, subscriptions, paid entry and ads around the game.
 
-**You take only the code and make a different game with your own art, voices and name.** The code licence, AGPL-3.0, allows that, and it also allows selling. You must pass on the source code of your version under the AGPL, including to people who only play it online. Parts of the project made by others have their own terms.
+**You take only the code and make a different game.** Nothing of ours may be left in it except the code: no art, models, textures, animation, story, dialogue, music, voices, sound, name or logo. The code licence, AGPL-3.0, allows that, and it also allows selling. You must pass on the source code of your version under the AGPL, including to people who only play it online. Parts of the project made by others have their own terms.
 
 This page explains the idea in plain words. The licences decide: [which licence covers what](LICENSE-SCOPE.txt), [AGPL-3.0](LICENSE), [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt).
 
@@ -69,7 +69,7 @@ Puedes cambiar lo que quieras de GARÚA, compilarlo, ponerlo en línea y compart
 
 **Quieres poner el juego en Steam o en una tienda de apps y cobrar por él.** No se permite sin permiso escrito, aunque hayas cambiado el nombre, la ciudad o parte del arte. Lo mismo vale para contenidos de pago, suscripciones, entradas y publicidad alrededor del juego.
 
-**Tomas solo el código y haces otro juego con tu arte, tus voces y tu nombre.** La licencia del código, AGPL-3.0, lo permite, y también permite venderlo. Tienes que entregar el código fuente de tu versión bajo la AGPL, también a quienes solo la juegan en línea. Las partes hechas por terceros tienen sus propias condiciones.
+**Tomas solo el código y haces otro juego.** No puede quedar nada nuestro aparte del código: ni arte, modelos, texturas, animaciones, historia, diálogos, música, voces, sonidos, nombre o logo. La licencia del código, AGPL-3.0, lo permite, y también permite venderlo. Tienes que entregar el código fuente de tu versión bajo la AGPL, también a quienes solo la juegan en línea. Las partes hechas por terceros tienen sus propias condiciones.
 
 Esta página explica la idea en palabras simples. Lo que vale son las licencias: [qué cubre cada una](LICENSE-SCOPE.txt), [AGPL-3.0](LICENSE), [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt).
 

@@ -59,6 +59,8 @@ Hay violencia, delitos y lenguaje fuerte, todo ficticio. Las voces se generan co
 | Obras de terceros | [Sus propias licencias](docs/open) | Conserva los avisos |
 | Nombre y logo GARÚA | Reservados | Usa los tuyos en tu versión |
 
-Toda versión que use nuestro arte, voces, música o textos tiene que ser **gratis para jugar**. Nadie puede poner este juego en Steam, ni en otro lugar, y venderlo. Tampoco se permiten contenidos de pago, suscripciones ni publicidad sin permiso escrito de Adam Rosler. La AGPL por sí sola permite vender el código, por ejemplo en otro juego con su propio arte, voces y nombre. El texto exacto está en [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt).
+Toda versión que use nuestro arte, voces, música o textos tiene que ser **gratis para jugar**. Nadie puede poner este juego en Steam, ni en otro lugar, y venderlo. Tampoco se permiten contenidos de pago, suscripciones ni publicidad sin permiso escrito de Adam Rosler. Cambiar el nombre o reemplazar algunas partes, como las voces, no cambia esto. Mientras quede algo de nuestro arte, modelos, texturas, animaciones, historia, diálogos, música, voces o sonidos, no se puede vender.
+
+Solo el código del programa, sin nada de ese material, puede usarse en un juego comercial. En ese caso, la AGPL obliga a entregar a los jugadores todo el código fuente con la misma licencia. El texto exacto está en [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt).
 
 GARÚA es una obra de ficción independiente. Se ofrece tal cual, sin garantía, y no está afiliada a los lugares, instituciones o marcas que aparecen ni cuenta con su respaldo. Si tienes derechos sobre algo que está aquí, [avísanos y lo revisaremos](DISCLAIMER.md#tienes-derechos-sobre-algo-que-está-aquí).

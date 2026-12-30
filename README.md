@@ -95,7 +95,9 @@ The game contains fictional violence, crime and strong language. The voices are 
 | Work by others | [Their own licences](docs/open) | Keep the notices |
 | Name and logo GARÚA | Reserved | Use your own for your version |
 
-Any version that uses our art, voices, music or writing must be **free to play**. Nobody may put this game on Steam, or anywhere else, and sell it. That also rules out paid unlocks, subscriptions and ads, unless Adam Rosler gave written permission first. The AGPL on its own allows people to sell the code, for example in a different game with its own art, voices and name. [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt) has the exact wording.
+Any version that uses our art, voices, music or writing must be **free to play**. Nobody may put this game on Steam, or anywhere else, and sell it. That also rules out paid unlocks, subscriptions and ads, unless Adam Rosler gave written permission first. Changing the name or swapping some parts, such as the voices, does not change this. As long as any of our art, models, textures, animation, story, dialogue, music, voices or sound is left in it, it cannot be sold.
+
+Only the bare program code may be used commercially, in a game that contains none of that material. The AGPL then requires the seller to give players the full source code under the same licence. [LICENSE-SCOPE.txt](LICENSE-SCOPE.txt) has the exact wording.
 
 GARÚA is an independent work of fiction, provided as is and without warranty. It is not affiliated with or endorsed by the places, institutions or brands in it. If you hold rights in something here, [tell us and we will look at it](DISCLAIMER.md#do-you-hold-rights-in-something-here).
 
