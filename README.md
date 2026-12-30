@@ -14,6 +14,8 @@ GARÚA is a browser game set in Miraflores, a real district of Lima, Peru, built
 
 Pictures from the game on 29 December 2026, morning version.
 
+Having fun? [Buy Adam an emoliente](https://adam-rosler.itch.io/garua), Lima's hot street drink. No pressure :)
+
 The code is open source. Our artwork, voices, music and writing are free to use and change, but not for selling. The name and logo GARÚA are reserved. [Details below](#licences).
 
 ## Run it
@@ -78,7 +80,7 @@ Installing copies `assets/` and one of the two maps into `public/`. If `maps/mun
 ## What is different from the official game
 
 - **The guest band is missing.** A real band plays as a guest in the official game. Its recordings, names and faces are not in this repository, because its permission does not cover that. Here the invented band Doble Hoja plays the concert. The game runs without the missing files.
-- The official room server address and visitor counter are removed.
+- The official room server address, visitor counter and support button are removed.
 
 The city, missions, vehicles and all other game files are the same as in the version named in [package.json](package.json).
 

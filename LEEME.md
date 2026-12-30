@@ -10,6 +10,8 @@ GARÚA es un juego para navegador ambientado en Miraflores, un distrito real de 
 
 Imagen del juego del 29 de diciembre de 2026, versión de la mañana.
 
+¿Te diviertes? [Invítale un emoliente a Adam](https://adam-rosler.itch.io/garua). Sin presión :)
+
 El código es abierto. Nuestro arte, voces, música y textos se pueden usar y cambiar gratis, pero no vender. El nombre y el logo GARÚA están reservados. [Más abajo están los detalles](#licencias).
 
 ## Ponlo en marcha
@@ -44,7 +46,7 @@ Las salas necesitan un servidor pequeño. Para probarlo en tu computadora ejecut
 ## Qué cambia frente al juego oficial
 
 - **Falta la banda invitada.** En el juego oficial toca como invitada una banda real. Sus grabaciones, nombres y rostros no están aquí, porque su permiso no cubre esto. En su lugar toca Doble Hoja, una banda inventada. El juego funciona sin esos archivos.
-- No están la dirección del servidor de salas oficial ni el contador de visitas.
+- No están la dirección del servidor de salas oficial, el contador de visitas ni el botón de apoyo.
 
 Hay violencia, delitos y lenguaje fuerte, todo ficticio. Las voces se generan con IA. Los interiores, muchas fachadas y todos los sucesos son inventados. No uses el mapa para orientarte.
 
